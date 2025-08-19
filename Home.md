@@ -140,8 +140,57 @@ Old Win11 22H2:
 New Win11 24H2:
 ![Win11-not-obtuse-icons](https://github.com/TobiasVanDyk/Pico-MCU-from-Raspberry-Pi/assets/22213123/588d45bf-df09-418a-9e21-f46f0cbb5a3e)
 
-These were the really good old days when **Windows usability still included user personalization and task studies**
+Feb 2025: [**Enabling SDIO operation for SD**](https://arduino-pico.readthedocs.io/en/latest/fs.html) SDIO support is available thanks to SdFat implementing a PIO-based SDIO controller. This mode can significantly increase IO performance to SD cards but it requires that all 4 DAT0..DAT3 lines to be wired to the Pico (most SD breakout boards only provide 1-but SPI mode of operation). To enable SDIO mode, simply specify the SD_CLK, SD_CMD, and SD_DAT0 GPIO pins. The clock and command pins can be any GPIO (not limited to legal SPI pins). The DAT0 pin can be any GPIO with remaining DAT1…3 pins consecutively connected.   SD.begin(RP_CLK_GPIO, RP_CMD_GPIO, RP_DAT0_GPIO);
 
-![Image](https://github.com/user-attachments/assets/6b1ae3a6-fb15-48b7-9df8-7ca38520a8b4)
+Oct 2024: [**Test SDIO for RP2040/RP2350 by Bill Greimann**](https://github.com/greiman/SdFat-beta)
+
+July 2024: The Pico Evaluation Board was was modified by adding 3 connecting wires to convert the SDCard SDIO interface to a standard 1-bit SD interface. Remove pins GP5 GP18 GP19 from the Pico MCU male header. Then use the female Pico SMD header connections on the display board to connect the three wires as indicated below:
+```
+D3 CS GP22 stay as is
+CLK GP5 disconnect from Pico and connect to GP10 SPI-1 CLK
+CMD GP18 disconnect from Pico and connect to GP11 SPI-1 MOSI
+D0 GP19 disconnect from Pico and connect to GP12 SPI-1 MISO
+```
+![SDIO-SD](https://github.com/TobiasVanDyk/Pico-MCU-from-Raspberry-Pi/assets/22213123/7c7d4f51-f67d-411f-a9c6-4da9082f90a2)
+
+As an alternative implement SPI using PIO is also a solution - three sources that I know of:
+(1) [PioSpiTest.zip](https://github.com/earlephilhower/arduino-pico/files/12419250/PioSpiTest.zip) available [here](https://github.com/earlephilhower/arduino-pico/discussions/1560#discussioncomment-6802243) 
+
+(2) [PIO-SPI](https://github.com/fhoedemakers/pico-infonesPlus) the code is in the drivers/sdcard subdirectory - based on the comments [here](https://forums.pimoroni.com/t/pico-demo-sd-card/21076/11)
+
+(3) [PIOSpi](https://github.com/jpiat/PIOSpi) - Arduino spi driver over PIO to enable SPI over any GPIO
+
+June 2024: From the [**description here**](https://github.com/carlk3/no-OS-FatFS-SD-SDIO-SPI-RPi-Pico/issues/40), which
+is also applicable to the Waveshare Eval Board, this can be made to have a functional SDCard using PIO SDIO:
+```
+You'll have to modify the PIO code:
+You need SDIO_CLK offset from D0 by -14, which is 18 in mod32 arithmetic.
+(19 + 18) % 32 = 5
+
+In rp2040_sdio.pio you'll need to change this line:
+.define PUBLIC SDIO_CLK_PIN_D0_OFFSET 30 ; (-2 in mod32 arithmetic) 
+to 
+.define PUBLIC SDIO_CLK_PIN_D0_OFFSET 18    ; (-14 in mod32 arithmetic)
+```
+
+Store a collection of PC editable macro definitions or music files or picture files on the SDCard and then have the Pico read it on power-up. This [**Waveshare IPS ST7789  LCD Pico Board 320x240 2.8 inch**](https://www.waveshare.com/pico-restouch-lcd-2.8.htm) hardwired the LCD, Touch controller and SDCard to SPI-1 which makes the SDCard usable. But this  [**Waveshare IPS ILI9488 Pico Evaluation Board Touch LCD 480x320 3.5 inch**](https://www.waveshare.com/pico-eval-board.htm) has the SDCard hardwired to SDIO pins which are not in the correct sequence for the current PIO drivers. The RPi SDK example is  a wip (https://github.com/raspberrypi/pico-extras/tree/master/src/rp2_common/pico_sd_card) 
+
+Sep 2022: There is an implementation for the RP2040 here:
+https://github.com/ZuluSCSI/ZuluSCSI-firmware/tree/main/lib/ZuluSCSI_platform_RP2040
+Also see here:
+https://forums.raspberrypi.com/viewtopic.php?t=337143
+https://forums.raspberrypi.com/viewtopic.php?t=356274
+https://forums.raspberrypi.com/viewtopic.php?t=361335&start=50
+
+And this could be a solution: https://github.com/carlk3/no-OS-FatFS-SD-SDIO-SPI-RPi-Pico or https://github.com/carlk3/no-OS-FatFS-SD-SPI-RPi-Pico/tree/sdio - D0 to D3 are offset correctly  (each D0 + 1) **but SDIO-CLK is not at the required D0 - 2 offset.**
+
+There is a note that "For SDIO, data lines D0 - D3 must be on consecutive GPIOs, with D0 being the lowest numbered GPIO. Furthermore, the CMD signal must be on GPIO D0 GPIO number - 2, modulo 32. (This can be changed in the PIO code.)"
+
+Similarly at [Visrealm](https://github.com/visrealm/no-OS-FatFS-SD-SDIO-SPI-RPi-Pico) it notes: Six GPIOs for signal pins, and, optionally, another for CD (Card Detect). Four pins must be at fixed offsets from D0 (which itself can be anywhere):
+    CLK_gpio = D0_gpio - 2.
+    D1_gpio = D0_gpio + 1;
+    D2_gpio = D0_gpio + 2;
+    D3_gpio = D0_gpio + 3;
+
  
 
