@@ -61,9 +61,9 @@ Also corrected position of check for m s t a k in DoNKeys().
   for (n=0; n<10; n++) if (a==MacroChar[n]) { if (MacroKeys(c, 3)) return; }   // mstak-MSTAK files is macro/string 
 ```
 
-- **Pico 2's have now been acquired from the local Pishop.co.za**
+- **Pico 2's (old stepping A2) have now been acquired from the local Pishop.co.za**
 
-**Note that the Touch Macro Pad code presented below works fine for a Pico 2 provided the touch frequency is set to below 2.5MHz and setting it to 1 MHz or even 250kHz works fine**. Translating the Pico 1 RTC code into TimeLib.h code has been completed.
+**Note that the Touch Macro Pad code presented below works fine for a Pico 2 (A2), provided the touch frequency is set to below 2.5MHz and setting it to 1 MHz or even 250kHz works fine**. Translating the Pico 1 RTC code into TimeLib.h code has been completed. I am patiently waiting for Pico 2 stepping A4's to be available in my country to test whether the touch frequency can be increased.
 
 It would have been really nice - and it would be the optimal business decision - for Raspberry Pi to withdraw all stepping 2 Pico 2 from their re-sellers and replace them with the new Pico 2 stepping A4's. At the rate our local supplier is now depleting their A2 Pico 2 stock levels it could be **YEARS** before I can buy an updated Pico 2.
 
