@@ -1,4 +1,4 @@
--**Pico 2's (old stepping A2) have been acquired from the local Pishop.co.za** as soon a they were first released in middle 2024.
+- **Pico 2's (old stepping A2) have been acquired from the local Pishop.co.za** as soon a they were first released in middle 2024.
 
 **Note that the Touch Macro Pad code presented below works fine for a Pico 2 (A2), provided the touch frequency is set to below 2.5MHz and setting it to 1 MHz or even 250kHz works fine**. Translating the Pico 1 RTC code into TimeLib.h code has been completed. I am patiently waiting for Pico 2 stepping A4's to be available in my country to test whether the touch frequency can be increased.
 
