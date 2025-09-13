@@ -1,3 +1,14 @@
+-**Pico 2's (old stepping A2) have been acquired from the local Pishop.co.za** as soon a they were first released in middle 2024.
+
+**Note that the Touch Macro Pad code presented below works fine for a Pico 2 (A2), provided the touch frequency is set to below 2.5MHz and setting it to 1 MHz or even 250kHz works fine**. Translating the Pico 1 RTC code into TimeLib.h code has been completed. I am patiently waiting for Pico 2 stepping A4's to be available in my country to test whether the touch frequency can be increased.
+
+It would have been really nice - and it would be the optimal business decision - for Raspberry Pi to withdraw all stepping 2 Pico 2 from their re-sellers and replace them with the new Pico 2 stepping A4's. At the rate our local supplier is now depleting their A2 Pico 2 stock levels it could be **YEARS** before I can buy an updated Pico 2.
+
+<img width="100" height="98" alt="RP2350A-Stepping A4" src="https://github.com/user-attachments/assets/7c772ca4-942e-49b2-8e8e-b996ab0cb507" />
+
+RP2350A-Stepping A4's are available from [**ThePiHut**](https://thepihut.com/products/raspberry-pi-rp2350a-microcontroller?srsltid=AfmBOooBJFMLev5FbuZd6v1tMqpe1C8VImPtfPGXbpII2VWejFAKfto7), [**Pimoroni**](https://shop.pimoroni.com/products/rp2350?variant=55092285997435), and
+[**JLCPD**](https://jlcpcb.com/raspberry-pi-rp2350).
+
 - **Power Automate Desktop SendKeys:**  [**Read here**](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/mouseandkeyboard)
 
 [PowerAutomateDesktopSendKeys.zip](https://github.com/user-attachments/files/20551388/PowerAutomateDesktopSendKeys.zip)
@@ -60,13 +71,6 @@ Also corrected position of check for m s t a k in DoNKeys().
   a = NKeysX[Button][0];  strcpy(MSTAName, NKeysX[Button]); 
   for (n=0; n<10; n++) if (a==MacroChar[n]) { if (MacroKeys(c, 3)) return; }   // mstak-MSTAK files is macro/string 
 ```
-
-- **Pico 2's (old stepping A2) have now been acquired from the local Pishop.co.za**
-
-**Note that the Touch Macro Pad code presented below works fine for a Pico 2 (A2), provided the touch frequency is set to below 2.5MHz and setting it to 1 MHz or even 250kHz works fine**. Translating the Pico 1 RTC code into TimeLib.h code has been completed. I am patiently waiting for Pico 2 stepping A4's to be available in my country to test whether the touch frequency can be increased.
-
-It would have been really nice - and it would be the optimal business decision - for Raspberry Pi to withdraw all stepping 2 Pico 2 from their re-sellers and replace them with the new Pico 2 stepping A4's. At the rate our local supplier is now depleting their A2 Pico 2 stock levels it could be **YEARS** before I can buy an updated Pico 2.
-
 
 - **ST7789 LCD Macropad and TFT_eSP V2.5.43 fix:** 
 Recommended fix: Replace line 52 in the file Processors/TFT_eSPI_RP2040.h with the line as below:
