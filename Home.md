@@ -8,7 +8,7 @@ It would have been really nice - and it would be the optimal business decision -
 
 **RP2350A and RP2350B Stepping A4's** are available from almost everywhere except South Africa such as [**ThePiHut**](https://thepihut.com/products/raspberry-pi-rp2350a-microcontroller?srsltid=AfmBOooBJFMLev5FbuZd6v1tMqpe1C8VImPtfPGXbpII2VWejFAKfto7), [**Pimoroni**](https://shop.pimoroni.com/products/rp2350?variant=55092285997435), and [**JLCPD**](https://jlcpcb.com/raspberry-pi-rp2350).
 
-Surely as the United Kingdom  is now planning to use (mostly) South African developed **Nuclear Pebble Bed technology** they can find it possible to return the favour and make **Pico 2 stepping 4's** available here.
+Surely as the United Kingdom  is now planning to use (mostly) South African developed **Nuclear Pebble Bed technology** they can find it possible to return the favour and make **Pico 2 stepping A4's** available here.
 
 - **Power Automate Desktop SendKeys:**  [**Read here**](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/mouseandkeyboard)
 
