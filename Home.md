@@ -143,7 +143,8 @@ With:
 - **Win11 24H2 new icon-bar with labels is good!** - but you do not need icons here - they could have used buttons labelled **Cut-Copy-Rename-Delete**.
 
 Old Win11 22H2:
-![Win11Icons](https://github.com/TobiasVanDyk/Pico-MCU-from-Raspberry-Pi/assets/22213123/5ad07bb2-1828-4725-b4c7-97db3b6a0d8c)
+![old2](https://github.com/user-attachments/assets/bfb81b43-d3d4-4e80-a1d7-3462f18b5913)
+
 
 New Win11 24H2:
 ![Win11-not-obtuse-icons](https://github.com/TobiasVanDyk/Pico-MCU-from-Raspberry-Pi/assets/22213123/588d45bf-df09-418a-9e21-f46f0cbb5a3e)
