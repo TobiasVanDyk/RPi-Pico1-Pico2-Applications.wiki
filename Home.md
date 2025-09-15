@@ -1,4 +1,4 @@
-*Surely as the United Kingdom  is now planning to use (mostly) South African developed **Nuclear Pebble Bed technology** they can find it possible to return the favour and make **Pico 2 stepping A4's** available here.*
+*Surely as the United Kingdom  is now planning to use (mostly) South African developed modular and easily deployed and extended, **Nuclear Pebble Bed technology (PBMR)**, they can find it possible to return the favour and make **Pico 2 stepping A4's** available here.*
 
 - **Pico 2's (old stepping A2) have been acquired from the local Pishop.co.za** as soon a they were first released here in August 2024.
 
