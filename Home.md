@@ -133,7 +133,7 @@ With:
 ```
 
 
-- **Choosing an LCD Touch Display:** Of the 5 different LCD displays tested here, with the firmware as attached below, my favourite is the fast [**Waveshare 3.5 inch Type C 125MHz LCD display**](https://www.waveshare.com/3.5inch-rpi-lcd-c.htm) (even though it is not an IPS screen). It is available [**here**](https://www.pishop.co.za/store/ws-35inch-rpi-lcd-c-480x320-125mhz-high-speed-spi?keyword=display%203.5%20inch&category_id=0). <img src="https://github.com/TobiasVanDyk/Pico-MCU-from-Raspberry-Pi/assets/22213123/0613bbb4-9b1b-46da-a522-9f934b6a5269" width="16" height="16"/>
+- **Choosing an LCD Touch Display:** Of the 5 different LCD displays tested here, with the firmware as attached below, my favourite is the fast [**Waveshare 3.5 inch Type C 125MHz LCD display**](https://www.waveshare.com/3.5inch-rpi-lcd-c.htm) (even though it is not an IPS screen). It is available [**here**](https://www.pishop.co.za/store/ws-35inch-rpi-lcd-c-480x320-125mhz-high-speed-spi?keyword=display%203.5%20inch&category_id=0). <img src="https://github.com/TobiasVanDyk/Pico-MCU-from-Raspberry-Pi/assets/22213123/0613bbb4-9b1b-46da-a522-9f934b6a5269" width="16" height="16"/> or [**here**](https://www.robotics.org.za/W15811?search=480%20320).
 
 
 - **Elgato Stream Deck XL:** *Whilst a picture may paint a thousand words it is also true that a thousand pictures may need a thousand words* - when choosing between many icons you do need labels - try to guess what pressing the keys in the picture below will do - the 6th top row launches a SpaceX rocket and the 6th bottom row aborts the launch? (Dijkstra: A picture may be worth a thousand words, a formula is worth a thousand pictures.)
