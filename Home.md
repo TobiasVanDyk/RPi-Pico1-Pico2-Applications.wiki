@@ -10,7 +10,8 @@ It would have been really nice - and it would be the optimal (Note A4) business 
 
 Surely as the United Kingdom  is now planning to use (mostly) South African developed **Nuclear Pebble Bed technology** they can find it possible to return the favour and make **Pico 2 stepping A4's** available here.
 
-**Note A4** They can even be re-worked there, fitted with RP2350 A4 chips, and sold at a premium to cover the additional costs.
+**Note A4** *They can even be re-worked there, fitted with RP2350 A4 chips, and sold at a premium to cover the additional costs.*
+
 
 - **Power Automate Desktop SendKeys:**  [**Read here**](https://learn.microsoft.com/en-us/power-automate/desktop-flows/actions-reference/mouseandkeyboard)
 
