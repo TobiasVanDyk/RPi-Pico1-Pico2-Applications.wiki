@@ -1,4 +1,4 @@
-*Surely as the United Kingdom  is now planning to use (mostly) South African developed modular and easily deployed and extended, **Nuclear Pebble Bed technology (PBMR)**, they should reciprocate and make the fabled Pico 2 stepping A4's available here. 
+- Surely as the United Kingdom  is now planning to use (mostly) South African developed modular and easily deployed and extended, **Nuclear Pebble Bed technology (PBMR)**, they should reciprocate and make the fabled Pico 2 stepping A4's available here. 
 
 For more news about the UK's modular reactors read [**here**](https://www.centrica.com/media-centre/news/2025/centrica-and-x-energy-agree-to-deploy-uk-s-first-advanced-modular-reactors/), and then ask why are the South African PBMR contribution - such as represented by X-energy’s Chief Scientist [**Eben Mulder**](https://x-energy.com/team/eben-mulder) and X-energy’s Vice President (Reactor Development) [**Martin van Staden**](https://x-energy.com/team/martin-van-staden), ignored?
 
