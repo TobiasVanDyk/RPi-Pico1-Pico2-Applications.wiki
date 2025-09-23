@@ -6,7 +6,7 @@ For more news about the UK's modular reactors read [**here**](https://www.centri
 
 **Note that the Touch Macro Pad code presented below works fine for a Pico 2 (A2), provided the touch frequency is set to below 2.5MHz and setting it to 1 MHz or even 250kHz works fine**. Translating the Pico 1 RTC code into TimeLib.h code has been completed. I am patiently waiting for Pico 2 stepping A4's to be available in my country to test whether the touch frequency can be increased.
 
-It would have been really nice - and it would be the optimal (Note A4) business decision - for Raspberry Pi to withdraw all old stepping 2 Pico 2's from their re-sellers and replace them with the new Pico 2 stepping A4's. At the rate our local supplier is now depleting their A2 Pico 2 stock levels it could be **YEARS** before an updated Pico 2 can be ordered.
+It would have been really nice - and it would be the optimal (Note A4) business decision - for Raspberry Pi to withdraw all old stepping A2 Pico 2's from their re-sellers and replace them with the new Pico 2 stepping A4's. At the rate our local supplier is now depleting their A2 Pico 2 stock levels it could be **YEARS** before an updated Pico 2 can be ordered.
 
 <img width="100" height="98" alt="RP2350A-Stepping A4" src="https://github.com/user-attachments/assets/7c772ca4-942e-49b2-8e8e-b996ab0cb507" />
 
