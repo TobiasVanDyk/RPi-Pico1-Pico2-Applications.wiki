@@ -2,6 +2,8 @@
 
 For more news about the UK's modular reactors read [**here**](https://www.centrica.com/media-centre/news/2025/centrica-and-x-energy-agree-to-deploy-uk-s-first-advanced-modular-reactors/), and then ask why are the South African PBMR contribution - such as represented by X-energy’s Chief Scientist [**Eben Mulder**](https://x-energy.com/team/eben-mulder) and X-energy’s Vice President (Reactor Development) [**Martin van Staden**](https://x-energy.com/team/martin-van-staden), ignored?
 
+<img width="100" height="800" alt="Our design team brings decades of experience" src="https://github.com/user-attachments/assets/d95b7990-489d-4415-a0e7-cba03eb452c0" />
+
 - **Pico 2's (old stepping A2) have been acquired from the local Pishop.co.za** as soon a they were first released here in August 2024.
 
 **Note that the Touch Macro Pad code presented below works fine for a Pico 2 (A2), provided the touch frequency is set to below 2.5MHz and setting it to 1 MHz or even 250kHz works fine**. Translating the Pico 1 RTC code into TimeLib.h code has been completed. I am patiently waiting for Pico 2 stepping A4's to be available in my country to test whether the touch frequency can be increased.
