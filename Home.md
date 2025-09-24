@@ -2,7 +2,7 @@
 
 For more news about the UK's modular reactors read [**here**](https://www.centrica.com/media-centre/news/2025/centrica-and-x-energy-agree-to-deploy-uk-s-first-advanced-modular-reactors/), and then ask why are the South African PBMR contribution - such as represented by X-energy’s Chief Scientist [**Eben Mulder**](https://x-energy.com/team/eben-mulder) and X-energy’s Vice President (Reactor Development) [**Martin van Staden**](https://x-energy.com/team/martin-van-staden), ignored?
 
-<img width="100" height="800" alt="Our design team brings decades of experience" src="https://github.com/user-attachments/assets/d95b7990-489d-4415-a0e7-cba03eb452c0" />
+<img width="100" height="80" src="https://github.com/user-attachments/assets/d95b7990-489d-4415-a0e7-cba03eb452c0" />
 
 - **Pico 2's (old stepping A2) have been acquired from the local Pishop.co.za** as soon a they were first released here in August 2024.
 
