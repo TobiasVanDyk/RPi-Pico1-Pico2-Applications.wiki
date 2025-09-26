@@ -10,7 +10,7 @@ It would have been really nice - and it would be the optimal (Note A4) business 
 
 <img width="100" height="98" alt="RP2350A-Stepping A4" src="https://github.com/user-attachments/assets/7c772ca4-942e-49b2-8e8e-b996ab0cb507" />
 
-**RP2350A and RP2350B Stepping A4's** are available from almost everywhere except South Africa such as [**ThePiHut**](https://thepihut.com/products/raspberry-pi-rp2350a-microcontroller?srsltid=AfmBOooBJFMLev5FbuZd6v1tMqpe1C8VImPtfPGXbpII2VWejFAKfto7), [**Pimoroni**](https://shop.pimoroni.com/products/rp2350?variant=55092285997435), and [**JLCPD**](https://jlcpcb.com/raspberry-pi-rp2350).
+**Chip package RP2350A and RP2350B Stepping A4's** are available from almost everywhere including [**South Africa**](https://www.pishop.co.za/store/raspberry-pi-pico_0/rp2354-a4-sample-kit), and also such as [**ThePiHut**](https://thepihut.com/products/raspberry-pi-rp2350a-microcontroller?srsltid=AfmBOooBJFMLev5FbuZd6v1tMqpe1C8VImPtfPGXbpII2VWejFAKfto7), [**Pimoroni**](https://shop.pimoroni.com/products/rp2350?variant=55092285997435), and [**JLCPD**](https://jlcpcb.com/raspberry-pi-rp2350).
 
 **Note A4** *They can even be re-worked there, fitted with RP2350 A4 chips, and sold at a premium to cover the additional costs.*
 
