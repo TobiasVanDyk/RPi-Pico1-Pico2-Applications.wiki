@@ -145,6 +145,7 @@ With:
 <img width="20" height="20" src="https://github.com/user-attachments/assets/623b4efd-7c89-4d7e-8a1b-9655fe6e8857" /> 
 <img width="20" height="20" src="https://github.com/user-attachments/assets/4a77ff78-d417-42c4-afe3-31f5d65113f4" /> 
 Even with the well-designed Material Design icons it is not always possible to guess the function from just the pictogram - for example study the [**Audio**](https://pictogrammers.com/library/mdi/category/audio/) and [**Music**](https://pictogrammers.com/library/mdi/category/music/) icon-sets.
+<br>
 
 - **Win11 24H2 new icon-bar with labels is good!** - but you do not need icons here - they could have used buttons labelled **Cut-Copy-Rename-Delete**.
 
