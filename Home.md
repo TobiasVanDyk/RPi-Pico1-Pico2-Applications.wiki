@@ -2,10 +2,6 @@
 <img width="640" height="360" alt="Macro Touch LCD" src="https://github.com/user-attachments/assets/58fc64e4-e26e-40a2-bf93-8e80739cf8b6" />
 <br>
 
-- Surely as the United Kingdom  is now planning to use (originally) South African developed modular and easily deployed and extended, **Nuclear Pebble Bed technology (PBMR)**, they should reciprocate and make their **closely guarded Pico 2 stepping A4's also available here**. 
-
-<img width="20" height="20" src="https://github.com/user-attachments/assets/d95b7990-489d-4415-a0e7-cba03eb452c0" /> For more news about the UK's modular reactors read [**here**](https://www.centrica.com/media-centre/news/2025/centrica-and-x-energy-agree-to-deploy-uk-s-first-advanced-modular-reactors/), and note the South African PBMR contribution - such as represented by X-energy’s Chief Scientist [**Eben Mulder**](https://x-energy.com/team/eben-mulder) and X-energy’s Vice President (Reactor Development) [**Martin van Staden**](https://x-energy.com/team/martin-van-staden) <br>
-
 - **Pico 2's (old stepping A2) have been acquired from the local Pishop.co.za** as soon a they were first released here in August 2024.
 
 **Note that the Touch Macro Pad code presented below works fine for a Pico 2 (A2), provided the touch frequency is set to below 2.5MHz and setting it to 1 MHz or even 250kHz works fine**. Translating the Pico 1 RTC code into TimeLib.h code has been completed. I am patiently waiting for Pico 2 stepping A4's to be available in my country to test whether the touch frequency can be increased.
@@ -211,5 +207,7 @@ Similarly at [Visrealm](https://github.com/visrealm/no-OS-FatFS-SD-SDIO-SPI-RPi-
     D2_gpio = D0_gpio + 2;
     D3_gpio = D0_gpio + 3;
 
- 
+- Surely as the United Kingdom  is now planning to use (originally) South African developed modular and easily deployed and extended, **Nuclear Pebble Bed technology (PBMR)**, they should reciprocate and make their **closely guarded Pico 2 stepping A4's also available here**. 
+
+<img width="20" height="20" src="https://github.com/user-attachments/assets/d95b7990-489d-4415-a0e7-cba03eb452c0" /> For more news about the UK's modular reactors read [**here**](https://www.centrica.com/media-centre/news/2025/centrica-and-x-energy-agree-to-deploy-uk-s-first-advanced-modular-reactors/), and note the South African PBMR contribution - such as represented by X-energy’s Chief Scientist [**Eben Mulder**](https://x-energy.com/team/eben-mulder) and X-energy’s Vice President (Reactor Development) [**Martin van Staden**](https://x-energy.com/team/martin-van-staden) <br> 
 
