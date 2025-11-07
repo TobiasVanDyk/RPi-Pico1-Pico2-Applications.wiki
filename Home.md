@@ -19,6 +19,8 @@ It would have been really nice - and it would be the optimal (Note A4) business 
 
 [PowerAutomateDesktopSendKeys.zip](https://github.com/user-attachments/files/20551388/PowerAutomateDesktopSendKeys.zip)
 
+- **Symbols Sets: With the ability to select from up to 10 different symbol-sets, each with 108 symbols it is now easy to add dedicated keys for **em-and en-dash**. En dash (–): Type 2013 followed by Alt+X. Em dash (—): Type 2014 followed by Alt+X.   
+
 - **1 million nKeys macros:** This is a very large number of macros to select and configure. At 1000 macros per day (for example for a 10 hour working day it is 100 macros per hour), it will take three years to configure 1 million macros.  
 
 - **Caps-Num-Scroll-Lock handling:** An interlock was added to this that solves the occasional freezing (note 1), of the TouchPad when booting with a simultaneous change in the state Caps-Num-Scroll-Lock keys. Note 1: Windows 11 does not handle the Caps-Scroll-Lock callback correctly (Linux Debian/Ubuntu/Mint and Windows 10 do), and the freezing referred to is as a result of this. Also see [**Detect OS using CapsNumScroll Lock**](https://github.com/joelsernamoreno/ESP32Sx-DetectOS).
