@@ -19,7 +19,18 @@ It would have been really nice - and it would be the optimal (Note A4) business 
 
 [PowerAutomateDesktopSendKeys.zip](https://github.com/user-attachments/files/20551388/PowerAutomateDesktopSendKeys.zip)
 
-- **Symbols Sets:** With the ability to select from up to 10 different symbol-sets, each with 108 symbols it is now easy to add dedicated keys for **em-and en-dash**. En dash (–): Type 2013 followed by Alt+X. Em dash (—): Type 2014 followed by Alt+X.   
+- **Symbols Sets:** With the ability to select from up to 10 different symbol-sets, each with 108 symbols it is now easy to add dedicated keys for **em-and en-dash**. En dash (–): Type 2013 followed by Alt+X. Em dash (—): Type 2014 followed by Alt+X.
+
+  As an alternative to using the symbol-sets pages any of the 25 M keys can also be programmed to send Unicode Alt+X codes such as:
+    En dash: Type 2013 followed by Alt+X.
+    Em dash: Type 2014 followed by Alt+X. 
+1. Program key M8 with the string 2014:
+   Dst M008 white, [012]3x[ADD][012]1x[ADD][012]2x[ADD][345]2x[ADD][EXE][Up]
+2. Program key M9 with the macro Altx:
+   Dst M009 white, [ALT]1x[ADD][vwx]3x[ADD][EXE][Up]
+3. Program key M10 with the Linklist m8m9:
+   Dst M010 white, [mno]1x[ADD][[012]1x[ADD][678]3x[ADD][mno]1x[ADD][[012]1x[ADD][9+-]1x[ADD][Lnk]
+Pressing Key [M10] in MS Word will then type Em dash. Note that it will make more sense to program files a8, and a9 rather than m8 and m9.
 
 - **1 million nKeys macros:** This is a very large number of macros to select and configure. At 1000 macros per day (for example for a 10 hour working day it is 100 macros per hour), it will take three years to configure 1 million macros.  
 
