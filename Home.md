@@ -35,6 +35,16 @@ It would have been really nice - and it would be the optimal (Note A4) business 
 Pressing Key [M10] in MS Word will then type Em dash. 
 Note that it will make more sense to program files a8, and a9 rather than m8 and m9.
 
+The alternative is use the Numpad keys with Numlock ON and then press Alt + 0151 for em-dash
+This can be programmed as:
+```
+keycode[0] = Kp0; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); //usb_hid.keyboardRelease(HIDKbrd); delay(dt25);
+                                        keycode[0] = Kp1; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); //usb_hid.keyboardRelease(HIDKbrd); delay(dt25);
+                                        keycode[0] = Kp5; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); //usb_hid.keyboardRelease(HIDKbrd); delay(dt25);
+                                        keycode[0] = Kp1; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); //usb_hid.keyboardRelease(HIDKbrd); delay(dt25); 
+                                        usb_hid.keyboardRelease(HIDKbrd); delay(dt25);
+```
+
 - **1 million nKeys macros:** This is a very large number of macros to select and configure. At 1000 macros per day (for example for a 10 hour working day it is 100 macros per hour), it will take three years to configure 1 million macros.  
 
 - **Caps-Num-Scroll-Lock handling:** An interlock was added to this that solves the occasional freezing (note 1), of the TouchPad when booting with a simultaneous change in the state Caps-Num-Scroll-Lock keys. Note 1: Windows 11 does not handle the Caps-Scroll-Lock callback correctly (Linux Debian/Ubuntu/Mint and Windows 10 do), and the freezing referred to is as a result of this. Also see [**Detect OS using CapsNumScroll Lock**](https://github.com/joelsernamoreno/ESP32Sx-DetectOS).
