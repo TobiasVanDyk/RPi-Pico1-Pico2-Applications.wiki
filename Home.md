@@ -35,14 +35,14 @@ It would have been really nice - and it would be the optimal (Note A4) business 
 Pressing Key [M10] in MS Word will then type Em dash. 
 Note that it will make more sense to program files a8, and a9 rather than m8 and m9.
 
-The alternative is use the Numpad keys with Numlock ON and then press Alt + 0151 for em-dash
+The alternative is use the Numpad keys with Numlock ON and then press Alt + 0151 for em-dash in MSWord.
 This can be programmed as:
 ```
-keycode[0] = Kp0; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); //usb_hid.keyboardRelease(HIDKbrd); delay(dt25);
-                                        keycode[0] = Kp1; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); //usb_hid.keyboardRelease(HIDKbrd); delay(dt25);
-                                        keycode[0] = Kp5; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); //usb_hid.keyboardRelease(HIDKbrd); delay(dt25);
-                                        keycode[0] = Kp1; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); //usb_hid.keyboardRelease(HIDKbrd); delay(dt25); 
-                                        usb_hid.keyboardRelease(HIDKbrd); delay(dt25);
+keycode[0] = Kp0; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); 
+keycode[0] = Kp1; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); 
+keycode[0] = Kp5; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); 
+keycode[0] = Kp1; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); 
+usb_hid.keyboardRelease(HIDKbrd); delay(dt25);
 ```
 
 - **1 million nKeys macros:** This is a very large number of macros to select and configure. At 1000 macros per day (for example for a 10 hour working day it is 100 macros per hour), it will take three years to configure 1 million macros.  
