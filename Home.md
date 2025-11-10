@@ -43,6 +43,10 @@ keycode[0] = Kp1; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25
 keycode[0] = Kp5; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); 
 keycode[0] = Kp1; usb_hid.keyboardReport(HIDKbrd, ModAltL, keycode);  delay(dt25); 
 usb_hid.keyboardRelease(HIDKbrd); delay(dt25);
+
+Another alternative in the MacroEditor (ensure Numlock is ON):
+Press [AlT][ADD][KPd]1x[ADD][KPd]2x][ADD][KPd]6x[ADD][KPd]2x[ADD][Snd] to send em-dash to MSWord
+The hex code in the buffer is then E2 62 59 5D 59 which is ALT + KeyPad 0151
 ```
 
 - **1 million nKeys macros:** This is a very large number of macros to select and configure. At 1000 macros per day (for example for a 10 hour working day it is 100 macros per hour), it will take three years to configure 1 million macros.  
