@@ -2,15 +2,15 @@
 <img width="640" height="360" alt="Macro Touch LCD" src="https://github.com/user-attachments/assets/58fc64e4-e26e-40a2-bf93-8e80739cf8b6" />
 <br>
 
-- **Pico 2's (old stepping A2) have been acquired from the local Pishop.co.za** as soon a they were first released here in August 2024.
+- **Pico 2's (only the old stepping A2 are available from them currently - and from what I can extrapolate, for many years into the future), have been acquired from the local Pishop.co.za**, as soon a they were first released here in August 2024.
 
-**Note that the Touch Macro Pad code presented below works fine for a Pico 2 (A2), provided the touch frequency is set to below 2.5MHz and setting it to 1 MHz or even 250kHz works fine**. Translating the Pico 1 RTC code into TimeLib.h code has been completed. I am patiently waiting for Pico 2 stepping A4's to be available in my country to test whether the touch frequency can be increased.
+**Note that the Touch Macro Pad code presented below works fine for a Pico 2 (A2), provided the touch frequency is set to below 2.5MHz and setting it to 1 MHz or even 250kHz works fine**. Translating the Pico 1 RTC code into TimeLib.h code has been completed. I am (im)patiently waiting for Pico 2 stepping A3/A4's to be available here to check whether the touch frequency can be increased.
 
-It would have been really nice - and it would be the optimal (Note A4) business decision - for Raspberry Pi to withdraw all old stepping A2 Pico 2's from their re-sellers and replace them with the new Pico 2 stepping A4's. At the rate our local supplier is now depleting their A2 Pico 2 stock levels it could be **YEARS** before an updated Pico 2 can be ordered.
+It would have been really nice - and it would be an optimal (Note A4) business decision - for Raspberry Pi to withdraw all old stepping A2 Pico 2's from their re-sellers and replace them with the new Pico 2 stepping A4's. At the rate our local supplier is now depleting their A2 Pico 2 stock levels it could be **3 OR MORE YEARS** before an updated Pico 2 can be bought.
 
 <img width="100" height="98" alt="RP2350A-Stepping A4" src="https://github.com/user-attachments/assets/7c772ca4-942e-49b2-8e8e-b996ab0cb507" />
 
-**Chip package RP2350A and RP2350B Stepping A4's** are available from almost everywhere including [**South Africa**](https://www.pishop.co.za/store/raspberry-pi-pico_0/rp2354-a4-sample-kit), and also such as [**ThePiHut**](https://thepihut.com/products/raspberry-pi-rp2350a-microcontroller?srsltid=AfmBOooBJFMLev5FbuZd6v1tMqpe1C8VImPtfPGXbpII2VWejFAKfto7), [**Pimoroni**](https://shop.pimoroni.com/products/rp2350?variant=55092285997435), and [**JLCPD**](https://jlcpcb.com/raspberry-pi-rp2350).
+**Chip package RP2350A and RP2350B Stepping A4's** are available from almost everywhere including [**South Africa**](https://www.pishop.co.za/store/raspberry-pi-pico_0/rp2354-a4-sample-kit), and also places such as [**ThePiHut**](https://thepihut.com/products/raspberry-pi-rp2350a-microcontroller?srsltid=AfmBOooBJFMLev5FbuZd6v1tMqpe1C8VImPtfPGXbpII2VWejFAKfto7), [**Pimoroni**](https://shop.pimoroni.com/products/rp2350?variant=55092285997435), and [**JLCPD**](https://jlcpcb.com/raspberry-pi-rp2350).
 
 **Note A4** *They can even be re-worked there, fitted with RP2350 A4 chips, and sold at a premium to cover the additional costs.*
 
