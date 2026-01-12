@@ -1,5 +1,5 @@
 - **PC based configuration tool for the Pico Touch LCD** in very early stages attached below - will develop over the next few years.
-[Serial2Pico.zip](https://github.com/user-attachments/files/24574057/Serial2Pico.zip)<br>
+Download: [**Serial2Pico.zip**](https://github.com/user-attachments/files/24574057/Serial2Pico.zip)<br>
 
 ![Pico3Serial1](https://github.com/user-attachments/assets/367580d4-48d4-4939-bfd0-55d84a02732e)
 ![Pico3Serial2](https://github.com/user-attachments/assets/832a7890-27e5-4801-b83b-2c5710b79556)
