@@ -1,9 +1,12 @@
 - **PC based configuration tool for the Pico Touch LCD** in very early stages attached below - will develop over the next few years.
-Download: [**Serial2Pico.zip**](https://github.com/user-attachments/files/24598283/Serial2Pico.zip). (Running the executable the first time will download and install .Net 8 run times.)
+Download: [**Serial2Pico.zip**](https://github.com/user-attachments/files/24622033/Serial2Pico.zip). (Running the executable the first time will download and install .Net 8 run times.)
+
 <img width="578" height="476" alt="Serial2Pico4" src="https://github.com/user-attachments/assets/d005082e-b59c-48bd-84cb-ad8c64a7b77b" />
+<img width="578" height="476" alt="Serial2Pico5" src="https://github.com/user-attachments/assets/ed8014a9-504e-4806-831c-76b8c68c322b" />
 
 <img width="640" height="360" alt="Macro Touch LCD" src="https://github.com/user-attachments/assets/58fc64e4-e26e-40a2-bf93-8e80739cf8b6" />
 <br>
+
 
 - **Pico 2's (only the old stepping A2 are available from them currently - and from what I can extrapolate, for many years into the future), have been acquired from the local Pishop.co.za**, as soon a they were first released here in August 2024.
 
