@@ -1,8 +1,9 @@
 - **PC based configuration tool for the Pico Touch LCD** in very early stages attached below - will develop over the next few years.
-Download: [**Serial2Pico.zip**](https://github.com/user-attachments/files/24622033/Serial2Pico.zip). (Running the executable the first time will download and install .Net 8 run times.)
+Download: [**Serial2Pico.zip**](https://github.com/user-attachments/files/24642765/Serial2Pico.zip). (Running the executable the first time will download and install .Net 8 run times.)
 
 <img width="578" height="476" alt="Serial2Pico4" src="https://github.com/user-attachments/assets/d005082e-b59c-48bd-84cb-ad8c64a7b77b" />
-<img width="578" height="476" alt="Serial2Pico5" src="https://github.com/user-attachments/assets/ed8014a9-504e-4806-831c-76b8c68c322b" />
+
+<img width="578" height="476" alt="Serial2Pico6" src="https://github.com/user-attachments/assets/b9c218cf-c133-484d-97bc-ec4d5a71be27" />
 
 <img width="640" height="360" alt="Macro Touch LCD" src="https://github.com/user-attachments/assets/58fc64e4-e26e-40a2-bf93-8e80739cf8b6" />
 <br>
