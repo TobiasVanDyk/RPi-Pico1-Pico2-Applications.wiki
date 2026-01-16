@@ -3,7 +3,7 @@ Download: [**Serial2Pico.zip**](https://github.com/user-attachments/files/246678
 
 Serial2Pico loads the current button defintions, labels, Layouts and Layers configuration from the TouchLCD when the Get Config button is pressed. This needs a newer version of the TouchLCD firmwware than is currently uploaded.[**Serial2Pico2.zip**](https://github.com/user-attachments/files/24682706/Serial2Pico2.zip)
 
-
+<img width="578" height="476" alt="Serial2Pico20" src="https://github.com/user-attachments/assets/391a0c92-7456-4b55-882c-2e122a60a3fd" />
 <img width="578" height="423" alt="Serial2Pico11" src="https://github.com/user-attachments/assets/e454aacf-9d81-4899-8bc9-94fa8ece6785" />
 <img width="578" height="423" alt="Serial2Pico12" src="https://github.com/user-attachments/assets/11eb924b-c3f8-43b9-8d3f-1243afb6c7af" />
 
