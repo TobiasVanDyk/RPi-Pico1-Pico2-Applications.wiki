@@ -1,6 +1,6 @@
 - **A PC Windows-based configuration tool for the Pico Touch LCD** in its very early development stages is and are, attached below - it will be developed over the next few months if not years. Download: [**Serial2Pico.zip**](https://github.com/user-attachments/files/24667870/Serial2Pico.zip). Additional tabs that will be added include configurations tabs for the Power and Macro Timer-Clocks, a tab for associating PC apps with macros, and a general configuration tab for various parameters such as LCD timeouts etc. *Note that running the executable the first time will download and install .Net 8 run times.*
 
-Note that much of the code (but not the tab layout design), has been with the help of Google (Gemini?), and mostly various Copilot magical incantations such as the GitHub, Windows 11, and Visual Studio ones.
+Much of the code (but not the tab layout design), has been with the help of Google (Gemini?), and mostly various Copilot magical incantations such as the GitHub, Windows 11, and Visual Studio ones.
 
 A standalone PC clone of the TouchLCD is also planned for the far, far future - probably when humanoid robots wandering the streets are a common occurrence.
 
