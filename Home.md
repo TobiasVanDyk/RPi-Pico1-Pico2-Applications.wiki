@@ -1,6 +1,9 @@
 - **PC based configuration tool for the Pico Touch LCD** in very early stages attached below - will develop over the next few years.
 Download: [**Serial2Pico.zip**](https://github.com/user-attachments/files/24667870/Serial2Pico.zip). (Running the executable the first time will download and install .Net 8 run times.)
 
+Serial2Pico loads the current button defintions, labels, Layouts and Layers configuration from the TouchLCD when the Get Config button is pressed. This needs a newer version of the TouchLCD firmwware than is currently uploaded.[**Serial2Pico2.zip**](https://github.com/user-attachments/files/24682706/Serial2Pico2.zip)
+
+
 <img width="578" height="423" alt="Serial2Pico11" src="https://github.com/user-attachments/assets/e454aacf-9d81-4899-8bc9-94fa8ece6785" />
 <img width="578" height="423" alt="Serial2Pico12" src="https://github.com/user-attachments/assets/11eb924b-c3f8-43b9-8d3f-1243afb6c7af" />
 
