@@ -2,7 +2,7 @@
 
 Note that much of the code (but not the tab layout design), has been with the help of Google (Gemini?), and mostly various Copilot magical incantations such as the GitHub, Windows 11, and Visual Studio ones.
 
-A standalone PC clone of the TouchLCD is also planned for the far, far future.
+A standalone PC clone of the TouchLCD is also planned for the far, far future - probably when humanoid robots wandering the streets are a common occurrence.
 
 **Serial2Pico2** loads the current button definitions, labels, Layouts and Layers configuration from the TouchLCD as either raw data or text data, when the Get Config button on the Main tab of Serial2Pico is pressed. This *needs a newer version of the TouchLCD firmware than is currently uploaded*, but can be used with the older firmware as it has many improvements such as the hex-view option of received serial data as space separated hex values, and fixing the occasional extra line feeds of received text lines as shown on the older Main tab below. Download: [**Serial2Pico2.zip**](https://github.com/user-attachments/files/24682706/Serial2Pico2.zip)
 
