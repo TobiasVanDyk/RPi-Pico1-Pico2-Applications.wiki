@@ -4,7 +4,7 @@ Much of the code (but not the tab layout design), has been with the help of Goog
 
 A standalone PC clone of the TouchLCD is also planned for the far, far future - probably when humanoid robots wandering the streets are a common occurrence.
 
-**Serial2Pico1and2** loads the current button definitions, labels, Layouts and Layers configuration from the TouchLCD as either raw data or text data, when the Get Config button on the Main tab of Serial2Pico is pressed. This *needs a newer version of the TouchLCD firmware than is currently uploaded*, but can be used with the older firmware but then with fewer options. Download: [**Serial2Pico.zip**](https://github.com/user-attachments/files/24736120/Serial2Pico.zip). The new firmware is available in the TouchLCD section.
+**Serial2Pico1and2** loads the current button definitions, labels, Layouts and Layers configuration from the TouchLCD as either raw data or text data, when the Get Config button on the Main tab of Serial2Pico is pressed. This *needs a newer version of the TouchLCD firmware than is currently uploaded*, but can be used with the older firmware but then with fewer options. Download: [**Serial2Pico.zip**](https://github.com/user-attachments/files/24743087/Serial2Pico.zip). The new firmware is available in the TouchLCD section.
 
 <img width="578" height="476" alt="Serial2Pico20" src="https://github.com/user-attachments/assets/391a0c92-7456-4b55-882c-2e122a60a3fd" />
 <img width="578" height="423" alt="Serial2Pico12" src="https://github.com/user-attachments/assets/11eb924b-c3f8-43b9-8d3f-1243afb6c7af" />
