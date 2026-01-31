@@ -6,8 +6,9 @@ A standalone PC clone of the TouchLCD is also planned for the far, far future - 
 
 **Serial2Pico1and2** loads the current button definitions, labels, Layouts and Layers configuration from the TouchLCD as either raw data or text data, when the Get Config button on the Main tab of Serial2Pico is pressed. This *needs a newer version of the TouchLCD firmware than is currently uploaded*, but can be used with the older firmware but then with fewer options. Download: [**Serial2Pico15.zip**](https://github.com/user-attachments/files/24983527/Serial2Pico15.zip). The new firmware is available in the TouchLCD section.
 
-<img width="578" height="476" alt="Serial2Pico20" src="https://github.com/user-attachments/assets/391a0c92-7456-4b55-882c-2e122a60a3fd" />
-<img width="578" height="423" alt="Serial2Pico12" src="https://github.com/user-attachments/assets/11eb924b-c3f8-43b9-8d3f-1243afb6c7af" />
+<img width="578" height="473" alt="Win10-2" src="https://github.com/user-attachments/assets/5e224380-53e5-42e9-85e5-56dc52e608e5" />
+<img width="578" height="473" alt="Win10-1" src="https://github.com/user-attachments/assets/c3df4ac8-f15c-4e8c-94dc-cb24de1bfab7" />
+
 
 <img width="578" alt="Macro Touch LCD" src="https://github.com/user-attachments/assets/58fc64e4-e26e-40a2-bf93-8e80739cf8b6" />
 <br>
