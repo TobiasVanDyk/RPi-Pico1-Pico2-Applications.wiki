@@ -1,4 +1,4 @@
-- To delete folders using the PC App add to // before the name then select the name and the two slahes, right-click and choose delete file. The directory must be empty. To delete the files inside the directory type the directory name in the combobox in the Config tab as /folder/ then press list files. From there you can select files inside the folder to delete.
+- To delete folders using the PC App add to // before the name then select the name and the two slashes, right-click and choose delete file. The directory must be empty. To delete the files inside the directory type the directory name in the combobox in the Config tab as /folder/ then press list files. From there you can select files inside the folder to delete.
 <img width="582" height="482" alt="delete-folders" src="https://github.com/user-attachments/assets/d7527ee7-5e40-4548-a287-d178cd320c3b" />
 
 
