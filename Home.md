@@ -1,3 +1,7 @@
+- he picture shows the three ways in which the Pico can send simultaneous HID keypresses - two using the modifier byte and one without the byte. The FE option in the Pico firmware is currently being tested.
+<img width="578" height="423" alt="3HIDModReport" src="https://github.com/user-attachments/assets/5d6bea49-d2de-42cc-9775-812011d5270a" />
+
+
 - To delete folders using the PC App add to // before the name then select the name and the two slashes, right-click and choose delete file. The directory must be empty. To delete the files inside the directory type the directory name in the combobox in the Config tab as /folder/ then press list files. From there you can select files inside the folder to delete.
 <img width="582" height="482" alt="delete-folders" src="https://github.com/user-attachments/assets/d7527ee7-5e40-4548-a287-d178cd320c3b" />
 
