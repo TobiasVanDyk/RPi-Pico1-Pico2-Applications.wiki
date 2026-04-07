@@ -1,3 +1,6 @@
+
+[Exercise1.pdf](https://github.com/user-attachments/files/26537014/Exercise1.pdf)
+
 - The picture below shows the three ways in which the Pico can send simultaneous HID keypresses - two using the modifier byte and one without the byte. The FE option in the Pico firmware is currently being tested.
 <img width="578" height="423" alt="3HIDModReport" src="https://github.com/user-attachments/assets/5d6bea49-d2de-42cc-9775-812011d5270a" />
 
