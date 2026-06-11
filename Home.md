@@ -1,3 +1,5 @@
+A number of different GPIO expanders are being added to the Touch-macro-pad and a the PC App has a PLC-styled configuration tab. Auto-device discovery is also added.
+<img width="578" height="476" alt="gpioexpand" src="https://github.com/user-attachments/assets/3853c192-2481-4085-97fe-3648b4d547b7" />
 
 [Exercise1.pdf](https://github.com/user-attachments/files/26537014/Exercise1.pdf)
 
