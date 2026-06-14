@@ -1,4 +1,4 @@
-A number of different GPIO expanders are being added to the Touch-macro-pad and a the PC App has a PLC-styled configuration tab. Auto-device discovery is also added.
+A number of different GPIO expanders are being added to the Touch-macro-pad and a the PC App has a PLC-styled configuration tab with input (0 or) and output(2) selection. Delays and repeat functions are currently global but will be changed to GPIO-specific. PC-App I/O control is through a right-click on a pin. Auto-device discovery is enabled.
 <img width="578" height="423" alt="GPIOExp3" src="https://github.com/user-attachments/assets/85bcd529-bbc8-41ca-8ac5-eadea71aeef1" />
 <img width="578" height="423" alt="GPIOExp2" src="https://github.com/user-attachments/assets/ed3cfc17-1adc-4623-bdc2-819f90a36436" />
 
