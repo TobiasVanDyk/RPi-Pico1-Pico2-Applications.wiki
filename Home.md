@@ -1,4 +1,5 @@
-- Added up to 10 Sparkfun Twist Encoder i2c devices - default is 2 but change #define twX 2 to the required number 0-9 of twistDevices. If more than one Twist device choose which Twist device to configure and control with the star commands through \*tc\*\*n with n = 0-9 where 0 is when one Twist device connected. For example four Twist devices connected but control the second device through starcodes and the PC App, then use \*tc\*\*1. Note that the Sparkfun Twist library contains a curve-ball here: `` boolean TWIST::begin(TwoWire &wirePort, uint8_t deviceAddress)
+- Added up to 10 Sparkfun Twist Encoder i2c devices - default is 2 but change #define twX 2 to the required number 0-9 of twistDevices. If more than one Twist device choose which Twist device to configure and control with the star commands through \*tc\*\*n with n = 0-9 where 0 is when one Twist device connected. For example four Twist devices connected but control the second device through starcodes and the PC App, then use \*tc\*\*1. Note that the Sparkfun Twist library contains a curve-ball here: 
+`` boolean TWIST::begin(TwoWire &wirePort, uint8_t deviceAddress)
 {
   _i2cPort = &wirePort;
   _i2cPort->begin();  // This resets any setClock() the user may have done
