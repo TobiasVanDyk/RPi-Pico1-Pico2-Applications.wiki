@@ -14,13 +14,14 @@ Flash Files (Number Name Size):
 Press [k] then pres [*Cm] until *se* shows then press [EXE] to enable serial comms
 Open the PC App and in the comfig tab make sure that the serial comms markers are < and > else enter them and press [Change]
 In the Comms tab select the Comms port (not COM1) the baudrate 115200 and in the config tab slect the PC folder where your Symbols Json file is located. Close and re-open the PC App then press Open Port in the Comms tab.
-[Case-and-Construction-Details-35LCDPico2.zip](https://github.com/user-attachments/files/29392592/Case-and-Construction-Details-35LCDPico2.zip)
+
+[**Case-and-Construction-Details-35LCDPico2.zip**](https://github.com/user-attachments/files/29392592/Case-and-Construction-Details-35LCDPico2.zip)
 
 <img width="513" height="342" alt="i2c Expansion headers" src="https://github.com/user-attachments/assets/bd7f48f1-9926-4171-ae70-ff793e5bc76e" />
-<img width="1200" height="689" alt="Pic2" src="https://github.com/user-attachments/assets/ba7059b9-dd6b-4b6b-9a15-d894c233aba3" />
-<img width="1200" height="809" alt="Pic10" src="https://github.com/user-attachments/assets/18def93d-dd13-467b-a8a9-bf771ccfb8c4" />
-<img width="1200" height="648" alt="Pic11" src="https://github.com/user-attachments/assets/b03a2b28-50d4-4c54-b1b5-7e5849c0c0e5" />
-<img width="1200" height="1018" alt="Pic12" src="https://github.com/user-attachments/assets/02615f0a-8b10-4a90-9579-0b30005e5fa1" />
+<img width="800" alt="Pic2" src="https://github.com/user-attachments/assets/ba7059b9-dd6b-4b6b-9a15-d894c233aba3" />
+<img width="800" alt="Pic10" src="https://github.com/user-attachments/assets/18def93d-dd13-467b-a8a9-bf771ccfb8c4" />
+<img width="800" alt="Pic11" src="https://github.com/user-attachments/assets/b03a2b28-50d4-4c54-b1b5-7e5849c0c0e5" />
+<img width="800" alt="Pic12" src="https://github.com/user-attachments/assets/02615f0a-8b10-4a90-9579-0b30005e5fa1" />
 
 
 - Added up to 10 Sparkfun Twist Encoder i2c devices - default is 2 but change #define twX 2 to the required number 0-9 of twistDevices. If more than one Twist device choose which Twist device to configure and control with the star commands through \*tc\*\*n with n = 0-9 where 0 is when one Twist device connected. For example four Twist devices connected but control the second device through starcodes and the PC App, then use \*tc\*\*1. Note that the Sparkfun Twist library contains a curve-ball here:<br>
