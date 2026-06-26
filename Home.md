@@ -1,3 +1,28 @@
+- New 3D-case and detailed construction notes:
+Cut three header strips of 10, 10, and 2 and solder it to the RPi Pico 2 pin 20 to pin 11, pin 21 to pin 30, and the 2 pin header to pins 39 and 38 (no pin to the last pin 30).
+Solder 2 thin 5 cm wires to the bottom of the Pico 2 under the USB socket named tp and tp.
+Format an SDCard of 32GB or 16GB with the files from SDFiles, mcp-files, mathlabels, abdexercise 1 and 2 files and insert it into the SDCard slot (push and click type)
+Insert the Pico 2 into the LCD slot with the two 10 pin rows aligned to the end pins furthest away from the usb socket
+Connect the LCD to the PC - then press and hold the white boot button on the Pico 2 and press the rest button onec, then release the boot button
+Drag the UF2 file to the RP folder in file explorer
+The LCD will show and arrow in the corner press an the arrow tip or just insde the arrowtip for all four arrow, then the LCD will start with Layout 2 and the yellow volume Up and down controls. Open your Arduino IDE and select the serial port other then COM1 that shows. Then open the serial monitor
+and pres [Cfg] then [Vol] then [Cfg] then [Sav]. Chcek on the monitor if 3 flash files and a long list of SDcard files are shown. (The Volume controls can be replaced by [Del] and [Ret] keys.)
+Flash Files (Number Name Size):
+1 Config1 90
+2 TimersData 36
+3 TouchCalData 10
+Press [k] then pres [*Cm] until *se* shows then press [EXE] to enable serial comms
+Open the PC App and in the comfig tab make sure that the serial comms markers are < and > else enter them and press [Change]
+In the Comms tab select the Comms port (not COM1) the baudrate 115200 and in the config tab slect the PC folder where your Symbols Json file is located. Close and re-open the PC App then press Open Port in the Comms tab.
+[Case-and-Construction-Details-35LCDPico2.zip](https://github.com/user-attachments/files/29392592/Case-and-Construction-Details-35LCDPico2.zip)
+
+<img width="513" height="342" alt="i2c Expansion headers" src="https://github.com/user-attachments/assets/bd7f48f1-9926-4171-ae70-ff793e5bc76e" />
+<img width="1200" height="689" alt="Pic2" src="https://github.com/user-attachments/assets/ba7059b9-dd6b-4b6b-9a15-d894c233aba3" />
+<img width="1200" height="809" alt="Pic10" src="https://github.com/user-attachments/assets/18def93d-dd13-467b-a8a9-bf771ccfb8c4" />
+<img width="1200" height="648" alt="Pic11" src="https://github.com/user-attachments/assets/b03a2b28-50d4-4c54-b1b5-7e5849c0c0e5" />
+<img width="1200" height="1018" alt="Pic12" src="https://github.com/user-attachments/assets/02615f0a-8b10-4a90-9579-0b30005e5fa1" />
+
+
 - Added up to 10 Sparkfun Twist Encoder i2c devices - default is 2 but change #define twX 2 to the required number 0-9 of twistDevices. If more than one Twist device choose which Twist device to configure and control with the star commands through \*tc\*\*n with n = 0-9 where 0 is when one Twist device connected. For example four Twist devices connected but control the second device through starcodes and the PC App, then use \*tc\*\*1. Note that the Sparkfun Twist library contains a curve-ball here:<br>
 **boolean TWIST::begin(TwoWire &wirePort, uint8_t deviceAddress)<br>
 {<br>
