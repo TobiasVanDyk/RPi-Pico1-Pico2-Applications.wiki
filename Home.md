@@ -5,15 +5,15 @@ Format an SDCard of 32GB or 16GB with the files from SDFiles, mcp-files, mathlab
 Insert the Pico 2 into the LCD slot with the two 10 pin rows aligned to the end pins furthest away from the usb socket
 Connect the LCD to the PC - then press and hold the white boot button on the Pico 2 and press the reset button once, then release the boot button
 Drag the latest release UF2 file [**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/TobiasVanDyk/RPi-Pico1-Pico2-Applications/blob/main/TouchMacroPadPico/Pico2/Build2/VolumeMacroPad-Pico2-35IPS-339.zip), to the RP folder in file explorer
-The LCD will show and arrow in the corner press an the arrow tip or just inside the arrow-tip for all four arrow, then the LCD will start with Layout 2 and the yellow volume Up and down controls. Open your Arduino IDE and select the serial port other then COM1 that shows. Then open the serial monitor
-and pres [Cfg] then [Vol] then [Cfg] then [Sav]. Check on the monitor if 3 flash files and a long list of SDcard files are shown. (The Volume controls can be replaced by [Del] and [Ret] keys.)
+The LCD will show an arrow in the corner - press an the arrow tip or just inside the arrow-tip, for all four corner arrows, then the LCD will start with Layout 2 and the yellow volume up and down controls. Open your Arduino IDE and select the serial port other then COM1. Then open the serial monitor
+and press [Cfg] then [Vol] then [Cfg] then [Sav]. Check on the serial monitor if 3 flash files and a long list of SDcard files are shown. (The Volume controls can be replaced by [Del] and [Ret] keys.)
 Flash Files (Number Name Size):
 1 Config1 90
 2 TimersData 36
 3 TouchCalData 10
 Press [k] then pres [*Cm] until *se* shows then press [EXE] to enable serial comms
-Open the PC App and in the comfig tab make sure that the serial comms markers are < and > else enter them and press [Change]
-In the Comms tab select the Comms port (not COM1) the baudrate 115200 and in the config tab slect the PC folder where your Symbols Json file is located. Close and re-open the PC App then press Open Port in the Comms tab.
+Open the PC App and in the config tab make sure that the serial comms markers are < and > else enter them and press [Change]
+In the Comms tab select the Comms port (not COM1) the baudrate 115200 and in the config tab select the PC folder where your Symbols JSON file is located. Close and re-open the PC App then press Open Port in the Comms tab.
 
 [**Case-and-Construction-Details-35LCDPico2.zip**](https://github.com/user-attachments/files/29392592/Case-and-Construction-Details-35LCDPico2.zip)
 
