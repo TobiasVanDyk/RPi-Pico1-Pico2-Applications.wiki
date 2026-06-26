@@ -1,4 +1,4 @@
-- New 3D-case and detailed construction notes:
+- **New 3D-case and detailed construction notes:**
 Cut three header strips of 10, 10, and 2 and solder it to the RPi Pico 2 pin 20 to pin 11, pin 21 to pin 30, and the 2 pin header to pins 39 and 38 (no pin to the last pin 30).
 Solder 2 thin 5 cm wires to the bottom of the Pico 2 under the USB socket named tp and tp.
 Format an SDCard of 32GB or 16GB with the files from SDFiles, mcp-files, mathlabels, abdexercise 1 and 2 files and insert it into the SDCard slot (push and click type)
