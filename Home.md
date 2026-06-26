@@ -1,12 +1,12 @@
 - **New 3D-case and detailed construction notes:**
 Cut three header strips of 10, 10, and 2 and solder it to the RPi Pico 2 pin 20 to pin 11, pin 21 to pin 30, and the 2 pin header to pins 39 and 38 (no pin to the last pin 30).
 Solder 2 thin 5 cm wires to the bottom of the Pico 2 under the USB socket named tp and tp.
-Format an SDCard of 32GB or 16GB with the files from SDFiles, mcp-files, mathlabels, abdexercise 1 and 2 files and insert it into the SDCard slot (push and click type)
+Format an SDCard of 32GB or 16GB with the files from SDFiles, mcp-files, mathlabels, and the exercise 1 and 2 files, and insert it into the SDCard slot (push and click type)
 Insert the Pico 2 into the LCD slot with the two 10 pin rows aligned to the end pins furthest away from the usb socket
-Connect the LCD to the PC - then press and hold the white boot button on the Pico 2 and press the rest button onec, then release the boot button
-Drag the UF2 file to the RP folder in file explorer
-The LCD will show and arrow in the corner press an the arrow tip or just insde the arrowtip for all four arrow, then the LCD will start with Layout 2 and the yellow volume Up and down controls. Open your Arduino IDE and select the serial port other then COM1 that shows. Then open the serial monitor
-and pres [Cfg] then [Vol] then [Cfg] then [Sav]. Chcek on the monitor if 3 flash files and a long list of SDcard files are shown. (The Volume controls can be replaced by [Del] and [Ret] keys.)
+Connect the LCD to the PC - then press and hold the white boot button on the Pico 2 and press the reset button once, then release the boot button
+Drag the latest release UF2 file [**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/TobiasVanDyk/RPi-Pico1-Pico2-Applications/blob/main/TouchMacroPadPico/Pico2/Build2/VolumeMacroPad-Pico2-35IPS-339.zip), to the RP folder in file explorer
+The LCD will show and arrow in the corner press an the arrow tip or just inside the arrow-tip for all four arrow, then the LCD will start with Layout 2 and the yellow volume Up and down controls. Open your Arduino IDE and select the serial port other then COM1 that shows. Then open the serial monitor
+and pres [Cfg] then [Vol] then [Cfg] then [Sav]. Check on the monitor if 3 flash files and a long list of SDcard files are shown. (The Volume controls can be replaced by [Del] and [Ret] keys.)
 Flash Files (Number Name Size):
 1 Config1 90
 2 TimersData 36
