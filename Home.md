@@ -21,7 +21,7 @@ In the Comms tab select the Comms port (not COM1) the baudrate 115200 and in the
 <img width="800" alt="Pic2" src="https://github.com/user-attachments/assets/ba7059b9-dd6b-4b6b-9a15-d894c233aba3" />
 <img width="800" alt="Pic10" src="https://github.com/user-attachments/assets/18def93d-dd13-467b-a8a9-bf771ccfb8c4" />
 <img width="800" alt="Pic11" src="https://github.com/user-attachments/assets/b03a2b28-50d4-4c54-b1b5-7e5849c0c0e5" />
-<img width="800" alt="Pic12" src="https://github.com/user-attachments/assets/02615f0a-8b10-4a90-9579-0b30005e5fa1" />
+<img width="800" alt="Pic14" src="https://github.com/user-attachments/assets/11333cee-5b39-4ad2-9c7a-750d5ae8b397" />
 
 
 - Added up to 10 Sparkfun Twist Encoder i2c devices - default is 2 but change #define twX 2 to the required number 0-9 of twistDevices. If more than one Twist device choose which Twist device to configure and control with the star commands through \*tc\*\*n with n = 0-9 where 0 is when one Twist device connected. For example four Twist devices connected but control the second device through starcodes and the PC App, then use \*tc\*\*1. Note that the Sparkfun Twist library contains a curve-ball here:<br>
