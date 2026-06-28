@@ -1,3 +1,9 @@
+- **Double Twist RGB Encoder Case:**
+Note where the Qwiic cable is inserted in the primary Twist (address 0x3F). The secondary Twist use address 0x3E - set with the HW jumper. A third Twist can be added with a software address of 0x3D. Use the shims to adjust for different knob height and depth dimensions.
+[TwistDoubleCase.zip](https://github.com/user-attachments/files/29434340/TwistDoubleCase.zip)
+<img width="800" alt="twist2xA1" src="https://github.com/user-attachments/assets/76bffb9b-c18e-4dec-811e-75fc7ae90e42" />
+<img width="800" alt="twist2xA2" src="https://github.com/user-attachments/assets/6b50e610-ae28-4c07-92bb-94bc4cd94b93" />
+
 - **New 3D-case and detailed construction notes:**
 Cut three header strips of 10, 10, and 2 and solder it to the RPi Pico 2 pin 20 to pin 11, pin 21 to pin 30, and the 2 pin header to pins 39 and 38 (no pin to the last pin 30).
 Solder 2 thin 5 cm wires to the bottom of the Pico 2 under the USB socket named tp and tp.
