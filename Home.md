@@ -4,7 +4,7 @@ The ES8311 codec integrated in the Waveshare RP2350B FT6336 capacitive touch LCD
 <img width="578" height="476" alt="es8311a" src="https://github.com/user-attachments/assets/04a1d57c-089a-4846-8069-6ad531e87040" /><br>
 [RP2350BLCD-ES8311Waveshare.zip](https://github.com/user-attachments/files/30014640/RP2350BLCD-ES8311Waveshare.zip)<br>
 [ES8311WaveshareModifiedLibrary.zip](https://github.com/user-attachments/files/30014725/ES8311WaveshareModifiedLibrary.zip)<br>
-[RP2350BLCD-ES8311ArduinoPico.zip](https://github.com/user-attachments/files/30014977/RP2350BLCD-ES8311ArduinoPico.zip)<br>
+[Pico2A4LCD.zip](https://github.com/user-attachments/files/30015168/Pico2A4LCD.zip)<br>
 <br>
 - **Double Twist RGB Encoder Case:**
 The 3D-case files and shims are attached below. Note where the Qwiic cable is inserted in the primary Twist (address 0x3F). The secondary Twist use address 0x3E - set with the HW jumper. A third Twist can be added with a software address of 0x3D. Use the shims to adjust for different knob height and depth dimensions.<br>
