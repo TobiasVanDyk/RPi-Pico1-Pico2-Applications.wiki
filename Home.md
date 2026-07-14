@@ -1,9 +1,8 @@
 - **ES8311 Codec:**
 The ES8311 codec integrated in the Waveshare RP2350B FT6336 capacitive touch LCD, has been added to the starcode range of functions. For example to play the Virginia Madson 1984 Dune movie introduction use \*ac\*s/wav/dune.wav Both the Waveshare (modified) and Arduino-Pico i2s library-sets were incorporated, but further development will use the Arduino-Pico set. Google Gemini, Open-AI ChatGPT, Microsoft Co-Pilot and Anthropic Claude all contributed heavily in the integration. All required files are in the set of zip files below.
 <img width="578" height="476" alt="image" src="https://github.com/user-attachments/assets/97f804fd-2388-4b74-895b-4f100e50bc0a" />
-<img widt
+<img width="578" height="476" alt="es8311a" src="https://github.com/user-attachments/assets/04a1d57c-089a-4846-8069-6ad531e87040" /><br>
 [RP2350BLCD-ES8311Waveshare.zip](https://github.com/user-attachments/files/30014324/RP2350BLCD-ES8311Waveshare.zip)
-h="578" height="476" alt="es8311a" src="https://github.com/user-attachments/assets/04a1d57c-089a-4846-8069-6ad531e87040" />
 [ES8311WaveshareModifiedLibrary.zip](https://github.com/user-attachments/files/30014340/ES8311WaveshareModifiedLibrary.zip)
 [RP2350BLCD-ES8311ArduinoPico.zip](https://github.com/user-attachments/files/30014353/RP2350BLCD-ES8311ArduinoPico.zip)
 
