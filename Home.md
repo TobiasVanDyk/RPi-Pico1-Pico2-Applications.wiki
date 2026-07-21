@@ -2,7 +2,7 @@
 
 Change the anonymous typedef struct { ... } setup_t; to a named struct:
 
-``
+```
 // before
 typedef struct
 {
@@ -16,7 +16,7 @@ struct setup_t
   String  version = TFT_ESPI_VERSION;
   ...
 };
-``
+```
 That is, drop the typedef keyword and give the struct itself the name setup_t right after struct, then drop the trailing setup_t; after the closing brace. This is exactly the pattern  — and naming the struct directly resolves it cleanly with no behavior change.
 
 
