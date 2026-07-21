@@ -1,3 +1,25 @@
+- **TFT_eSPI warning:** Fix for warning with TFT_eSPI library https://github.com/Bodmer/TFT_eSPI (current version) when compiled with the new arduino-Pico 6.0 https://github.com/earlephilhower/arduino-pico/ (Anthropic Claude):
+
+Change the anonymous typedef struct { ... } setup_t; to a named struct:
+
+``
+// before
+typedef struct
+{
+  String  version = TFT_ESPI_VERSION;
+  ...
+} setup_t;
+
+// after
+struct setup_t
+{
+  String  version = TFT_ESPI_VERSION;
+  ...
+};
+``
+That is, drop the typedef keyword and give the struct itself the name setup_t right after struct, then drop the trailing setup_t; after the closing brace. This is exactly the pattern  — and naming the struct directly resolves it cleanly with no behavior change.
+
+
 - **ES8311 Codec:**
 The ES8311 codec integrated in the Waveshare RP2350B FT6336 capacitive touch LCD, has been added to the starcode range of functions. For example to play the Virginia Madsen 1984 Dune movie narrated introduction use \*ac\*s/wav/dune.wav Both the Waveshare (modified) and Arduino-Pico i2s library-sets were incorporated, but further development will use the Arduino-Pico set. Google Gemini, Open-AI ChatGPT, Microsoft Co-Pilot and Anthropic Claude all contributed heavily in the integration. All required files are in the set of three zip files below - the Arduino-Pico version does not require any ES8311 library files.<br>
 <img width="578" height="476" alt="image" src="https://github.com/user-attachments/assets/97f804fd-2388-4b74-895b-4f100e50bc0a" />
