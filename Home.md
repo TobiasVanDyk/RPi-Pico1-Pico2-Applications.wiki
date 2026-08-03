@@ -1,8 +1,10 @@
-- Example files and Build Files:
-[AppSwitchExample.zip](https://github.com/user-attachments/files/30659005/AppSwitchExample.zip)
-[Exercise1-files.zip](https://github.com/user-attachments/files/30659007/Exercise1-files.zip)
-[Exercise2-files.zip](https://github.com/user-attachments/files/30659009/Exercise2-files.zip)
-[macropadfiles.zip](https://github.com/user-attachments/files/30659011/macropadfiles.zip)
+- Example files and Build Files:<br>
+[AppSwitchExample.zip](https://github.com/user-attachments/files/30659005/AppSwitchExample.zip)<br>
+[Exercise1-files.zip](https://github.com/user-attachments/files/30659007/Exercise1-files.zip)<br>
+[Exercise2-files.zip](https://github.com/user-attachments/files/30659009/Exercise2-files.zip)<br>
+[macropadfiles.zip](https://github.com/user-attachments/files/30659011/macropadfiles.zip)<br>
+[macropadfirmware.zip](https://github.com/user-attachments/files/30659214/macropadfirmware.zip)<br>
+
 
 
 - **TFT_eSPI warning:** Fix for warning with TFT_eSPI library https://github.com/Bodmer/TFT_eSPI (current 21 July 2026 version) when compiled with the new arduino-Pico 6.0 https://github.com/earlephilhower/arduino-pico/ (Anthropic Claude):
