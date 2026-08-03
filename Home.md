@@ -4,7 +4,7 @@
 [Exercise2-files.zip](https://github.com/user-attachments/files/30659009/Exercise2-files.zip)<br>
 [macropadfiles.zip](https://github.com/user-attachments/files/30659011/macropadfiles.zip)<br>
 [macropadfirmware.zip](https://github.com/user-attachments/files/30659214/macropadfirmware.zip)<br>
-
+[nuke_universal.zip](https://github.com/user-attachments/files/30659414/nuke_universal.zip)<br>
 
 
 - **TFT_eSPI warning:** Fix for warning with TFT_eSPI library https://github.com/Bodmer/TFT_eSPI (current 21 July 2026 version) when compiled with the new arduino-Pico 6.0 https://github.com/earlephilhower/arduino-pico/ (Anthropic Claude):
