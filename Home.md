@@ -1,3 +1,10 @@
+- Example files and Build Files:
+[AppSwitchExample.zip](https://github.com/user-attachments/files/30659005/AppSwitchExample.zip)
+[Exercise1-files.zip](https://github.com/user-attachments/files/30659007/Exercise1-files.zip)
+[Exercise2-files.zip](https://github.com/user-attachments/files/30659009/Exercise2-files.zip)
+[macropadfiles.zip](https://github.com/user-attachments/files/30659011/macropadfiles.zip)
+
+
 - **TFT_eSPI warning:** Fix for warning with TFT_eSPI library https://github.com/Bodmer/TFT_eSPI (current 21 July 2026 version) when compiled with the new arduino-Pico 6.0 https://github.com/earlephilhower/arduino-pico/ (Anthropic Claude):
 
 Change the anonymous typedef struct { ... } setup_t; to a named struct:
