@@ -5,6 +5,9 @@
 [macropadfiles.zip](https://github.com/user-attachments/files/30659011/macropadfiles.zip)<br>
 [macropadfirmware.zip](https://github.com/user-attachments/files/30659214/macropadfirmware.zip)<br>
 [nuke_universal.zip](https://github.com/user-attachments/files/30659414/nuke_universal.zip)<br>
+[Files4Twist.zip](https://github.com/user-attachments/files/30660067/Files4Twist.zip)<br>
+[SDCard-Labels.zip](https://github.com/user-attachments/files/30660077/SDCard-Labels.zip)<br>
+[SDCard-MathSets.zip](https://github.com/user-attachments/files/30660081/SDCard-MathSets.zip)<br>
 [Serial2Pico75.zip](https://github.com/user-attachments/files/30659542/Serial2Pico75.zip)<br>
 [3DCase.zip](https://github.com/user-attachments/files/30659752/3DCase.zip)<br>
 
