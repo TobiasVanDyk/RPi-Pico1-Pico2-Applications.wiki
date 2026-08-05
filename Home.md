@@ -1,3 +1,10 @@
+- **Waveshare RP2350 Plus**
+A number of the [**Waveshare RP2350 Plus with steppping A4 16 MB**](https://www.waveshare.com/rp2350-plus.htm?sku=29761) have been obtained directly from Waveshare at a cost similar to what the Raspberry Pi Pico 2 are being sold for locally. As expected it is a direct replacement for the Pico 2 and for the 3.5 inch resistive touch IPS LCD. The build and sorec code files are attached below:<br>
+[**VolumeMacroPad339-RP2350Plus18MB.zip**](https://github.com/user-attachments/files/30740236/VolumeMacroPad339-RP2350Plus18MB.zip)<br>
+<img width="685" alt="RP2350A4Plus1" src="https://github.com/user-attachments/assets/ae6ba965-6e15-4a2e-a8ee-7ac7d4024336" /><br>
+<img width="685" alt="RP2350A4Plus2" src="https://github.com/user-attachments/assets/b659299e-490c-431c-bc1a-062b1a28218c" /><br>
+<img width="685" alt="RP2350-Plus-details-inter" src="https://github.com/user-attachments/assets/16345bc2-536a-42fd-a6f5-b6bfa4af17e7" /><br>
+
 - Example files and Build Files:<br>
 [AppSwitchExample.zip](https://github.com/user-attachments/files/30659005/AppSwitchExample.zip)<br>
 [Exercise1-files.zip](https://github.com/user-attachments/files/30659007/Exercise1-files.zip)<br>
