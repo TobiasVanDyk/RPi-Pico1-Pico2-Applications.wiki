@@ -1,5 +1,5 @@
 - **Waveshare Cavity Speaker**
-The smaller speaker supplied with the [**capacitive touch LCD of choice**](https://www.waveshare.com/rp2350-touch-lcd-3.5.htm?sku=33894) has been replace with the larger [**Waveshare 2030 Cavity Speaker Type B 8O 2W**](https://www.waveshare.com/product/displays/accessories/speakers/8ohm-2w-speaker-b.htm) with the same 2 pin PH1.25 Connector as the supplied speaker. The result is *incredible sound from such a compact setup*.<br>
+The smaller speaker supplied with the [**capacitive touch LCD of choice**](https://www.waveshare.com/rp2350-touch-lcd-3.5.htm?sku=33894) has been replace with the larger [**Waveshare 2030 Cavity Speaker Type B 8O 2W**](https://www.waveshare.com/product/displays/accessories/speakers/8ohm-2w-speaker-b.htm) with the same 2 pin PH1.25 Connector as the supplied speaker. The result is *incredible sound from such a compact setup*.<br><br>
 <img width="680" alt="hifispeaker" src="https://github.com/user-attachments/assets/d7fedd2f-dacf-45ba-af45-29034e6ffd0a" /><br><br>
 
 
