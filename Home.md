@@ -1,3 +1,8 @@
+- **Waveshare Cavity Speaker**
+The smaller speaker supplied with the [**capacitive touch LCD of choice**](https://www.waveshare.com/rp2350-touch-lcd-3.5.htm?sku=33894) has been replace with the larger [**Waveshare 2030 Cavity Speaker Type B 8O 2W**](https://www.waveshare.com/product/displays/accessories/speakers/8ohm-2w-speaker-b.htm) with the same 2 pin PH1.25 Connector as the supplied speaker. The result is incredible sound from such a compact setup.<br>
+<img width="680" alt="hifispeaker" src="https://github.com/user-attachments/assets/d7fedd2f-dacf-45ba-af45-29034e6ffd0a" /><br><br>
+
+
 - **Waveshare RP2350 Plus**
 A number of the [**Waveshare RP2350 Plus with steppping A4 16 MB**](https://www.waveshare.com/rp2350-plus.htm?sku=29761) have been obtained directly from Waveshare at a cost similar to what the Raspberry Pi Pico 2 with unknown stepping, are being sold for locally. As expected it is a direct replacement for the Pico 2 when used for the 3.5 inch resistive touch IPS LCD. The 16MB NOR Flash is made by Puya Semiconductor PY25Q128HA. The build and source code files are attached below:<br>
 [**VolumeMacroPad339-RP2350Plus16MB.zip**](https://github.com/user-attachments/files/30740409/VolumeMacroPad339-RP2350Plus16MB.zip)<br><br>
