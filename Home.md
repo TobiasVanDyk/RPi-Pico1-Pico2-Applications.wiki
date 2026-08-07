@@ -1,13 +1,13 @@
 - **Waveshare Cavity Speaker**
 The smaller speaker (the left one in the photo below), supplied with the [**capacitive touch IPS LCD of choice**](https://www.waveshare.com/rp2350-touch-lcd-3.5.htm?sku=33894) has been replaced (the right one in the photo below), with a larger [**Waveshare 2030 Cavity Speaker Type B 8O 2W**](https://www.waveshare.com/product/displays/accessories/speakers/8ohm-2w-speaker-b.htm) with the same 2 pin PH1.25 connector as the supplied speaker. The result is *astounding sound from such a compact setup* - note below. As the addition of audio music, playing different frequencies, and musical notes, tones, and scales, with varying duration and volume, and also voice narration and audio recordings, has proved itself to be an incredibly useful function for a macropad, the resistive touch LCD discussed below, will be enhanced with the same audio capabilities. *Note: Acoustic Cavity refers to the built-in resonance chamber on the 2030 Type B that dramatically boosts bass and mid-range response in low-power applications.*<br>
-[**NewAudioFunctionsCTouchLCD.zip**](https://github.com/user-attachments/files/30744241/NewAudioFunctionsCTouchLCD.zip)<br><br>
+[**NewAudioFunctionsCTouchLCD.zip**](https://github.com/user-attachments/files/30831391/NewAudioFunctionsCTouchLCD.zip)<br><br>
 
 <img width="680" alt="hifispeaker" src="https://github.com/user-attachments/assets/d7fedd2f-dacf-45ba-af45-29034e6ffd0a" /><br><br>
 
 
 - **Waveshare RP2350 Plus**
 A number of the [**Waveshare RP2350 Plus with steppping A4 16 MB**](https://www.waveshare.com/rp2350-plus.htm?sku=29761) have been obtained directly from Waveshare at a cost similar to what the Raspberry Pi Pico 2 with unknown stepping, are being sold for locally. As expected it is a direct replacement for the Pico 2 when used for the 3.5 inch resistive touch IPS LCD. The 16MB NOR Flash is made by Puya Semiconductor PY25Q128HA. The build and source code files are attached below:<br>
-[**VolumeMacroPad339-RP2350Plus16MB.zip**](https://github.com/user-attachments/files/30740409/VolumeMacroPad339-RP2350Plus16MB.zip)<br><br>
+[**VolumeMacroPad339-RP2350Plus16MB.zip**](https://github.com/user-attachments/files/30831422/VolumeMacroPad339-RP2350Plus16MB.zip)<br><br>
 <img width="685" alt="RP2350A4Plus1" src="https://github.com/user-attachments/assets/ae6ba965-6e15-4a2e-a8ee-7ac7d4024336" /><br>
 <img width="685" alt="RP2350A4Plus2" src="https://github.com/user-attachments/assets/b659299e-490c-431c-bc1a-062b1a28218c" /><br>
 <img width="685" alt="RP2350-Plus-details-inter" src="https://github.com/user-attachments/assets/16345bc2-536a-42fd-a6f5-b6bfa4af17e7" /><br>
