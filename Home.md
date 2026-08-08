@@ -16,8 +16,8 @@ A number of the [**Waveshare RP2350 Plus with steppping A4 16 MB**](https://www.
 [AppSwitchExample.zip](https://github.com/user-attachments/files/30659005/AppSwitchExample.zip)<br>
 [Exercise1-files.zip](https://github.com/user-attachments/files/30659007/Exercise1-files.zip)<br>
 [Exercise2-files.zip](https://github.com/user-attachments/files/30659009/Exercise2-files.zip)<br>
-[macropadfiles.zip](https://github.com/user-attachments/files/30659011/macropadfiles.zip)<br>
-[macropadfirmware.zip](https://github.com/user-attachments/files/30659214/macropadfirmware.zip)<br>
+[macropadfiles.zip](https://github.com/user-attachments/files/30852764/macropadfiles.zip)<br>
+[macropadfirmware.zip](https://github.com/user-attachments/files/30852765/macropadfirmware.zip)<br>
 [nuke_universal.zip](https://github.com/user-attachments/files/30659414/nuke_universal.zip)<br>
 [Files4Twist.zip](https://github.com/user-attachments/files/30660067/Files4Twist.zip)<br>
 [SDCard-Labels.zip](https://github.com/user-attachments/files/30660077/SDCard-Labels.zip)<br>
