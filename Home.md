@@ -319,7 +319,7 @@ Old Win11 22H2:
 New Win11 24H2:
 ![Win11-not-obtuse-icons](https://github.com/TobiasVanDyk/Pico-MCU-from-Raspberry-Pi/assets/22213123/588d45bf-df09-418a-9e21-f46f0cbb5a3e)
 
-New Win 11 26H2 will *hopefully will bring back SendTo to the top-level right-click context menu*
+New Win 11 26H2 will hopefully return **SendTo** to the top-level right-click context menu - try adding a shortcut to the SendTo folder inside the SendTo folder. I use SendTo for (almost) everything in Window 10 but the 2 extra clicks in Windows 11 prevented me from using it efficiently.
 <img width="700" alt="bring sendto back" src="https://github.com/user-attachments/assets/07a6fa51-aa0e-4cf0-beca-a16a759bdec6" />
 
 
