@@ -320,7 +320,7 @@ New Win11 24H2:
 ![Win11-not-obtuse-icons](https://github.com/TobiasVanDyk/Pico-MCU-from-Raspberry-Pi/assets/22213123/588d45bf-df09-418a-9e21-f46f0cbb5a3e)
 
 New Win 11 26H2 will *hopefully will bring back SendTo to the top-level right-click context menu*
-<img width="400" alt="bring sendto back" src="https://github.com/user-attachments/assets/07a6fa51-aa0e-4cf0-beca-a16a759bdec6" />
+<img width="700" alt="bring sendto back" src="https://github.com/user-attachments/assets/07a6fa51-aa0e-4cf0-beca-a16a759bdec6" />
 
 
 Feb 2025: [**Enabling SDIO operation for SD**](https://arduino-pico.readthedocs.io/en/latest/fs.html) SDIO support is available thanks to SdFat implementing a PIO-based SDIO controller. This mode can significantly increase IO performance to SD cards but it requires that all 4 DAT0..DAT3 lines to be wired to the Pico (most SD breakout boards only provide 1-but SPI mode of operation). To enable SDIO mode, simply specify the SD_CLK, SD_CMD, and SD_DAT0 GPIO pins. The clock and command pins can be any GPIO (not limited to legal SPI pins). The DAT0 pin can be any GPIO with remaining DAT1…3 pins consecutively connected.   SD.begin(RP_CLK_GPIO, RP_CMD_GPIO, RP_DAT0_GPIO);
