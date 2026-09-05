@@ -94,11 +94,11 @@ In the Comms tab select the Comms port (not COM1) the baudrate 115200 and in the
 
 [**Case-and-Construction-Details-35LCDPico2.zip**](https://github.com/user-attachments/files/29392592/Case-and-Construction-Details-35LCDPico2.zip)
 
-<img height="120" height="342" alt="i2c Expansion headers" src="https://github.com/user-attachments/assets/bd7f48f1-9926-4171-ae70-ff793e5bc76e" />
-<img height="120" alt="Pic2" src="https://github.com/user-attachments/assets/ba7059b9-dd6b-4b6b-9a15-d894c233aba3" />
-<img height="120" alt="Pic10" src="https://github.com/user-attachments/assets/18def93d-dd13-467b-a8a9-bf771ccfb8c4" />
-<img height="120" alt="Pic11" src="https://github.com/user-attachments/assets/b03a2b28-50d4-4c54-b1b5-7e5849c0c0e5" />
-<img height="120" alt="Pic14" src="https://github.com/user-attachments/assets/11333cee-5b39-4ad2-9c7a-750d5ae8b397" />
+<img height="110" alt="i2c Expansion headers" src="https://github.com/user-attachments/assets/bd7f48f1-9926-4171-ae70-ff793e5bc76e" />
+<img height="110" alt="Pic2" src="https://github.com/user-attachments/assets/ba7059b9-dd6b-4b6b-9a15-d894c233aba3" />
+<img height="110" alt="Pic10" src="https://github.com/user-attachments/assets/18def93d-dd13-467b-a8a9-bf771ccfb8c4" />
+<img height="110" alt="Pic11" src="https://github.com/user-attachments/assets/b03a2b28-50d4-4c54-b1b5-7e5849c0c0e5" />
+<img height="110" alt="Pic14" src="https://github.com/user-attachments/assets/11333cee-5b39-4ad2-9c7a-750d5ae8b397" />
 
 
 - Added up to 10 Sparkfun Twist Encoder i2c devices - default is 2 but change #define twX 2 to the required number 0-9 of twistDevices. If more than one Twist device choose which Twist device to configure and control with the star commands through \*tc\*\*n with n = 0-9 where 0 is when one Twist device connected. For example four Twist devices connected but control the second device through starcodes and the PC App, then use \*tc\*\*1. Note that the Sparkfun Twist library contains a curve-ball here:<br>
@@ -110,16 +110,16 @@ This means that if more than one Twist device is connected the Wire (or Wire1) i
 
 - A number of different GPIO expanders are being added to the Touch-macro-pad and a the PC App has a PLC-styled configuration tab with input (0 or 1) and output (2) left-click selection. Delay and repeat functions are currently global but will be changed to GPIO-specific. PC-App I/O control is through a pin (cell) right-click. Auto-device discovery for up to 8 devices is enabled. All functions are starcode controlled (\*i1\*parameters for this set of Expanders), and can therefore be linked to the touch macropad buttons. GPIO inputs triggers either a single macro action or execution of a sequence of macros as a linked-list. Therefore a GPIO input event (such as a button pressed), can trigger the execution of a macro which includes starcode execution, and therefore an input can control one or more outputs, on the same, or other, GPIO expanders. Pressing a button on the Touch Macropad can trigger one or more inputs and/or outputs, in any combination, of the GPIO Expanders. Another set of expanders (\*i2\*parameters), will be added at a later stage, which will include functions such as PWM output etc. The current Set 1 of GPIO Expanders are the Microchip MCP23008, MCP23017, and MCP23018. Although the MCP23XXX library used (Adafruit), does not specifically support the MPC23018 the code deals with this by using a flag for driving LEDs or relays with an inverse state.<br>
 
-<img width="578" height="423" alt="Untitled-1" src="https://github.com/user-attachments/assets/0135771f-58b6-49a2-a7cd-0063ba7b2cac" />
-<img width="578" height="423" alt="GPIOExp2" src="https://github.com/user-attachments/assets/ed3cfc17-1adc-4623-bdc2-819f90a36436" />
+<img height="200" alt="Untitled-1" src="https://github.com/user-attachments/assets/0135771f-58b6-49a2-a7cd-0063ba7b2cac" />
+<img height="200" alt="GPIOExp2" src="https://github.com/user-attachments/assets/ed3cfc17-1adc-4623-bdc2-819f90a36436" />
 
 
 - The picture below shows the three ways in which the Pico can send simultaneous HID keypresses - two using the modifier byte and one without the byte. The FE option in the Pico firmware is currently being tested.
-<img width="578" height="423" alt="3HIDModReport" src="https://github.com/user-attachments/assets/5d6bea49-d2de-42cc-9775-812011d5270a" />
+<img height="200" alt="3HIDModReport" src="https://github.com/user-attachments/assets/5d6bea49-d2de-42cc-9775-812011d5270a" />
 
 
 - To delete folders using the PC App add to // before the name then select the name and the two slashes, right-click and choose delete file. The directory must be empty. To delete the files inside the directory type the directory name in the combobox in the Config tab as /folder/ then press list files. From there you can select files inside the folder to delete.
-<img width="582" height="482" alt="delete-folders" src="https://github.com/user-attachments/assets/d7527ee7-5e40-4548-a287-d178cd320c3b" />
+<img height="482" alt="delete-folders" src="https://github.com/user-attachments/assets/d7527ee7-5e40-4548-a287-d178cd320c3b" />
 
 
 - Changed Time and Clock handlers for Pico 1 (using its RTC where Sunday=0), and Pico 2 (using TimeLib.h where Sunday=1). Power Timers Clock-Restart and Clock-PowerOff functional with a choice of using shorter time-set options hours and minutes as hhmm (i.e. 24 hours max time-span) by using \*ct\*hhmmR,O, or using a full date + time <Pyymmddwhhmm>. To test set time using PC App then [Cfg]->[ROf] type in top grey box below [R-C] and [O-C] buttons current time + 3 minutes for example 1630 if time is 16h27. and press enter. Then if both MST and Other Keys are checked and Delay = 0 in Layout L2, press [R-C] key either in the PC App or on the TouchLCD. After the first enter the LCD will display "Restart Clock ON" and after [R-C] pressed it will display "Restart on Clock" - leave the LCD on and after 3 minutes it will open the run box and type the reboot command. 
@@ -136,12 +136,12 @@ A standalone PC clone of the TouchLCD is also planned for the far, far future - 
 
 **Serial2Pico1and2** loads the current button definitions, labels, Layouts and Layers configuration from the TouchLCD as either raw data or text data, when the Get Config button on the Main tab of Serial2Pico is pressed. This *needs a newer version of the TouchLCD firmware than is currently uploaded*, but can be used with the older firmware but then with fewer options. Download: [Serial2Pico32.zip](https://github.com/user-attachments/files/25153147/Serial2Pico32.zip). The new firmware is available in the TouchLCD section.
 
-<img width="578" height="473" alt="Win10-2" src="https://github.com/user-attachments/assets/5e224380-53e5-42e9-85e5-56dc52e608e5" />
-<img width="578" height="473" alt="Win10-1" src="https://github.com/user-attachments/assets/c3df4ac8-f15c-4e8c-94dc-cb24de1bfab7" />
-<img width="578" height="423" alt="Win11-15" src="https://github.com/user-attachments/assets/86bdea2e-0657-4921-824c-05efb72fa68c" />
+<img height="200" alt="Win10-2" src="https://github.com/user-attachments/assets/5e224380-53e5-42e9-85e5-56dc52e608e5" />
+<img height="200" alt="Win10-1" src="https://github.com/user-attachments/assets/c3df4ac8-f15c-4e8c-94dc-cb24de1bfab7" />
+<img height="200" alt="Win11-15" src="https://github.com/user-attachments/assets/86bdea2e-0657-4921-824c-05efb72fa68c" />
 
 
-<img width="578" alt="Macro Touch LCD" src="https://github.com/user-attachments/assets/58fc64e4-e26e-40a2-bf93-8e80739cf8b6" />
+<img height="200" alt="Macro Touch LCD" src="https://github.com/user-attachments/assets/58fc64e4-e26e-40a2-bf93-8e80739cf8b6" />
 <br>
 
 
