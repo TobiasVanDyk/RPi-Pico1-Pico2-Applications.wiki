@@ -1,3 +1,8 @@
+- **HomeAssistant Support** The macropad is being adapted for HA support. It is already possible to access and execute HA functions via PowerShell commands such as the one below:
+```
+powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$headers=@{Authorization='Bearer YOUR_TOKEN'}; $body='{\"entity_id\":\"switch.switch10_sonoff_100a1b25\"}'; Invoke-RestMethod -Uri 'http://192.168.1.xxx/api/services/switch/toggle' -Method Post -Headers $headers -Body $body -ContentType 'application/json'"
+```
+
 - **.NET10 version of Serial2Pico PC App** The .NET10 version of the PC App is attached below. It added the PMIC power-switch function for both the LCD and the devices on the i2c bus. If the PMIC is not present it toggles LCD Blank. When installed for the first time it will download the x64 version of the Microsoft .NET10 desktop installer - install it after the download has completed. The latest version of the RP2350B LCD is also attached.<br>
 [**Serial2Pico76-NET10.zip**](https://github.com/user-attachments/files/31863536/Serial2Pico76-NET10.zip)<br>
 [**Pico2A4LCD.zip**](https://github.com/user-attachments/files/31863538/Pico2A4LCD.zip)<br>
