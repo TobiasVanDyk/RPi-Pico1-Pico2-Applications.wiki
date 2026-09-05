@@ -1,4 +1,4 @@
-- **HomeAssistant Support** The C# PC App and the macropad is being adapted for HA support. It is already possible to access and execute HA functions via PowerShell commands such as the one below:
+- **HomeAssistant Support** The C# PC App and the macropad is being adapted for extensive HA support - including direct wi-fi connected and HA-computer-connected-macropad. It is already possible to assign a macro-key to access and execute many HA functions via PowerShell commands such as the one below:
 ```
 powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$headers=@{Authorization='Bearer YOUR_TOKEN'}; $body='{\"entity_id\":\"switch.switch10_sonoff_100a1b25\"}'; Invoke-RestMethod -Uri 'http://192.168.1.xxx/api/services/switch/toggle' -Method Post -Headers $headers -Body $body -ContentType 'application/json'"
 ```
