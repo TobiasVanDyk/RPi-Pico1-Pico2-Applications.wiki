@@ -62,8 +62,8 @@ That is, drop the typedef keyword and give the struct itself the name setup_t ri
 
 - **ES8311 Codec:**
 The ES8311 codec integrated in the Waveshare RP2350B FT6336 capacitive touch LCD, has been added to the starcode range of functions. For example to play the Virginia Madsen 1984 Dune movie narrated introduction use \*ac\*s/wav/dune.wav Both the Waveshare (modified) and Arduino-Pico i2s library-sets were incorporated, but further development will use the Arduino-Pico set. Google Gemini, Open-AI ChatGPT, Microsoft Co-Pilot and Anthropic Claude all contributed heavily in the integration. All required files are in the set of three zip files below - the Arduino-Pico version does not require any ES8311 library files.<br>
-<img width="578" height="476" alt="image" src="https://github.com/user-attachments/assets/97f804fd-2388-4b74-895b-4f100e50bc0a" />
-<img width="578" height="476" alt="es8311a" src="https://github.com/user-attachments/assets/04a1d57c-089a-4846-8069-6ad531e87040" /><br>
+<img height="200" height="476" alt="image" src="https://github.com/user-attachments/assets/97f804fd-2388-4b74-895b-4f100e50bc0a" />
+<img height="200" height="476" alt="es8311a" src="https://github.com/user-attachments/assets/04a1d57c-089a-4846-8069-6ad531e87040" /><br>
 [RP2350BLCD-ES8311Waveshare.zip](https://github.com/user-attachments/files/30017215/RP2350BLCD-ES8311Waveshare.zip)<br>
 [ES8311WaveshareModifiedLibrary.zip](https://github.com/user-attachments/files/30014725/ES8311WaveshareModifiedLibrary.zip)<br>
 [Pico2A4LCD.zip](https://github.com/user-attachments/files/30049313/Pico2A4LCD.zip)<br>
@@ -94,11 +94,11 @@ In the Comms tab select the Comms port (not COM1) the baudrate 115200 and in the
 
 [**Case-and-Construction-Details-35LCDPico2.zip**](https://github.com/user-attachments/files/29392592/Case-and-Construction-Details-35LCDPico2.zip)
 
-<img width="513" height="342" alt="i2c Expansion headers" src="https://github.com/user-attachments/assets/bd7f48f1-9926-4171-ae70-ff793e5bc76e" />
-<img width="800" alt="Pic2" src="https://github.com/user-attachments/assets/ba7059b9-dd6b-4b6b-9a15-d894c233aba3" />
-<img width="800" alt="Pic10" src="https://github.com/user-attachments/assets/18def93d-dd13-467b-a8a9-bf771ccfb8c4" />
-<img width="800" alt="Pic11" src="https://github.com/user-attachments/assets/b03a2b28-50d4-4c54-b1b5-7e5849c0c0e5" />
-<img width="800" alt="Pic14" src="https://github.com/user-attachments/assets/11333cee-5b39-4ad2-9c7a-750d5ae8b397" />
+<img height="120" height="342" alt="i2c Expansion headers" src="https://github.com/user-attachments/assets/bd7f48f1-9926-4171-ae70-ff793e5bc76e" />
+<img height="120" alt="Pic2" src="https://github.com/user-attachments/assets/ba7059b9-dd6b-4b6b-9a15-d894c233aba3" />
+<img height="120" alt="Pic10" src="https://github.com/user-attachments/assets/18def93d-dd13-467b-a8a9-bf771ccfb8c4" />
+<img height="120" alt="Pic11" src="https://github.com/user-attachments/assets/b03a2b28-50d4-4c54-b1b5-7e5849c0c0e5" />
+<img height="120" alt="Pic14" src="https://github.com/user-attachments/assets/11333cee-5b39-4ad2-9c7a-750d5ae8b397" />
 
 
 - Added up to 10 Sparkfun Twist Encoder i2c devices - default is 2 but change #define twX 2 to the required number 0-9 of twistDevices. If more than one Twist device choose which Twist device to configure and control with the star commands through \*tc\*\*n with n = 0-9 where 0 is when one Twist device connected. For example four Twist devices connected but control the second device through starcodes and the PC App, then use \*tc\*\*1. Note that the Sparkfun Twist library contains a curve-ball here:<br>
