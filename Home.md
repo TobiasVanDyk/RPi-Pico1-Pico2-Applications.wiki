@@ -94,11 +94,11 @@ In the Comms tab select the Comms port (not COM1) the baudrate 115200 and in the
 
 [**Case-and-Construction-Details-35LCDPico2.zip**](https://github.com/user-attachments/files/29392592/Case-and-Construction-Details-35LCDPico2.zip)
 
-<img height="110" alt="i2c Expansion headers" src="https://github.com/user-attachments/assets/bd7f48f1-9926-4171-ae70-ff793e5bc76e" />
-<img height="110" alt="Pic2" src="https://github.com/user-attachments/assets/ba7059b9-dd6b-4b6b-9a15-d894c233aba3" />
-<img height="110" alt="Pic10" src="https://github.com/user-attachments/assets/18def93d-dd13-467b-a8a9-bf771ccfb8c4" />
-<img height="110" alt="Pic11" src="https://github.com/user-attachments/assets/b03a2b28-50d4-4c54-b1b5-7e5849c0c0e5" />
-<img height="110" alt="Pic14" src="https://github.com/user-attachments/assets/11333cee-5b39-4ad2-9c7a-750d5ae8b397" />
+<img height="100" alt="i2c Expansion headers" src="https://github.com/user-attachments/assets/bd7f48f1-9926-4171-ae70-ff793e5bc76e" />
+<img height="100" alt="Pic2" src="https://github.com/user-attachments/assets/ba7059b9-dd6b-4b6b-9a15-d894c233aba3" />
+<img height="100" alt="Pic10" src="https://github.com/user-attachments/assets/18def93d-dd13-467b-a8a9-bf771ccfb8c4" />
+<img height="100" alt="Pic11" src="https://github.com/user-attachments/assets/b03a2b28-50d4-4c54-b1b5-7e5849c0c0e5" />
+<img height="100" alt="Pic14" src="https://github.com/user-attachments/assets/11333cee-5b39-4ad2-9c7a-750d5ae8b397" />
 
 
 - Added up to 10 Sparkfun Twist Encoder i2c devices - default is 2 but change #define twX 2 to the required number 0-9 of twistDevices. If more than one Twist device choose which Twist device to configure and control with the star commands through \*tc\*\*n with n = 0-9 where 0 is when one Twist device connected. For example four Twist devices connected but control the second device through starcodes and the PC App, then use \*tc\*\*1. Note that the Sparkfun Twist library contains a curve-ball here:<br>
@@ -119,7 +119,7 @@ This means that if more than one Twist device is connected the Wire (or Wire1) i
 
 
 - To delete folders using the PC App add to // before the name then select the name and the two slashes, right-click and choose delete file. The directory must be empty. To delete the files inside the directory type the directory name in the combobox in the Config tab as /folder/ then press list files. From there you can select files inside the folder to delete.
-<img height="482" alt="delete-folders" src="https://github.com/user-attachments/assets/d7527ee7-5e40-4548-a287-d178cd320c3b" />
+<img height="200" alt="delete-folders" src="https://github.com/user-attachments/assets/d7527ee7-5e40-4548-a287-d178cd320c3b" />
 
 
 - Changed Time and Clock handlers for Pico 1 (using its RTC where Sunday=0), and Pico 2 (using TimeLib.h where Sunday=1). Power Timers Clock-Restart and Clock-PowerOff functional with a choice of using shorter time-set options hours and minutes as hhmm (i.e. 24 hours max time-span) by using \*ct\*hhmmR,O, or using a full date + time <Pyymmddwhhmm>. To test set time using PC App then [Cfg]->[ROf] type in top grey box below [R-C] and [O-C] buttons current time + 3 minutes for example 1630 if time is 16h27. and press enter. Then if both MST and Other Keys are checked and Delay = 0 in Layout L2, press [R-C] key either in the PC App or on the TouchLCD. After the first enter the LCD will display "Restart Clock ON" and after [R-C] pressed it will display "Restart on Clock" - leave the LCD on and after 3 minutes it will open the run box and type the reboot command. 
