@@ -1,5 +1,10 @@
-- **.NET10 version of Serial2Pico PC App** The .NET10 version of the PC App is attached below. It will download the x64 version of the Microsoft .NET10 desktop installer - install it after the download has completed.<br>
-[**Serial2Pico76-NET10.zip**](https://github.com/user-attachments/files/31349417/Serial2Pico76-NET10.zip)<br>
+- **.NET10 version of Serial2Pico PC App** The .NET10 version of the PC App is attached below. It added the PMIC power-switch function for both the LCD and the devices on the i2c bus. If the PMIC is not present it toggles LCD Blank. When installed for the first time it will download the x64 version of the Microsoft .NET10 desktop installer - install it after the download has completed. The latest version of the RP2350B LCD is also attached.<br>
+[**Serial2Pico76-NET10.zip**](https://github.com/user-attachments/files/31863536/Serial2Pico76-NET10.zip)<br>
+[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/31863538/Pico2A4LCD.zip)<br>
+<img width="578" height="200" alt="Untitled-1" src="https://github.com/user-attachments/assets/96141843-a1d5-420f-b794-b89b2b21b1cd" />
+<img width="578" height="200" alt="Untitled-3" src="https://github.com/user-attachments/assets/2bdba053-1f42-4edb-9926-aa6186a89eb8" />
+<img width="578" height="200" alt="Untitled-2" src="https://github.com/user-attachments/assets/5fcfcb5a-6f99-46bf-bb62-b0ef9e8a959d" />
+
 
 - **Waveshare Cavity Speaker**
 The smaller speaker (the left one in the photo below), supplied with the [**capacitive touch IPS LCD of choice**](https://www.waveshare.com/rp2350-touch-lcd-3.5.htm?sku=33894) has been replaced (the right one in the photo below), with a larger [**Waveshare 2030 Cavity Speaker Type B 8O 2W**](https://www.waveshare.com/product/displays/accessories/speakers/8ohm-2w-speaker-b.htm) with the same 2 pin PH1.25 connector as the supplied speaker. The result is *astounding sound from such a compact setup* - note below. As the addition of audio music, playing different frequencies, and musical notes, tones, and scales, with varying duration and volume, and also voice narration and audio recordings, has proved itself to be an incredibly useful function for a macropad, the resistive touch LCD discussed below, will be enhanced with the same audio capabilities. *Note: Acoustic Cavity refers to the built-in resonance chamber on the 2030 Type B that dramatically boosts bass and mid-range response in low-power applications.*<br>
