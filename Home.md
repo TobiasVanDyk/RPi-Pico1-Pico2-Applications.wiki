@@ -6,9 +6,9 @@ powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$hea
 - **.NET10 version of Serial2Pico PC App** The .NET10 version of the PC App is attached below. It added the PMIC power-switch function for both the LCD and the devices on the i2c bus. If the PMIC is not present it toggles LCD Blank. When installed for the first time it will download the x64 version of the Microsoft .NET10 desktop installer - install it after the download has completed. The latest version of the RP2350B LCD is also attached.<br>
 [**Serial2Pico76-NET10.zip**](https://github.com/user-attachments/files/31915454/Serial2Pico76-NET10.zip)<br>
 [**Pico2A4LCD.zip**](https://github.com/user-attachments/files/31910624/Pico2A4LCD.zip)<br>
-<img width="200" height="423" alt="p1" src="https://github.com/user-attachments/assets/0b168989-4388-4b24-929f-dcb15d85e953" />
-<img width="200" height="423" alt="p2" src="https://github.com/user-attachments/assets/045961db-64b2-4e9b-b325-5c31b693a8fa" />
-<img width="200" height="423" alt="p3" src="https://github.com/user-attachments/assets/d10d88a0-f119-40fa-9103-15dc9e29211e" />
+<img width="200" alt="p1" src="https://github.com/user-attachments/assets/0b168989-4388-4b24-929f-dcb15d85e953" />
+<img width="200" alt="p2" src="https://github.com/user-attachments/assets/045961db-64b2-4e9b-b325-5c31b693a8fa" />
+<img width="200" alt="p3" src="https://github.com/user-attachments/assets/d10d88a0-f119-40fa-9103-15dc9e29211e" />
 
 - **Waveshare Cavity Speaker**
 The smaller speaker (the left one in the photo below), supplied with the [**capacitive touch IPS LCD of choice**](https://www.waveshare.com/rp2350-touch-lcd-3.5.htm?sku=33894) has been replaced (the right one in the photo below), with a larger [**Waveshare 2030 Cavity Speaker Type B 8O 2W**](https://www.waveshare.com/product/displays/accessories/speakers/8ohm-2w-speaker-b.htm) with the same 2 pin PH1.25 connector as the supplied speaker. The result is *astounding sound from such a compact setup* - note below. As the addition of audio music, playing different frequencies, and musical notes, tones, and scales, with varying duration and volume, and also voice narration and audio recordings, has proved itself to be an incredibly useful function for a macropad, the resistive touch LCD discussed below, will be enhanced with the same audio capabilities. *Note: Acoustic Cavity refers to the built-in resonance chamber on the 2030 Type B that dramatically boosts bass and mid-range response in low-power applications.*<br>
