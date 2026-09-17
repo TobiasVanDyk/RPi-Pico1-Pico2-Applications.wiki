@@ -5,7 +5,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$hea
 
 - **.NET10 version of Serial2Pico PC App** The .NET10 version of the PC App is attached below. It added the PMIC power-switch function for both the LCD and the devices on the i2c bus. If the PMIC is not present it toggles LCD Blank. When installed for the first time it will download the x64 version of the Microsoft .NET10 desktop installer - install it after the download has completed. The latest version of the RP2350B LCD is also attached.<br>
 [**Serial2Pico76-NET10.zip**](https://github.com/user-attachments/files/31915454/Serial2Pico76-NET10.zip)<br>
-[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/32345130/Pico2A4LCD.zip)<br>
+[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/32345386/Pico2A4LCD.zip)<br>
 <img width="200" alt="p1" src="https://github.com/user-attachments/assets/0b168989-4388-4b24-929f-dcb15d85e953" />
 <img width="200" alt="p2" src="https://github.com/user-attachments/assets/045961db-64b2-4e9b-b325-5c31b693a8fa" />
 <img width="200" alt="p3" src="https://github.com/user-attachments/assets/d10d88a0-f119-40fa-9103-15dc9e29211e" />
