@@ -1,3 +1,5 @@
+- **ESP32 variants of the Waveshare RP2350 capacitive touch LCD** There are P4, C5, and S3 versions of the RP2350B LCD as used here. For example at [**P4**](https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-3.5.htm?sku=33511) and at [**C5**](https://www.waveshare.com/esp32-c5-touch-lcd-3.5.htm). The P4 version is especially attractive as it does not need a GPIO-expander to handle all the onboard functions.<br>
+
 - **HomeAssistant Support** The C# PC App and the macropad is being adapted for HA support - including direct Wi-Fi connected and also as a [**direct HA-connected-macropad**](https://www.youtube.com/watch?v=YV0DFPBQbWQ&t=296s). It is already possible to assign a macro-key to access and execute many HA functions via PowerShell commands such as the one below:
 ```
 powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$headers=@{Authorization='Bearer YOUR_TOKEN'}; $body='{\"entity_id\":\"switch.switch10_sonoff_100a25\"}'; Invoke-RestMethod -Uri 'http://192.168.1.xxx/api/services/switch/toggle' -Method Post -Headers $headers -Body $body -ContentType 'application/json'"
