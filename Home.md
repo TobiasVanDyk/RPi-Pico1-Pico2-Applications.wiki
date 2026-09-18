@@ -3,9 +3,11 @@
 powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "$headers=@{Authorization='Bearer YOUR_TOKEN'}; $body='{\"entity_id\":\"switch.switch10_sonoff_100a25\"}'; Invoke-RestMethod -Uri 'http://192.168.1.xxx/api/services/switch/toggle' -Method Post -Headers $headers -Body $body -ContentType 'application/json'"
 ```
 
-- **.NET10 version of Serial2Pico PC App** The .NET10 version of the PC App is attached below. It added the PMIC power-switch function for both the LCD and the devices on the i2c bus. If the PMIC is not present it toggles LCD Blank. When installed for the first time it will download the x64 version of the Microsoft .NET10 desktop installer - install it after the download has completed. The latest version of the RP2350B LCD is also attached.<br>
-[**Serial2Pico76-NET10.zip**](https://github.com/user-attachments/files/31915454/Serial2Pico76-NET10.zip)<br>
-[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/32345386/Pico2A4LCD.zip)<br>
+- **.NET10 version of Serial2Pico PC App** The .NET10 version of the PC App is attached below. It added the PMIC power-switch function for both the LCD and the devices on the i2c bus. If the PMIC is not present it toggles LCD Blank. When installed for the first time it will download the x64 version of the Microsoft .NET10 desktop installer - install it after the download has completed. The latest version of the RP2350B capacitive touch LCD and the Pico 2 resistive touch LCD are also attached. They include the new functions for the Function keys F1 - F24 + Shift,Control,Alt,Gui any combination for nKeys = F option using *fx*0,1 or *fx* or *fx*s,c,a,g and the 27 additional Key options - total now 81 - Control + Keys A N O S P F T W R D H options added and the *bl*2 toggles backlight dimmed/not-dimmed. *bl*3 Toggles backlight full-on/full-off.<br>
+[**Serial2Pico77-NET10.zip**](https://github.com/user-attachments/files/32385645/Serial2Pico77-NET10.zip)
+[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/32385641/Pico2A4LCD.zip)
+[**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/user-attachments/files/32385646/VolumeMacroPad-Pico2-35IPS-339.zip)
+
 <img width="200" alt="p1" src="https://github.com/user-attachments/assets/0b168989-4388-4b24-929f-dcb15d85e953" />
 <img width="200" alt="p2" src="https://github.com/user-attachments/assets/045961db-64b2-4e9b-b325-5c31b693a8fa" />
 <img width="200" alt="p3" src="https://github.com/user-attachments/assets/d10d88a0-f119-40fa-9103-15dc9e29211e" />
