@@ -1,3 +1,21 @@
+- **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - HA support is being held back by the hardware required.
+```
+New changes: 
+1. Additions to Twist S and X options - S now macropad pages +/- s normall scroll +/- refer to manual section (Z)
+2. Added colour change options for the CapNumSCroll-lock using *co* (Green/Orange) or *co*0 (Green/Cyan) or any colour using *c0*0n=0-F. Also colour options for background - can have Layouts 1-4 
+   different backgrounds, and colour options for nKeys and for Operating System W L R and for the Key Font Color (can also use *fc* or *fc*c=0-F). After colour changes made save with [Cfg]->[Sav].
+   Config1 now 128 bytes for future changes. This means that in order to use the PC App open the PC App but do not press [Open Port] but first change Start and End markers in Config tab to < 
+   and > and press [Change] with the Pico checkbox empty. Now press [Open Port]. Then if other serial start and end markers used for example 02/03 pair then change Start and End markers in 
+   Config tab to 0x02 and 0x03 and press [Change] with the Pico checkbox checked. Can now change other options such as Volume, Volume mute, backlight brightness and timeout etc. If the rotation 
+   needs to be changed send <*ro*> from the Comms tab, then press [Reset] in the Config tab, and after the macropad has rebooted close and re-open the PC App.
+3. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
+4. Updated to Arduino-Pico 6.1.1 TFT_eSPI 2.5.44 + colour change optionindicators() optionos and sdcard + touch cs pin = 99 dummy value
+```
+[Pico2A4LCD.zip](https://github.com/user-attachments/files/32920033/Pico2A4LCD.zip)<br>
+[VolumeMacroPad-Pico2-35IPS-339.zip](https://github.com/user-attachments/files/32920034/VolumeMacroPad-Pico2-35IPS-339.zip)<br>
+[Serial2Pico77-NET10.zip](https://github.com/user-attachments/files/32920039/Serial2Pico77-NET10.zip)<br>
+
+
 - **Seeed Xaio RP2350** This [**cute little thing delivered in a round pillbox**](https://www.seeedstudio.com/Seeed-XIAO-RP2350-p-5944.html) that I bought from [**Mantech**](https://www.mantech.co.za/ProductInfo.aspx?Item=ME107772) via [**Bobshop**](https://www.bobshop.co.za/xiao-rp2350-micropython-development-board-102010550/p/668733170) during September 2026 is the **stepping A3 RP2350**
 
 - **ESP32 variants of the Waveshare RP2350 capacitive touch LCD** There are Waveshare 3.5" LCD ESP32-P4, ESP32-C5, and ESP32-S3 versions of the RP2350B LCD as used here. For example at [**P4**](https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-3.5.htm?sku=33511) and at [**C5**](https://www.waveshare.com/esp32-c5-touch-lcd-3.5.htm). The P4 version is especially attractive as it does not need a GPIO-expander to handle all the onboard functions, and it includes an ESP32-C6 for wireless.<br>
