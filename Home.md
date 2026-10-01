@@ -1,7 +1,7 @@
 - **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - HA support is being held back by the hardware required.
 ```
 New changes: 
-1. Additions to Twist S and X options - S now macropad pages +/- s normall scroll +/- refer to manual section (Z)
+1. Additions to Twist S and X options - S now macropad pages M,S,T,nKeys and Symbols +/- s normal scroll +/- refer to manual section (Z)
 2. Added colour change options for the CapNumSCroll-lock using *co* (Green/Orange) or *co*0 (Green/Cyan) or any colour using *c0*0n=0-F. Also colour options for background - can have Layouts 1-4 
    different backgrounds, and colour options for nKeys and for Operating System W L R and for the Key Font Color (can also use *fc* or *fc*c=0-F). After colour changes made save with [Cfg]->[Sav].
    Config1 now 128 bytes for future changes. This means that in order to use the PC App open the PC App but do not press [Open Port] but first change Start and End markers in Config tab to < 
@@ -11,9 +11,9 @@ New changes:
 3. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
 4. Updated to Arduino-Pico 6.1.1 TFT_eSPI 2.5.44 + colour change optionindicators() optionos and sdcard + touch cs pin = 99 dummy value
 ```
-[Pico2A4LCD.zip](https://github.com/user-attachments/files/32920033/Pico2A4LCD.zip)<br>
-[VolumeMacroPad-Pico2-35IPS-339.zip](https://github.com/user-attachments/files/32920034/VolumeMacroPad-Pico2-35IPS-339.zip)<br>
-[Serial2Pico77-NET10.zip](https://github.com/user-attachments/files/32920039/Serial2Pico77-NET10.zip)<br>
+[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/32920033/Pico2A4LCD.zip)<br>
+[**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/user-attachments/files/32920034/VolumeMacroPad-Pico2-35IPS-339.zip)<br>
+[**Serial2Pico77-NET10.zip**](https://github.com/user-attachments/files/32920039/Serial2Pico77-NET10.zip)<br>
 
 
 - **Seeed Xaio RP2350** This [**cute little thing delivered in a round pillbox**](https://www.seeedstudio.com/Seeed-XIAO-RP2350-p-5944.html) that I bought from [**Mantech**](https://www.mantech.co.za/ProductInfo.aspx?Item=ME107772) via [**Bobshop**](https://www.bobshop.co.za/xiao-rp2350-micropython-development-board-102010550/p/668733170) during September 2026 is the **stepping A3 RP2350**
