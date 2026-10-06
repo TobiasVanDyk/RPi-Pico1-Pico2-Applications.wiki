@@ -2,21 +2,30 @@
 ```
 New changes: 
 1. Additions to Twist S and X options - S now macropad pages M,S,T,nKeys and Symbols +/- s normal scroll +/- refer to manual section (Z)
-2. Added colour change options for the CapNumSCroll-lock using *co* (Green/Orange) or *co*0 (Green/Cyan) or any colour using *c0*0n=0-F. Also colour options for background - can have Layouts 1-4 
-   different backgrounds, and colour options for nKeys and for Operating System W L R and for the Key Font Color (can also use *fc* or *fc*c=0-F). After colour changes made save with [Cfg]->[Sav].
-   Config1 now 128 bytes for future changes. This means that in order to use the PC App open the PC App but do not press [Open Port] but first change Start and End markers in Config tab to < 
-   and > and press [Change] with the Pico checkbox empty. Now press [Open Port]. Then if other serial start and end markers used for example 02/03 pair then change Start and End markers in 
-   Config tab to 0x02 and 0x03 and press [Change] with the Pico checkbox checked. Can now change other options such as Volume, Volume mute, backlight brightness and timeout etc. If the rotation 
-   needs to be changed send <*ro*> from the Comms tab, then press [Reset] in the Config tab, and after the macropad has rebooted close and re-open the PC App.
+2. Added colour change options: 
+   *co*nc *co*n n=0-4 c=0-F Added colour change options for the CapNumSCroll-lock using *co* (Green/Orange) or *co*0 (Green/Cyan) or any
+   colour using in Colours[n] with *c0*0n=0-F, or any other colour using *co*0HHH with HHHH = RGB565 value such as 6666 = darkgreen. Also
+   colour options for background, and colour options for Operating System W L R and for the Key Font Color (can also use *fc* or 
+   *fc*c=0-F). For example <*co*41> change key label to white and <*co*4> toggle key label between white and silver. Also colour change 
+   option for nKeys *co*2 toggles between default darkcyan and brown-maroon. *co*20 will change nKeys to Black and white labels. 
+   Use *co*nc n=0-4 c=0-F to set CapNumSCroll, Background, nKeys, OSColour, KeyFont, to a custom colour in Colour[c]
+   Colours 0-F map to:
+   Black,White,DCyan,Green,Cyan,Red,Blue,DGreen1,Black1,Silver,Maroon,Orange,SkyBlue2,Purple2,DGreen,Brown1      
+   Change Colour Array with:
+   *co*nnCCCC nn = colour number 1 - 16 in Colour array. CCCC is the colour value as four hex number 0-9A-F
+   *co*000011112222....FFFF *co* + 16 four digit hex colour valuse for the 16 colours in Colour array.
+   For example *co*0407FF will change the Colour[3]=White to Cyan. Then press [Cfg][Sav] to save Colour[] to Flash and then 
+   *co*43 will change the Keys Font to Green. Reset Colour[3] to white with *co*04FFFF. To set the colour to any colour use 
+   *co*407FF which will set the KeyFont to Cyan - it does not have to one of the 16 colours in the Colour array. In general:
+   *co*nHHHH n = 0,2,3,4 HHHH = RGB565 as 0000-FFFF. After colour changes made save with [Cfg]->[Sav]. Colour[] is saved 
+   to Flash as Colour file (32 bytes). To reset to default values use *co**.
 3. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
 4. Updated to Arduino-Pico 6.1.1 TFT_eSPI 2.5.44 + colour change optionindicators() optionos and sdcard + touch cs pin = 99 dummy value
 ```
-[**VolumeMacroPad-Pico1-35IPS-428.zip**](https://github.com/user-attachments/files/33021887/VolumeMacroPad-Pico1-35IPS-428.zip)<br>
-[**Pico1Source.zip**](https://github.com/user-attachments/files/33021889/Pico1Source.zip)<br>
-[**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/user-attachments/files/33021891/VolumeMacroPad-Pico2-35IPS-339.zip)<br>
-[**Serial2Pico77-NET10.zip**](https://github.com/user-attachments/files/32920039/Serial2Pico77-NET10.zip)<br>
-[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/33031645/Pico2A4LCD.zip)<br>
-[**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33031646/Serial2Pico77-NET10-ColourTest.zip)
+
+[**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33116562/Serial2Pico77-NET10-ColourTest.zip)<br>
+[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/33116564/Pico2A4LCD.zip)<br>
+[**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/user-attachments/files/33116565/VolumeMacroPad-Pico2-35IPS-339.zip)
 
 
 
