@@ -23,10 +23,9 @@ New changes:
 4. Updated to Arduino-Pico 6.1.1 TFT_eSPI 2.5.44 + colour change optionindicators() optionos and sdcard + touch cs pin = 99 dummy value
 ```
 
-[**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33116562/Serial2Pico77-NET10-ColourTest.zip)<br>
-[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/33116564/Pico2A4LCD.zip)<br>
-[**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/user-attachments/files/33116565/VolumeMacroPad-Pico2-35IPS-339.zip)
-
+[**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33153219/Serial2Pico77-NET10-ColourTest.zip)<br>
+[**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/user-attachments/files/33153221/VolumeMacroPad-Pico2-35IPS-339.zip)<br>
+[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/33153223/Pico2A4LCD.zip)<br>
 
 
 - **Seeed Xaio RP2350** This [**cute little thing delivered in a round pillbox**](https://www.seeedstudio.com/Seeed-XIAO-RP2350-p-5944.html) that I bought from [**Mantech**](https://www.mantech.co.za/ProductInfo.aspx?Item=ME107772) via [**Bobshop**](https://www.bobshop.co.za/xiao-rp2350-micropython-development-board-102010550/p/668733170) during September 2026 is the **stepping A3 RP2350**
