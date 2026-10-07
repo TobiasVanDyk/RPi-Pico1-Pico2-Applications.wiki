@@ -1,4 +1,4 @@
-- **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - HA support is being held back by the hardware required.
+- **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - HA support is being held back by the hardware required but the custom colour tab is now done.
 ```
 New changes: 
 1. Additions to Twist S and X options - S now macropad pages M,S,T,nKeys and Symbols +/- s normal scroll +/- refer to manual section (Z)
@@ -20,12 +20,10 @@ New changes:
    *co*nHHHH n = 0,2,3,4 HHHH = RGB565 as 0000-FFFF. After colour changes made save with [Cfg]->[Sav]. Colour[] is saved 
    to Flash as Colour file (32 bytes). To reset to default values use *co**.
 3. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
-4. Updated to Arduino-Pico 6.1.1 TFT_eSPI 2.5.44 + colour change optionindicators() optionos and sdcard + touch cs pin = 99 dummy value
-```
+4. Updated to Arduino-Pico 6.1.1 TFT_eSPI 2.5.44 + colour change optionindicators() optionos and sdcard + touch cs pin = 99 dummy value```
 
-[**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33153219/Serial2Pico77-NET10-ColourTest.zip)<br>
-[**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/user-attachments/files/33153221/VolumeMacroPad-Pico2-35IPS-339.zip)<br>
-[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/33153223/Pico2A4LCD.zip)<br>
+[**VolumeMacroPad370.zip**](https://github.com/user-attachments/files/33160248/VolumeMacroPad370.zip)<br>
+[**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33160251/Serial2Pico77-NET10-ColourTest.zip)<br>
 
 
 - **Seeed Xaio RP2350** This [**cute little thing delivered in a round pillbox**](https://www.seeedstudio.com/Seeed-XIAO-RP2350-p-5944.html) that I bought from [**Mantech**](https://www.mantech.co.za/ProductInfo.aspx?Item=ME107772) via [**Bobshop**](https://www.bobshop.co.za/xiao-rp2350-micropython-development-board-102010550/p/668733170) during September 2026 is the **stepping A3 RP2350**
