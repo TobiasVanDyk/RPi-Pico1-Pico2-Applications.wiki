@@ -1,4 +1,7 @@
-- **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - HA support is being held back by the hardware required but the custom colour tab is now done.
+- **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - HA support is being held back by the hardware required but the custom colour tab is now done. After chnaging the colours for nKeys, KeyFont, OSIndicator, CNSLock etc. press [Save to Colour Array] and then press [Cfg][Sav] to save only the newly changed colours. Pressing [Save All Colours] will save all 16 colours displayed which is not always wanted. When adding the background as black, make sure all three RGB numbers are 0.<br>
+<img height="200" alt="ColoursTab1" src="https://github.com/user-attachments/assets/66171744-47ff-47cf-b01b-52c34d6909ea" />
+<img height="200" alt="ColoursTab2" src="https://github.com/user-attachments/assets/b4f0b3e2-74c6-4154-bc70-73ac947e0a3a" /><br>
+
 ```
 New changes: 
 1. Additions to Twist S and X options - S now macropad pages M,S,T,nKeys and Symbols +/- s normal scroll +/- refer to manual section (Z)
@@ -22,6 +25,7 @@ New changes:
 3. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
 4. Updated to Arduino-Pico 6.1.1 TFT_eSPI 2.5.44 + colour change optionindicators() optionos and sdcard + touch cs pin = 99 dummy value```
 ```
+[**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/user-attachments/files/33162970/VolumeMacroPad-Pico2-35IPS-339.zip)<br>
 [**VolumeMacroPad370.zip**](https://github.com/user-attachments/files/33160248/VolumeMacroPad370.zip)<br>
 [**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33160251/Serial2Pico77-NET10-ColourTest.zip)<br>
 
