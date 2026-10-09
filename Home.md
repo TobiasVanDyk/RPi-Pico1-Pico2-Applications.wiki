@@ -9,9 +9,8 @@ New changes:
    of pages 1-83 also per nKey character, select nKeys Colour for each nKey character, and select for each nKey the n01-n99 or n001-n99 mode. 
    See (Ah) and (Ai) in manual. The nKeys previous starcodes now only change options for the current nKey for example *0p*83 will set the 
    current nKey maximum pages to 83.
-2. Additions to Twist S and X options - S now macropad pages +/- s normal scroll +/- refer to manual section (Z)
-3. Additions to Twist S and X options - S now macropad pages M,S,T,nKeys and Symbols +/- s normal scroll +/- refer to manual section (Z)
-4. Added colour change options: 
+2. Additions to Twist S and X options - S now macropad pages M,S,T,nKeys and Symbols +/- s normal scroll +/- refer to manual section (Z)
+3. Added colour change options: 
    *co*nc *co*n n=0-4 c=0-F Added colour change options for the CapNumSCroll-lock using *co* (Green/Orange) or *co*0 (Green/Cyan) or any
    colour using in Colours[n] with *c0*0n=0-F, or any other colour using *co*0HHH with HHHH = RGB565 value such as 6666 = darkgreen. Also
    colour options for background, and colour options for Operating System W L R and for the Key Font Color (can also use *fc* or 
@@ -28,7 +27,7 @@ New changes:
    *co*407FF which will set the KeyFont to Cyan - it does not have to one of the 16 colours in the Colour array. In general:
    *co*nHHHH n = 0,2,3,4 HHHH = RGB565 as 0000-FFFF. After colour changes made save with [Cfg]->[Sav]. Colour[] is saved 
    to Flash as Colour file (32 bytes). To reset to default values use *co**.
-5. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
+4. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
 ```
 [**Pico2A4LCD.zip**](https://github.com/user-attachments/files/33261095/Pico2A4LCD.zip)
 [**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33160251/Serial2Pico77-NET10-ColourTest.zip)<br>
