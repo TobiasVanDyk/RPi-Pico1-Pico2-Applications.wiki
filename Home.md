@@ -1,11 +1,17 @@
-- **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - HA support is being held back by the hardware required but the custom colour tab is now done. After changing the colours for nKeys, KeyFont, OSIndicator, CNSLock etc. press [Save to Colour Array] and then press [Cfg][Sav] to save only the newly changed colours. Pressing [Save All Colours] will save all 16 colours displayed which is not always wanted. When adding the background as black, make sure all three RGB numbers are 0. The new colours are shown in the second picture below, note that the Operating system indicator use slot 2+8=10, not the normal slot 2 used by the KeyFont colour. Each nKey symbol (a-z,A-Z,0-9), can have a different colour page if it is programmed as a key sequence.<br>
+- **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - nKeys has custom labels per nKey character, custom max pages per nKey character and custom colour per nKey character - refer to (Ah) and (Ai) in the manual. After changing the colours for nKeys, KeyFont, OSIndicator, CNSLock etc. press [Save to Colour Array] and then press [Cfg][Sav] to save only the newly changed colours. Pressing [Save All Colours] will save all 16 colours displayed which is not always wanted. When adding the background as black, make sure all three RGB numbers are 0. The new colours are shown in the second picture below, note that the Operating system indicator use slot 2+8=10, not the normal slot 2 used by the KeyFont colour. Each nKey symbol (a-z,A-Z,0-9), can have a different colour page if it is programmed as a key sequence.<br>
 <img height="300" alt="ColoursTab1" src="https://github.com/user-attachments/assets/66171744-47ff-47cf-b01b-52c34d6909ea" />
 <img height="300" alt="ColoursTab2" src="https://github.com/user-attachments/assets/b4f0b3e2-74c6-4154-bc70-73ac947e0a3a" /><br>
 
 ```
 New changes: 
-1. Additions to Twist S and X options - S now macropad pages M,S,T,nKeys and Symbols +/- s normal scroll +/- refer to manual section (Z)
-2. Added colour change options: 
+1. Expanded nKeys options: Now custom labels for each nKey key - label file (files lbln or LblN with n,N = nKey character - each file has 144 
+   zero-terminated labels) for each of the 62 nKey characters with 144 labels (12 pages each with 12 nKeys), can also set nChar maximum number 
+   of pages 1-83 also per nKey character, select nKeys Colour for each nKey character, and select for each nKey the n01-n99 or n001-n99 mode. 
+   See (Ah) and (Ai) in manual. The nKeys previous starcodes now only change options for the current nKey for example *0p*83 will set the 
+   current nKey maximum pages to 83.
+2. Additions to Twist S and X options - S now macropad pages +/- s normal scroll +/- refer to manual section (Z)
+3. Additions to Twist S and X options - S now macropad pages M,S,T,nKeys and Symbols +/- s normal scroll +/- refer to manual section (Z)
+4. Added colour change options: 
    *co*nc *co*n n=0-4 c=0-F Added colour change options for the CapNumSCroll-lock using *co* (Green/Orange) or *co*0 (Green/Cyan) or any
    colour using in Colours[n] with *c0*0n=0-F, or any other colour using *co*0HHH with HHHH = RGB565 value such as 6666 = darkgreen. Also
    colour options for background, and colour options for Operating System W L R and for the Key Font Color (can also use *fc* or 
@@ -22,11 +28,9 @@ New changes:
    *co*407FF which will set the KeyFont to Cyan - it does not have to one of the 16 colours in the Colour array. In general:
    *co*nHHHH n = 0,2,3,4 HHHH = RGB565 as 0000-FFFF. After colour changes made save with [Cfg]->[Sav]. Colour[] is saved 
    to Flash as Colour file (32 bytes). To reset to default values use *co**.
-3. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
-4. Updated to Arduino-Pico 6.1.1 TFT_eSPI 2.5.44 + colour change optionindicators() optionos and sdcard + touch cs pin = 99 dummy value```
+5. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
 ```
-[**VolumeMacroPad-Pico2-35IPS-339.zip**](https://github.com/user-attachments/files/33162970/VolumeMacroPad-Pico2-35IPS-339.zip)<br>
-[**VolumeMacroPad370.zip**](https://github.com/user-attachments/files/33160248/VolumeMacroPad370.zip)<br>
+[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/33261095/Pico2A4LCD.zip)
 [**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33160251/Serial2Pico77-NET10-ColourTest.zip)<br>
 
 
