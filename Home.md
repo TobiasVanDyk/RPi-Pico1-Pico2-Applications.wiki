@@ -1,6 +1,6 @@
 - **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - nKeys has custom labels per nKey character, custom max pages per nKey character and custom colour per nKey character - refer to (Ah) and (Ai) in the manual. After changing the colours for nKeys, KeyFont, OSIndicator, CNSLock etc. press [Save to Colour Array] and then press [Cfg][Sav] to save only the newly changed colours. Pressing [Save All Colours] will save all 16 colours displayed which is not always wanted. When adding the background as black, make sure all three RGB numbers are 0. The new colours are shown in the second picture below, note that the Operating system indicator use slot 2+8=10, not the normal slot 2 used by the KeyFont colour. Each nKey symbol (a-z,A-Z,0-9), can have a different colour page if it is programmed as a key sequence.<br>
 <img height="300" alt="colours1" src="https://github.com/user-attachments/assets/074948c6-bb65-4e47-b2e5-d9f3212ee743" />
-<img height="300" height="423" alt="colours2" src="https://github.com/user-attachments/assets/7f607fc4-2074-4c6f-b608-311fa78b0dcd" /><br>
+<img height="300" alt="colours2" src="https://github.com/user-attachments/assets/88b7efde-1474-46b4-b985-b95a01ff0cbe" /><br>
 <img height="300" height="895" alt="col2" src="https://github.com/user-attachments/assets/d71499ad-1161-47c5-9cb5-1d500fc0e8d2" />
 <img height="300" height="900" alt="col3" src="https://github.com/user-attachments/assets/44a9bfad-3c30-43f0-af54-e1d44c9d4740" /><br>
 
