@@ -1,6 +1,8 @@
 - **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - nKeys has custom labels per nKey character, custom max pages per nKey character and custom colour per nKey character - refer to (Ah) and (Ai) in the manual. After changing the colours for nKeys, KeyFont, OSIndicator, CNSLock etc. press [Save to Colour Array] and then press [Cfg][Sav] to save only the newly changed colours. Pressing [Save All Colours] will save all 16 colours displayed which is not always wanted. When adding the background as black, make sure all three RGB numbers are 0. The new colours are shown in the second picture below, note that the Operating system indicator use slot 2+8=10, not the normal slot 2 used by the KeyFont colour. Each nKey symbol (a-z,A-Z,0-9), can have a different colour page if it is programmed as a key sequence.<br>
-<img height="300" alt="ColoursTab1" src="https://github.com/user-attachments/assets/66171744-47ff-47cf-b01b-52c34d6909ea" />
-<img height="300" alt="ColoursTab2" src="https://github.com/user-attachments/assets/b4f0b3e2-74c6-4154-bc70-73ac947e0a3a" /><br>
+<img height="300" alt="colours1" src="https://github.com/user-attachments/assets/074948c6-bb65-4e47-b2e5-d9f3212ee743" />
+<img height="300" height="423" alt="colours2" src="https://github.com/user-attachments/assets/7f607fc4-2074-4c6f-b608-311fa78b0dcd" /><br>
+<img height="300" height="895" alt="col2" src="https://github.com/user-attachments/assets/d71499ad-1161-47c5-9cb5-1d500fc0e8d2" />
+<img height="300" height="900" alt="col3" src="https://github.com/user-attachments/assets/44a9bfad-3c30-43f0-af54-e1d44c9d4740" /><br>
 
 ```
 New changes: 
@@ -30,9 +32,9 @@ New changes:
    to Flash as Colour file (32 bytes). To reset to default values use *co**.
 4. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
 ```
-[**Pico2A4LCD.zip**](https://github.com/user-attachments/files/33261095/Pico2A4LCD.zip)
-[**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33160251/Serial2Pico77-NET10-ColourTest.zip)<br>
-
+[**RTouchLCD**](https://github.com/user-attachments/files/33285145/VolumeMacroPad339.zip)<br>
+[**CTouchLCD.zip**](https://github.com/user-attachments/files/33285142/VolumeMacroPad370.zip)<br>
+[**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33285144/Serial2Pico77-NET10-ColourTest.zip)<br>
 
 - **Seeed Xaio RP2350** This [**cute little thing delivered in a round pillbox**](https://www.seeedstudio.com/Seeed-XIAO-RP2350-p-5944.html) that I bought from [**Mantech**](https://www.mantech.co.za/ProductInfo.aspx?Item=ME107772) via [**Bobshop**](https://www.bobshop.co.za/xiao-rp2350-micropython-development-board-102010550/p/668733170) during September 2026 is the **stepping A3 RP2350**
 
