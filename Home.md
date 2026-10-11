@@ -11,7 +11,9 @@ New changes:
    of pages 1-83 also per nKey character, select nKeys Colour for each nKey character, and select for each nKey the n01-n99 or n001-n99 mode. 
    See (Ah) and (Ai) in manual. The nKeys previous starcodes now only change options for the current nKey for example *0p*83 will set the 
    current nKey maximum pages to 83. Because all the options are saved as files (nKeyArr, nColour, lblX X=nChar), it is easy to copy or 
-   rename all the files mentioned, from a pool of files kept on the SDCard or Flash, for instant action and colour changes.
+   rename all the files mentioned, from a pool of files kept on the SDCard or Flash, for instant action and colour changes. Instructions and
+   files required, for using the lblx label files are included in the file nKeysLabelTool.zip - to summarize the nKeys with custom labels 
+   on will use a filename = custom label, and with custom labels off it will use the nKeysChar+Numbers file.
 2. Additions to Twist S and X options - S now macropad pages M,S,T,nKeys and Symbols +/- s normal scroll +/- refer to manual section (Z)
 3. Added colour change options: 
    *co*nc *co*n n=0-4 c=0-F Added colour change options for the CapNumSCroll-lock using *co* (Green/Orange) or *co*0 (Green/Cyan) or any
@@ -31,9 +33,9 @@ New changes:
    *co*nHHHH n = 0,2,3,4 HHHH = RGB565 as 0000-FFFF. After colour changes made save with [Cfg]->[Sav]. Colour[] is saved 
    to Flash as Colour file (32 bytes). To reset to default values use *co**.
 4. Added LockedKeyPad option - to lock KeyPad use *lk* to toggle locked/unlocked - if locked use PC App or press reset button on Keypad    
-```
-[**RTouchLCD**](https://github.com/user-attachments/files/33285145/VolumeMacroPad339.zip)<br>
-[**CTouchLCD.zip**](https://github.com/user-attachments/files/33288031/CTouchLCD.zip)<br>
+``
+[**CTouchLCD.zip**](https://github.com/user-attachments/files/33301919/CTouchLCD.zip)<br>
+[**RTouchLCD.zip**](https://github.com/user-attachments/files/33301921/RTouchLCD.zip)<br>
 [**Serial2Pico77-NET10-ColourTest.zip**](https://github.com/user-attachments/files/33285144/Serial2Pico77-NET10-ColourTest.zip)<br>
 
 - **Seeed Xaio RP2350** This [**cute little thing delivered in a round pillbox**](https://www.seeedstudio.com/Seeed-XIAO-RP2350-p-5944.html) that I bought from [**Mantech**](https://www.mantech.co.za/ProductInfo.aspx?Item=ME107772) via [**Bobshop**](https://www.bobshop.co.za/xiao-rp2350-micropython-development-board-102010550/p/668733170) during September 2026 is the **stepping A3 RP2350**
