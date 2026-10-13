@@ -1,3 +1,10 @@
+- **Touch Macropad with three Pads** Pad replacement for previous 5 Pads - access to previous nKeys show mode and Mouse mode from Symbol mode Pads [n] and [m]. Access KeyBrd Editor from [Cfg][Opt][o]. the PC App will take a few months to reflect the 3 Pad layout as the sequence of actions have also changed. New CTouchMacropad source and build code below. 
+<img height="300" alt="3pads4" src="https://github.com/user-attachments/assets/1634146a-52ad-4c78-b52c-5f03b3d90bc1" />
+<img height="300" height="882" alt="3pads3" src="https://github.com/user-attachments/assets/74806829-7d64-4026-9eff-ba701a41123b" /><br>
+<img height="300" alt="3pads1" src="https://github.com/user-attachments/assets/ec7fc416-1fd3-4aeb-b4c3-d1191ded56a2" />
+<img height="300" alt="3pads2" src="https://github.com/user-attachments/assets/86a141a5-9753-49e8-8e8f-4396189c0322" /><br>
+[**CTouch-3Pads.zip](https://github.com/user-attachments/files/33389444/CTouch-3Pads.zip**)<br>
+
 - **Touch Macropad with three custom label options** Added a third custom label option = 2, where custom labels are displayed for the nKeys but the file used is the nChar+numbers file i.e. the same file as when the custom labels are turned off with option 0. Use \*0L\*0,1,2 or \*0l\*0,1,2 for the three labels options. Note that using the toggle option \*0L\* will set 0 to 1 only, and set 1 or 2 to 0. Set max label pages with *0L*nn nn =01-84 - on 1st start = 0 which gives only one custom labels page - use \*0L\*12 to set to the 12 pages recommended value.<br> 
 [**CtouchLCD.zip**](https://github.com/user-attachments/files/33338248/CtouchLCD.zip)<br>
    
