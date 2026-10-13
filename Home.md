@@ -3,10 +3,12 @@
 <img height="300" height="882" alt="3pads3" src="https://github.com/user-attachments/assets/74806829-7d64-4026-9eff-ba701a41123b" /><br>
 <img height="300" alt="3pads1" src="https://github.com/user-attachments/assets/ec7fc416-1fd3-4aeb-b4c3-d1191ded56a2" />
 <img height="300" alt="3pads2" src="https://github.com/user-attachments/assets/86a141a5-9753-49e8-8e8f-4396189c0322" /><br>
-[CTouch-3Pads.zip](https://github.com/user-attachments/files/33389516/CTouch-3Pads.zip)
+[CTouch-3Pads.zip](https://github.com/user-attachments/files/33391068/CTouch-3Pads.zip)
 
-- **Touch Macropad with three custom label options** Added a third custom label option = 2, where custom labels are displayed for the nKeys but the file used is the nChar+numbers file i.e. the same file as when the custom labels are turned off with option 0. Use \*0L\*0,1,2 or \*0l\*0,1,2 for the three labels options. Note that using the toggle option \*0L\* will set 0 to 1 only, and set 1 or 2 to 0. Set max label pages with *0L*nn nn =01-84 - on 1st start = 0 which gives only one custom labels page - use \*0L\*12 to set to the 12 pages recommended value.<br> 
-[**CTouch-3Pads.zip**](https://github.com/user-attachments/files/33390871/CTouch-3Pads.zip)<br>    
+
+- **Touch Macropad with three custom label options** Added a third custom label option = 2, where custom labels are displayed for the nKeys but the file used is the nChar+numbers file i.e. the same file as when the custom labels are turned off with option 0. Use \*0L\*0,1,2 or \*0l\*0,1,2 for the three labels options. Note that using the toggle option \*0L\* will set 0 to 1 only, and set 1 or 2 to 0. Set max label pages with *0L*nn nn =01-84 - on 1st start = 0 which gives only one custom labels page - use \*0L\*12 to set to the 12 pages recommended value.<br>     
+[CTouch-5Pads.zip](https://github.com/user-attachments/files/33391062/CTouch-5Pads.zip)
+
 
 - **Touch Macropad and PC App** The C# PC App and the macropad has had further additions - nKeys has custom labels per nKey character, custom max pages per nKey character and custom colour per nKey character - refer to (Ah) and (Ai) in the manual. After changing the colours for nKeys, KeyFont, OSIndicator, CNSLock etc. press [Save to Colour Array] and then press [Cfg][Sav] to save only the newly changed colours. Pressing [Save All Colours] will save all 16 colours displayed which is not always wanted. When adding the background as black, make sure all three RGB numbers are 0. The new colours are shown in the second picture below, note that the Operating system indicator use slot 2+8=10, not the normal slot 2 used by the KeyFont colour. Each nKey symbol (a-z,A-Z,0-9), can have a different colour page if it is programmed as a key sequence.<br>
 <img height="300" alt="colours1" src="https://github.com/user-attachments/assets/074948c6-bb65-4e47-b2e5-d9f3212ee743" />
