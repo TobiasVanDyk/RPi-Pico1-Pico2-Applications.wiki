@@ -1,7 +1,9 @@
 
 - **Touch Macropad with three Pads** Pad replacement for previous 5 Pads - access to previous nKeys show mode and Mouse mode from Symbol mode Pads [n] and [m]. Access KeyBrd Editor from [Cfg][Opt][o]. the PC App will take a few months to reflect the 3 Pad layout as the sequence of actions have also changed. New CTouchMacropad source and build code below. [**CTouch-3Pads.zip**](https://github.com/user-attachments/files/33391068/CTouch-3Pads.zip)
+<img height="300" alt="3pads6" src="https://github.com/user-attachments/assets/3fa66b38-4030-4aaa-b67b-d321af461d89" />
+<img height="300" alt="3pads5" src="https://github.com/user-attachments/assets/a06d7758-4f7d-4dbb-a989-35a89fb94d24" /><br>
 <img height="300" alt="3pads4" src="https://github.com/user-attachments/assets/1634146a-52ad-4c78-b52c-5f03b3d90bc1" />
-<img height="300" height="882" alt="3pads3" src="https://github.com/user-attachments/assets/74806829-7d64-4026-9eff-ba701a41123b" /><br>
+<img height="300" alt="3pads3" src="https://github.com/user-attachments/assets/74806829-7d64-4026-9eff-ba701a41123b" /><br>
 <img height="300" alt="3pads1" src="https://github.com/user-attachments/assets/ec7fc416-1fd3-4aeb-b4c3-d1191ded56a2" />
 <img height="300" alt="3pads2" src="https://github.com/user-attachments/assets/86a141a5-9753-49e8-8e8f-4396189c0322" /><br>
 
