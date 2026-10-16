@@ -1,5 +1,5 @@
 
-- **Touch Macropad with three Pads** Pad replacement for previous 5 Pads - access to previous nKeys show mode and Mouse mode from Symbol mode Pads [n] and [m]. Access KeyBrd Editor from [Cfg][Opt][o]. the PC App will take a few months to reflect the 3 Pad layout as the sequence of actions have also changed. New CTouchMacropad source and build code below. [**RTouchLCD.zip**](https://github.com/user-attachments/files/33552997/RTouchLCD.zip)
+- **Touch Macropad with three Pads** Pad replacement for previous 5 Pads - access to previous nKeys Show mode and Mouse mode via Symbols mode Pads [n] and [m]. Access the KeyBrd Editor from [Cfg][Opt][o] in the macropad and press [K] in the PC App Serial2Pico78 Layout L2. New CTouchMacropad and RTouchLCD source and build code below. [**RTouchLCD.zip**](https://github.com/user-attachments/files/33552997/RTouchLCD.zip)
 [**CTouchLCD.zip**](https://github.com/user-attachments/files/33552998/CTouchLCD.zip) [**Serial2Pico78-NET10.zip**](https://github.com/user-attachments/files/33553062/Serial2Pico78-NET10.zip)
 <img height="280" alt="3pads6" src="https://github.com/user-attachments/assets/3fa66b38-4030-4aaa-b67b-d321af461d89" />
 <img height="280" alt="3pads5" src="https://github.com/user-attachments/assets/a06d7758-4f7d-4dbb-a989-35a89fb94d24" /><br>
