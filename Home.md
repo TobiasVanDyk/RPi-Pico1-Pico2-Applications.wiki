@@ -1,3 +1,10 @@
+- **Started adding sensor values from HWInfo** Use the button "Sensors" on the Timer1 tab to start 10 second updates of CPU temperature and fan speed display on macropad. Will add more configuration options in the future. Assume CPU info has HWInfo Gardget index 0 and CPU fan speed index 4. Does not need or use the HWINFO.TXT file which is used by the power shell script - both also attached here.
+[**RTouch.zip**](https://github.com/user-attachments/files/34241230/RTouch.zip)
+[**CTouch.zip**](https://github.com/user-attachments/files/34241231/CTouch.zip)
+[**Serial2Pico79-NET10.zip.zip**](https://github.com/user-attachments/files/34241235/Serial2Pico79-NET10.zip.zip)
+[**HWINFO.zip**](https://github.com/user-attachments/files/34241246/HWINFO.zip)
+
+
 - **Support for I2S 24kHz sampling rates** Arduino Pico 6.3.2 includes 24kHz sampling rate.
 [**CTouchLCD.zip**](https://github.com/user-attachments/files/34233334/CTouchLCD.zip)
 [**Serial2Pico79-NET10.zip**](https://github.com/user-attachments/files/33971857/Serial2Pico79-NET10.zip)
