@@ -5,9 +5,7 @@
 [**HWINFO.zip**](https://github.com/user-attachments/files/34241246/HWINFO.zip)
 
 
-- **Support for I2S 24kHz sampling rates** Arduino Pico 6.3.2 includes 24kHz sampling rate.
-[**CTouchLCD.zip**](https://github.com/user-attachments/files/34233334/CTouchLCD.zip)
-[**Serial2Pico79-NET10.zip**](https://github.com/user-attachments/files/33971857/Serial2Pico79-NET10.zip)
+- **Support for I2S 24kHz sampling rates** Arduino Pico 6.3.2 as used above, includes the 24kHz sampling rate used by the ES8311 in the CTouch macropad.
 
 - **Touch Macropad with three Pads** Pad replacement for previous 5 Pads - access to previous nKeys Show mode and Mouse mode via Symbols mode Pads [n] and [m]. Access the KeyBrd Editor from [Cfg][Opt][o] in the macropad and press [K] in the PC App Serial2Pico78 Layout L2. New CTouchMacropad and RTouchLCD source and build code below.  
 [**Serial2Pico79-NET10.zip**](https://github.com/user-attachments/files/33670278/Serial2Pico79-NET10.zip)
