@@ -7,6 +7,7 @@
 <img height="140" alt="sensors2" src="https://github.com/user-attachments/assets/8016d78c-305e-4c50-8c1c-b6446e3efdc9" />
 <img height="140" alt="sensors3" src="https://github.com/user-attachments/assets/c90fd3be-999b-46ed-9380-43bb9fddd582" />
 <img height="140" alt="sensors5" src="https://github.com/user-attachments/assets/809fa2bd-85af-43d7-bdf0-3bb56296047a" /><br>
+
 ```
         private void Sensor2Macropad()
         {
