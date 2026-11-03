@@ -1,13 +1,12 @@
-- **Configurable Sensor values from HWInfo** Custom sensor display from the Control tab of 1-4 sensor items using HWINFO index numbers from 0-9 - for example 0213 could display the CPU temperature and fan speed and the System temperature and fan speed, and 01 would only display the two temperatures. Can also adjust the sensor update time from 1 to 99 seconds, and change the colour from the Colours tab. Use the button "Sensors" on the Control tab or at the bottom of the Config tab, to start 10 second updates of CPU temperature and fan speed display on macropad. Adjust HWInfo gadget indexes for choosing the four sensors to display. Does not need or use the HWINFO.TXT file which is used by the powershell script. Sensor colour changes added to \*co\*n with n=5, or \*co\*5c with c=0-F colours or \*co\*5RGB selected from the Colours tab. Does not need or use the HWINFO.TXT file which is used by the power shell script - which can also be re-written to use the registry string directly without saving it to a file - both are attached here.
+- **Configurable Sensor values from HWInfo** Custom sensor display from the Control tab of 1-4 sensor items using [**HWINFO**](https://www.hwinfo.com/) gadget registry index numbers from 0-9 - for example 0213 could display the CPU temperature and fan speed and the System temperature and fan speed, and 01 would only display the two temperatures. Can also adjust the sensor update time from 1 to 99 seconds, and change the colour from the Colours tab. Use the button "Sensors" on the Control tab or at the bottom of the Config tab, to start 10 second updates of CPU temperature and fan speed display on macropad. Adjust HWInfo gadget indexes and labels, for choosing the four sensors to display. The PC App does not need nor use, the HWINFO.TXT file which is used by the powershell script. Sensor colour changes added to \*co\*n with n=5, or \*co\*5c with c=0-F colours or \*co\*5RGB selected from the Colours tab. The power-shell script can also be re-written to use the registry string directly without saving it to a file - the old script versions are also attached here.
 [**Serial2Pico79-NET10.zip**](https://github.com/user-attachments/files/34329095/Serial2Pico79-NET10.zip) 
 [**CTouch.zip**](https://github.com/user-attachments/files/34329087/CTouch.zip)
 [**RTouch.zip**](https://github.com/user-attachments/files/34329096/RTouch.zip)
 [**HWINFO.zip**](https://github.com/user-attachments/files/34241246/HWINFO.zip)<br>
-<img height="110" alt="sensors1" src="https://github.com/user-attachments/assets/432c6b9e-f930-49f3-8727-651d642f964b" />
-<img height="110" alt="sensors2" src="https://github.com/user-attachments/assets/8016d78c-305e-4c50-8c1c-b6446e3efdc9" />
-<img height="110" alt="sensors3" src="https://github.com/user-attachments/assets/c90fd3be-999b-46ed-9380-43bb9fddd582" />
-<img height="110" alt="sensors4" src="https://github.com/user-attachments/assets/58fc115e-77fe-4f3f-9ac8-b3e87ed24e03" />
-<img height="110" alt="sensors5" src="https://github.com/user-attachments/assets/809fa2bd-85af-43d7-bdf0-3bb56296047a" /><br>
+<img height="140" alt="sensors1" src="https://github.com/user-attachments/assets/432c6b9e-f930-49f3-8727-651d642f964b" />
+<img height="140" alt="sensors2" src="https://github.com/user-attachments/assets/8016d78c-305e-4c50-8c1c-b6446e3efdc9" />
+<img height="140" alt="sensors3" src="https://github.com/user-attachments/assets/c90fd3be-999b-46ed-9380-43bb9fddd582" />
+<img height="140" alt="sensors5" src="https://github.com/user-attachments/assets/809fa2bd-85af-43d7-bdf0-3bb56296047a" /><br>
 
 
 - **Support for I2S 24kHz sampling rates** Arduino Pico 6.3.2 as used above, includes the 24kHz sampling rate used by the ES8311 in the CTouch macropad.
