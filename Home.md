@@ -1,4 +1,4 @@
-- **Configurable Sensor values from HWInfo** The macropad shows a custom sensor display configured from the Control tab, with 1-4 sensor items using [**HWINFO**](https://www.hwinfo.com/) gadget registry index numbers 0 to 9. For example 0213 could display the CPU temperature and fan speed and the System temperature and fan speed, and 01 would only display the two temperatures. Can also adjust the sensor update time from 1 to 99 seconds, and change the colour from the Colours tab. Use the button "Sensors" on the Control tab or the label "Sensors" at the bottom of the Config tab, to start 10 second updates of for example PSU voltages, GPU/CPU/System temperature and fan speed display on the macropad. Adjust HWInfo gadget indexes and labels, for choosing the four sensors to display on the macropad status line. The PC App does not need nor use, the HWINFO.TXT file which is used by the power-shell script. Sensor colour changes are configured with \*co\*n with n=5, or \*co\*5c with c=0-F colours or \*co\*5RGB, or selected from the Colours tab. The power-shell script can also be re-written to use the registry string directly without saving it to a file - the older textfile script versions are attached here in the HWINFO.zip file.
+- **Configurable Sensor values from HWInfo** The macropad shows a custom sensor display configured from the Control tab, with 1-4 sensor items using [**HWINFO**](https://www.hwinfo.com/) gadget registry index numbers 0 to 9. For example 0213 could display the CPU temperature and fan speed and the System temperature and fan speed, and 01 would only display the two temperatures. Can also adjust the sensor update time from 1 to 99 seconds, and change the colour from the Colours tab. Use the button "Sensors" on the Control tab or the label "Sensors" at the bottom of the Config tab, to start 10 second updates of for example PSU voltages, GPU/CPU/System temperature and fan speed display on the macropad. Adjust HWInfo gadget indexes and labels, for choosing the four sensors to display on the macropad status line. The PC App does not need nor use, the HWINFO.TXT file which is used by the power-shell script. Sensor colour changes are configured with \*co\*n with n=5, or \*co\*5c with c=0-F colours or \*co\*5RGB, or selected from the Colours tab. The power-shell script can also be re-written to use the registry string directly without saving it to a file - the older textfile script versions are attached here in the HWINFO.zip file. Use the PC App function below to configure the power-shell script string to send to the macropad:
 [**Serial2Pico79-NET10.zip**](https://github.com/user-attachments/files/34329095/Serial2Pico79-NET10.zip) 
 [**CTouch.zip**](https://github.com/user-attachments/files/34329087/CTouch.zip)
 [**RTouch.zip**](https://github.com/user-attachments/files/34329096/RTouch.zip)
@@ -7,7 +7,88 @@
 <img height="140" alt="sensors2" src="https://github.com/user-attachments/assets/8016d78c-305e-4c50-8c1c-b6446e3efdc9" />
 <img height="140" alt="sensors3" src="https://github.com/user-attachments/assets/c90fd3be-999b-46ed-9380-43bb9fddd582" />
 <img height="140" alt="sensors5" src="https://github.com/user-attachments/assets/809fa2bd-85af-43d7-bdf0-3bb56296047a" /><br>
+```
+        private void Sensor2Macropad()
+        {
+            if (!SensorData) return;
+            string formattedValue, raw, display, label, label1st = "";
 
+            try
+            {
+                using (RegistryKey key = Registry.CurrentUser.OpenSubKey(@"SOFTWARE\HWiNFO64\VSB"))
+                {
+                    if (key == null) return; // Disabled by Sensor button
+
+                    string ReadReg(string name) { return key.GetValue(name)?.ToString() ?? ""; } // Read sensor entries
+
+                    string BuildSensor(int number)  // Build macropad sensor string two sensors at a time
+                    {
+                        label = ReadReg("Label" + number);
+                        raw = ReadReg("ValueRaw" + number);
+                        display = ReadReg("Value" + number);
+
+                        if (string.IsNullOrWhiteSpace(label) || string.IsNullOrWhiteSpace(raw)) return "";
+
+                        label = label.Trim();
+                        if (label.Length > 8) label = label.Substring(0, 8); // Limit label to 8 characters
+                        if (label1st == label) label = "";                   // If sensors same label only display once
+
+                        string units = "";                                   // Determine units from HWiNFO Value
+
+                        if (display.Contains("°C")) units = "C";
+                        else if (display.Contains("RPM", StringComparison.OrdinalIgnoreCase)) units = "rpm";
+                        else if (display.Contains("%")) units = "%";
+                        else if (display.Contains("V")) units = "V";
+
+                        if (!decimal.TryParse(raw.Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out decimal value)) return ""; // Parse numerical value
+
+                        switch (units) // Format according to sensor type
+                        {
+                            case "C":
+                                formattedValue = value.ToString("0", CultureInfo.InvariantCulture);
+                                break;
+                            case "rpm":
+                                formattedValue = value.ToString("0", CultureInfo.InvariantCulture).PadLeft(4);
+                                break;
+                            case "V":
+                                formattedValue = value.ToString("0.000", CultureInfo.InvariantCulture);
+                                break;
+                            case "%":
+                                formattedValue = value.ToString("0", CultureInfo.InvariantCulture);
+                                break;
+                            default:
+                                formattedValue = value.ToString(CultureInfo.InvariantCulture);
+                                break;
+                        }
+
+                        return " " + label + " " + formattedValue + " " + units; // return " " + label.PadRight(8) + " " + formattedValue + " " + units;
+                    }
+
+                    string s1 = "", s2 = "", s3 = "", s4 = "";
+
+                    for (int i = 0; i < SensorList.Length; i++)
+                    {
+                        string sensor = BuildSensor(SensorList[i] - '0');
+
+                        switch (i)
+                        {
+                            case 0: s1 = sensor; label1st = label; break;
+                            case 1: s2 = sensor; label1st = label; break;
+                            case 2: s3 = sensor; label1st = label; break;
+                            case 3: s4 = sensor; break;
+                        }
+                    }
+
+                    SendToPico("<S0" + s1 + s2 + " " + s3 + s4 + ">");  // Send to Pico as complete string
+                    lblSensor.Text = s1 + s2 + " " + s3 + s4;
+                }
+            }
+            catch (Exception)
+            {
+                statusTimer1.Text = "Sensors readings not valid";
+            }
+        }
+```
 
 - **Support for I2S 24kHz sampling rates** Arduino Pico 6.3.2 as used above, includes the 24kHz sampling rate used by the ES8311 in the CTouch macropad.
 
