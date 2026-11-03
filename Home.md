@@ -3,11 +3,11 @@
 [**CTouch.zip**](https://github.com/user-attachments/files/34329087/CTouch.zip)
 [**RTouch.zip**](https://github.com/user-attachments/files/34329096/RTouch.zip)
 [**HWINFO.zip**](https://github.com/user-attachments/files/34241246/HWINFO.zip)<br>
-<img height="140" alt="sensors1" src="https://github.com/user-attachments/assets/432c6b9e-f930-49f3-8727-651d642f964b" />
-<img height="140" alt="sensors2" src="https://github.com/user-attachments/assets/8016d78c-305e-4c50-8c1c-b6446e3efdc9" />
-<img height="140" alt="sensors3" src="https://github.com/user-attachments/assets/c90fd3be-999b-46ed-9380-43bb9fddd582" />
-<img height="140" alt="sensors4" src="https://github.com/user-attachments/assets/58fc115e-77fe-4f3f-9ac8-b3e87ed24e03" />
-<img height="140" alt="sensors5" src="https://github.com/user-attachments/assets/809fa2bd-85af-43d7-bdf0-3bb56296047a" /><br>
+<img height="110" alt="sensors1" src="https://github.com/user-attachments/assets/432c6b9e-f930-49f3-8727-651d642f964b" />
+<img height="110" alt="sensors2" src="https://github.com/user-attachments/assets/8016d78c-305e-4c50-8c1c-b6446e3efdc9" />
+<img height="110" alt="sensors3" src="https://github.com/user-attachments/assets/c90fd3be-999b-46ed-9380-43bb9fddd582" />
+<img height="110" alt="sensors4" src="https://github.com/user-attachments/assets/58fc115e-77fe-4f3f-9ac8-b3e87ed24e03" />
+<img height="110" alt="sensors5" src="https://github.com/user-attachments/assets/809fa2bd-85af-43d7-bdf0-3bb56296047a" /><br>
 
 
 - **Support for I2S 24kHz sampling rates** Arduino Pico 6.3.2 as used above, includes the 24kHz sampling rate used by the ES8311 in the CTouch macropad.
