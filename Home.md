@@ -1,5 +1,5 @@
 - **Perfect right-click menu Microsoft** I am now ready to use Windows 11 all-day-every-day-and-night 
-<img height="350" alt="Perfect-Microsoft" src="https://github.com/user-attachments/assets/4301fcc5-0956-40ab-93b3-d570639fa7ae" />
+<img height="420" alt="Perfect-Microsoft" src="https://github.com/user-attachments/assets/4301fcc5-0956-40ab-93b3-d570639fa7ae" />
 
 
 - **Serial2Pico update** Comms tab combobox [Send List] now has list of file-upload options 
