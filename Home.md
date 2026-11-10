@@ -1,5 +1,6 @@
-- **Perfect right-click menu Microsoft** I am now ready to use Windows 11 all-day-every-day-and-night 
-<img height="420" alt="Perfect-Microsoft" src="https://github.com/user-attachments/assets/4301fcc5-0956-40ab-93b3-d570639fa7ae" />
+- **Perfect right-click menu Microsoft!** I am now ready to use Windows 11 all-day-every-day-and-night. On the left is the new Windows 11 right-click-sendto-menu and on the right my existing Windows 10 right-click-sendto-menu which explains why a missing send-to in Windows 11 top-level right-click, was a deal-breaker for me.
+<img height="220" alt="Perfect-Microsoft" src="https://github.com/user-attachments/assets/4301fcc5-0956-40ab-93b3-d570639fa7ae" />
+<img height="220" height="1440" alt="Win10-SendTo" src="https://github.com/user-attachments/assets/41f62d29-a189-44a3-acdf-3ae58aeee4a4" />
 
 
 - **Serial2Pico update** Comms tab combobox [Send List] now has list of file-upload options 
