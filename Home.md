@@ -1,3 +1,6 @@
+- **Waveshare RP2350 Zero A4 stepping** are available at the local [**PiShop**](https://www.pishop.co.za/store/waveshare-rp2350-zero-mini-development-board-no-headers)<br>
+<img height="500" alt="RP2350-A4-PiShop" src="https://github.com/user-attachments/assets/c78be328-8d17-4f03-82b7-a6b91492e3bb" />
+
 - **Combined RP2040 Zero + PCM5102A 24bit 96kHz USB-DAC and PT2313 pre-amplifier** This will be the next I2C module for the Touch-Macropad and is as [**discussed here**](https://github.com/TobiasVanDyk/TobiasVanDyk/wiki/PT2313-pre%E2%80%90amplifier) with the build files and case. It will be as two versions: with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings.
 
 - **Perfect right-click menu Microsoft!** I am now ready to use Windows 11 all-day-every-day-and-night. On the left is the new Windows 11 right-click-sendto-menu and on the right my existing Windows 10 right-click-sendto-menu which explains why a missing send-to in Windows 11 top-level right-click, was a deal-breaker for me.
