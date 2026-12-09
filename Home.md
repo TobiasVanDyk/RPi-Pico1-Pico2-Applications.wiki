@@ -1,10 +1,10 @@
 - ** Pico-Zero RP2350 DAC** The standalone RP2350-Zero DAC is as shown below with the firmware, build files and case.<br>
-[PicoZero-RP2350-DAC.zip](https://github.com/user-attachments/files/36087785/PicoZero-RP2350-DAC.zip)<br>
+[**PicoZero-RP2350-DAC.zip**](https://github.com/user-attachments/files/36087785/PicoZero-RP2350-DAC.zip)<br>
 <img height="150" alt="c1" src="https://github.com/user-attachments/assets/1cec05b1-7e37-423c-be2a-1286fbda83c6" />
 <img height="150" alt="c2" src="https://github.com/user-attachments/assets/f650976a-fb28-493f-8843-666a0480f64b" />
 
 - **Waveshare RP2350 Zero A4 stepping** are available at the local [**PiShop**](https://www.pishop.co.za/store/waveshare-rp2350-zero-mini-development-board-no-headers)<br>
-<img height="500" alt="RP2350-A4-PiShop" src="https://github.com/user-attachments/assets/c78be328-8d17-4f03-82b7-a6b91492e3bb" />
+<img height="400" alt="RP2350-A4-PiShop" src="https://github.com/user-attachments/assets/c78be328-8d17-4f03-82b7-a6b91492e3bb" />
 
 - **Combined RP2040 Zero + PCM5102A 24bit 96kHz USB-DAC and PT2313 pre-amplifier** This will be the next I2C module for the Touch-Macropad and is as [**discussed here**](https://github.com/TobiasVanDyk/TobiasVanDyk/wiki/PT2313-pre%E2%80%90amplifier) with the build files and case. It will be as two versions: with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings.
 
