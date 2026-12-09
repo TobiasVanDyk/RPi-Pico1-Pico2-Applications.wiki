@@ -1,3 +1,8 @@
+- ** Pico-Zero RP2350 DAC** The standalone RP2350-Zero DAC is as shown below with the firmware, build files and case.<br>
+[PicoZero-RP2350-DAC.zip](https://github.com/user-attachments/files/36087785/PicoZero-RP2350-DAC.zip)<br>
+<img height="150" alt="c1" src="https://github.com/user-attachments/assets/1cec05b1-7e37-423c-be2a-1286fbda83c6" />
+<img height="150" alt="c2" src="https://github.com/user-attachments/assets/f650976a-fb28-493f-8843-666a0480f64b" />
+
 - **Waveshare RP2350 Zero A4 stepping** are available at the local [**PiShop**](https://www.pishop.co.za/store/waveshare-rp2350-zero-mini-development-board-no-headers)<br>
 <img height="500" alt="RP2350-A4-PiShop" src="https://github.com/user-attachments/assets/c78be328-8d17-4f03-82b7-a6b91492e3bb" />
 
