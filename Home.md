@@ -3,6 +3,31 @@
 <img height="150" alt="c1" src="https://github.com/user-attachments/assets/1cec05b1-7e37-423c-be2a-1286fbda83c6" />
 <img height="150" alt="c2" src="https://github.com/user-attachments/assets/f650976a-fb28-493f-8843-666a0480f64b" />
 
+- ** Combined RP2040 Zero + PCM5102A 24bit 96kHz USB-DAC and PT2313 preamplifier**
+Building details as below:
+```
+PC5102A   Pico1/2    PicoZero
+------------------------------
+DIN 	  GPIO18     GPIO29        
+LCRCK 	  GPIO20     GPIO26     
+BCLK 	  GPIO21     GPIO27     
+MCLK 	  GPIO22     GPIO28 This is SCLK on the DAC
+                     Can combine all LED functions in PicoZero WS2812B GPIO16 LED
+LED6 6    GPIO6      GPIO6  Green 48kHz 44.1kHz  use 10k resistor 
+LED7 7    GPIO7      GPIO7  Red   96kHz 44.1kHz  use 4k7 resistor   
+PICOLED   GPIO25     GPIO8  i2s data active - User LED 
+
+VIN       VSYS/VBUS  5V (Note PCM5102A using ME6211 LDO is functional with 3V3 to VIN)
+GND       GND        GND
+```
+Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/files/35933825/PicoZeroBuildFiles.zip)<br>
+Case files: [**PicoZeroCase.zip**](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)<br>
+
+This will be the next I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules but then without the Nano MCU controller. It will be as two versions: with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings.<br><br>
+<img height="150" alt="d1" src="https://github.com/user-attachments/assets/3cff7c68-c7ef-4a44-9601-49075a3991a4" />
+<img height="150" alt="d2" src="https://github.com/user-attachments/assets/71acd4b9-38fe-420f-a247-79038b720e2e" />
+<img height="150" alt="d3" src="https://github.com/user-attachments/assets/d1b4918c-ffff-4f0e-b9c3-837d200abedd" />
+
 - **Waveshare RP2350 Zero A4 stepping** are available at the local [**PiShop**](https://www.pishop.co.za/store/waveshare-rp2350-zero-mini-development-board-no-headers)<br>
 <img height="400" alt="RP2350-A4-PiShop" src="https://github.com/user-attachments/assets/c78be328-8d17-4f03-82b7-a6b91492e3bb" />
 
