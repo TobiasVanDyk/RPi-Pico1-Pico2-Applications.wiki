@@ -20,8 +20,7 @@ PICOLED   GPIO25     GPIO8  i2s data active - User LED
 VIN       VSYS/VBUS  5V (Note PCM5102A using ME6211 LDO is functional with 3V3 to VIN)
 GND       GND        GND
 ```
-Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/files/35933825/PicoZeroBuildFiles.zip)  
-[**AudioPT2313Rotary4.zip**](https://github.com/user-attachments/files/36172547/AudioPT2313Rotary4.zip)<br>
+Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/files/35933825/PicoZeroBuildFiles.zip) [**AudioPT2313Rotary4.zip**](https://github.com/user-attachments/files/36172547/AudioPT2313Rotary4.zip)<br>
 Case files: [**PicoZeroCase.zip**](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)<br>
 
 This will be the next I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules but then without the Nano MCU controller. It will be as two versions: with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings.<br><br>
