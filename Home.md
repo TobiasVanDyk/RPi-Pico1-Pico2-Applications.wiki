@@ -23,10 +23,11 @@ GND       GND        GND
 Build files: [**PicoZeroBuildFiles.zip**](https://github.com/user-attachments/files/35933825/PicoZeroBuildFiles.zip) [**AudioPT2313Rotary4.zip**](https://github.com/user-attachments/files/36172547/AudioPT2313Rotary4.zip)<br>
 Case files: [**PicoZeroCase.zip**](https://github.com/user-attachments/files/35923316/PicoZeroCase.zip)<br>
 
-This will be the next I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules but then without the Nano MCU controller. It will be as two versions: with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings.<br><br>
-<img height="150" alt="d1" src="https://github.com/user-attachments/assets/3cff7c68-c7ef-4a44-9601-49075a3991a4" />
-<img height="150" alt="d2" src="https://github.com/user-attachments/assets/71acd4b9-38fe-420f-a247-79038b720e2e" />
-<img height="150" alt="d3" src="https://github.com/user-attachments/assets/d1b4918c-ffff-4f0e-b9c3-837d200abedd" />
+This will be the next I2C extension for the [**Pico Macropad**](https://github.com/TobiasVanDyk/PicoTouchMacroPad) using both PT2314 and PT2313 modules but then without the Nano MCU controller. It will be as two versions: with the PicoZero + PCM5102A DAC, and with just the PT231x pre-amplifier. The macropad's media-control page already has Volume, Bass, and Treble Up-Down controls, and one or more, rotary encoders can also be assigned to them, with touch-buttons for loudness on/off and the other PT2313/4 settings. Note that the original design was improved by fixing the 9 volt supply to PT2313 pin 2 by removing the 5v pin from the Nano, soldering a wire to it that supplies 5v to the LCD and the rotary encoder, and connecting the old 5v bus to the 9v supply. Refer to the last photo below. This fix does not need any PCB trace modifications - just a re-routing of the 9v and 5v supply lines.<br><br>
+<img height="120" alt="d1" src="https://github.com/user-attachments/assets/3cff7c68-c7ef-4a44-9601-49075a3991a4" />
+<img height="120" alt="d2" src="https://github.com/user-attachments/assets/71acd4b9-38fe-420f-a247-79038b720e2e" />
+<img height="120" alt="d3" src="https://github.com/user-attachments/assets/d1b4918c-ffff-4f0e-b9c3-837d200abedd" />
+<img height="120" alt="Fixed" src="https://github.com/user-attachments/assets/350af0bd-b841-44ec-b067-9cb958363bc0" />
 
 - **Waveshare RP2350 Zero A4 stepping** are available at the local [**PiShop**](https://www.pishop.co.za/store/waveshare-rp2350-zero-mini-development-board-no-headers)<br>
 <img height="400" alt="RP2350-A4-PiShop" src="https://github.com/user-attachments/assets/c78be328-8d17-4f03-82b7-a6b91492e3bb" />
