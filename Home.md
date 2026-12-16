@@ -2,6 +2,7 @@
 <img height="120" alt="connect3" src="https://github.com/user-attachments/assets/0c59e61d-cc6c-406d-a9bc-6352f1573b3a" />
 <img height="120" alt="connect2" src="https://github.com/user-attachments/assets/83838b5d-de4d-47ea-b4f7-6dba86b0f3ed" />
 <img height="120" alt="connect1" src="https://github.com/user-attachments/assets/40043e6f-c600-446d-8759-621a62e2362a" />
+<img height="120" alt="connect4" src="https://github.com/user-attachments/assets/e2a47bc6-a8ff-4e39-bf89-8dc26a72cbd7" />
 
 - ** Pico-Zero RP2350 DAC** The standalone RP2350-Zero DAC is as shown below with the firmware, build files and case.<br>
 [**PicoZero-RP2350-DAC.zip**](https://github.com/user-attachments/files/36088097/PicoZero-RP2350-DAC.zip)<br>
