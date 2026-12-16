@@ -1,3 +1,8 @@
+- **Pico Macropad with PT2313 support is completed:** The code and firmware is attached for the Waveshare capacitive touch LCD1. The three diagrams below show three of the possible connection options between the LCDMacropad and the PT2313 via the Qwiic connector. It either use the [**Adafruit QT 3V to 5V Level Booster Breakout**](https://www.adafruit.com/product/5649) to interface and supply 5v power, or use the pT2313 own 9 volt PSU and interface the I2C SDA and SCL control lines, or you can connect the macropad directly to the PT2313 provided the I2C pull-up resistors are only to the 3v3 line on the macropad side.
+<img height="120" alt="connect3" src="https://github.com/user-attachments/assets/0c59e61d-cc6c-406d-a9bc-6352f1573b3a" />
+<img height="120" alt="connect2" src="https://github.com/user-attachments/assets/83838b5d-de4d-47ea-b4f7-6dba86b0f3ed" />
+<img height="120" alt="connect1" src="https://github.com/user-attachments/assets/40043e6f-c600-446d-8759-621a62e2362a" />
+
 - ** Pico-Zero RP2350 DAC** The standalone RP2350-Zero DAC is as shown below with the firmware, build files and case.<br>
 [**PicoZero-RP2350-DAC.zip**](https://github.com/user-attachments/files/36088097/PicoZero-RP2350-DAC.zip)<br>
 <img height="150" alt="c1" src="https://github.com/user-attachments/assets/1cec05b1-7e37-423c-be2a-1286fbda83c6" />
