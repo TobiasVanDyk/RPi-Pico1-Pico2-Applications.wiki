@@ -1,6 +1,6 @@
 - **Macropad Tray-icon right-click:** When the macropad in minimized a right-click on the iocn now runs a macrosequence specified in the filename of a file named trayR on either the SDCard or Flash memory.<br>
 ```
-Example of how to use the tray-con right-click to run a macro sequence.
+Example of how to use the macropad App tray-icon right-click to run a macro sequence.
 
 Copy the files trayR, dskico1, k01, k02, k04, k10, k11, and k12 to the SDCard
 Then a right-click on the macropad tray icon should hide the desktop icons
