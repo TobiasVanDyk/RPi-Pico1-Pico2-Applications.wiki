@@ -1,4 +1,5 @@
 - **Macropad Tray-icon right-click:** When the macropad in minimized a right-click on the iocn now runs a macrosequence specified in the filename of a file named trayR on either the SDCard or Flash memory.<br>
+<img height="250" alt="TrayIcon" src="https://github.com/user-attachments/assets/ec1cf1a2-7383-4097-8fec-4602de854970" /><br>
 ```
 Example of how to use the macropad App tray-icon right-click to run a macro sequence.
 
