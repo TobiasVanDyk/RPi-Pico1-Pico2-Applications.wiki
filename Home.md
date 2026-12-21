@@ -2,7 +2,7 @@
 ```
 Example of how to use the tray-con right-click to run a macro sequence.
 
-Copy the files trayR, dskico1, k01, k02,k04,k10,k11,k12 to the SDCard
+Copy the files trayR, dskico1, k01, k02, k04, k10, k11, and k12 to the SDCard
 Then a right-click on the macropad tray icon should hide the desktop icons
 
 There is a lot required to get the desktop in focus - notice the content of the file executed by the 
