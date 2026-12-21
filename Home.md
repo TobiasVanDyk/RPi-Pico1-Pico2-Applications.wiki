@@ -1,3 +1,26 @@
+- **Macropad Tray-icon right-click:** When the macropad in minimized a right-click on the iocn now runs a macrosequence specified in the filename of a file named trayR on either the SDCard or Flash memory.<br>
+```
+Example of how to use the tray-con right-click to run a macro sequence.
+
+Copy the files trayR, dskico1, ko1, k02,k04,k10,k11,k12 to the SDCard
+Then a right-click on the macropad tray icon should hide the desktop icons
+
+There is a lot required to get the desktop in focus - notice the content of the file executed by the 
+file trayR which is dskico1 - NULL = 0x00
+trayR contains dskico1NULL
+dskico1 contains k10dd1k11dd1k12dd5k02dd5k04NULL
+k10 moves the cursor up 10 pixels from the macropad tray-icon *mm*u10
+k11 clicks the mouse left button on what is now the desktop area and not the toolbar *mb*l
+k12 is a mouse right-click. It is used instead of the Shift+F10 which works to hide the desktop icons but 
+does not bring them back when the icon is right-clicked for a second time *mb*r
+k04 is key d 
+So effectively what should have  been a simple click on an open desktop area and then Shift + F10 then 
+press "V" then press "D" required the extra mouse macros mainly because the pause after the icon
+right-click showed the toolbar menu instead of the desktop menu.
+```
+[**trayRfiles.zip**](https://github.com/user-attachments/files/36659493/trayRfiles.zip)
+[**Pico2A4LCD-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36659562/Pico2A4LCD-TrayIconRightClick.zip)<br>
+
 - **Pico Macropad with PT2313 support is completed:** The new version of the C# App - see the three screendumps below (Win10 and Win11) - and the Waveshare capacitive touch LCD1 macropad code and firmware are attached below. The three Fritzing diagrams below show three of the possible connection options between the LCDMacropad and the PT2313 via the Qwiic connector. It either use the [**Adafruit QT 3V to 5V Level Booster Breakout**](https://www.adafruit.com/product/5649) to interface and supply 5v power, or the PT2313's own 9 volt PSU and interface the I2C SDA and SCL control lines, or you can connect the macropad directly to the PT2313 provided the I2C pull-up resistors are only to the 3v3 line on the macropad side. If the \*pt\*v1 option is used then the macropad's media-keys will control the PT2313 Volume Bass Treble and Mute settings. [**Pico2A4LCDLarge-PT2313.zip**](https://github.com/user-attachments/files/36586372/Pico2A4LCDLarge-PT2313.zip) [**VolumeMacroPad-Pico2-35IPS-339-Large.zip**](https://github.com/user-attachments/files/36591115/VolumeMacroPad-Pico2-35IPS-339-Large.zip) [**Serial2Pico80-NET10.zip**](https://github.com/user-attachments/files/36606113/Serial2Pico80-NET10.zip)<br>
 <img height="180" alt="preamp1" src="https://github.com/user-attachments/assets/022b5b9e-716e-42b4-bc7a-d3f9a8451340" />
 <img height="180" alt="preamp2" src="https://github.com/user-attachments/assets/9718d3ab-f3e1-4ce6-9597-bc90d6c6094b" />
