@@ -7,7 +7,7 @@ Copy the files trayR, dskico1, k01, k02, k04, k10, k11, and k12 that are in the 
 to the SDCard. Then a right-click on the macropad tray icon should hide the desktop icons, and a second
 right-click should bring them back.
 
-There is a lot required to get the desktop in focus - notice the content of the file executed 
+There is extra effort required to get the desktop in focus - notice the content of the file executed 
 by the file trayR which is dskico1 (NULL = 0x00)
 trayR contains dskico1NULL
 dskico1 contains k10dd1k11dd1k12dd5k02dd5k04NULL
