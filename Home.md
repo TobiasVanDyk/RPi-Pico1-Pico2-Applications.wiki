@@ -11,10 +11,10 @@ There is a lot required to get the desktop in focus - notice the content of the 
 by the file trayR which is dskico1 (NULL = 0x00)
 trayR contains dskico1NULL
 dskico1 contains k10dd1k11dd1k12dd5k02dd5k04NULL
-k10 moves the cursor up 10 pixels from the macropad tray-icon *mm*u10
-k11 clicks the mouse left button on what is now the desktop area and not the toolbar *mb*l
-k12 is a mouse right-click. It is used instead of the Shift+F10 which works to hide the desktop 
-icons but does not bring them back when the icon is right-clicked for a second time *mb*r
+k10 *mm*u10 moves the cursor up 10 pixels from the macropad tray-icon 
+k11 *mb*l clicks the mouse left button on what is now the desktop area and not the toolbar 
+k12 *mb*r is a mouse right-click. It is used instead of the Shift+F10 which works to hide the desktop 
+icons but does not bring them back when the icon is right-clicked for a second time 
 k02 is key V
 k04 is key D 
 So effectively what should have  been a simple click on an open desktop area and then 
@@ -24,8 +24,8 @@ the pause after the icon right-click showed the toolbar menu instead of the desk
 When the macro is being run directly from the physical macropad or its open mimic, then the 
 extra mouse keys are not required, and a sequence such as k01dd5k02dd1k04NULL in the file 
 pointed to by trayR will be sufficient, i.e. it will execute Shift+F10 (which is the macro 
-inside file k01), then key V then key D, provided the desktop has focus, else a GUI+D will
-be needed.
+inside the file k01 = E1 43 0), then key V then key D, provided the desktop has focus, else a 
+GUI+D will be needed.
 
 Also note that this specific macro only works on Windows 10, Windows 11 brings many 
 additional restrictions to its tray area. This does not mean you cannot run macro-sequences 
