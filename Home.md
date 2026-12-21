@@ -18,7 +18,7 @@ k02 is key V
 k04 is key D 
 So effectively what should have  been a simple click on an open desktop area and then 
 Shift + F10 then press "V" then press "D" required the extra mouse macros mainly because
- the pause after the icon right-click showed the toolbar menu instead of the desktop menu.
+the pause after the icon right-click showed the toolbar menu instead of the desktop menu.
 
 When the macro is being run directly from the physical macropad or its open mimic, then the 
 extra mouse keys are not required, and a sequence such as k01dd5k02dd1k04NULL in the file 
