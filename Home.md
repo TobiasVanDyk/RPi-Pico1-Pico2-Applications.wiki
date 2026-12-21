@@ -22,6 +22,8 @@ right-click showed the toolbar menu instead of the desktop menu.
 When the macro is being run directly from the physical macropad or its open mimic, then the extra mouse keys 
 are not required, and a sequence such as k01dd5k02dd1k04NULL in the file pointed to by trayR will be sufficient,
 i.e. it will execute Shift+F10 then key V then key D, provided the desktop has focus, else a GUI+D will be needed.
+
+Also note that this specific macro only works on Windows 10, Windows 11 brings many additional restrictions to its tray area.
 ``` 
 [**trayRfiles.zip**](https://github.com/user-attachments/files/36661301/trayRfiles.zip) [**Pico2A4LCD-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36659562/Pico2A4LCD-TrayIconRightClick.zip) [**Serial2Pico81-NET10.zip**](https://github.com/user-attachments/files/36660183/Serial2Pico81-NET10.zip)<br>
 
