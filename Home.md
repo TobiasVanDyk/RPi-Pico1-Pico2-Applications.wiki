@@ -4,7 +4,8 @@
 Example of how to use the macropad App tray-icon right-click to run a macro sequence.
 
 Copy the files trayR, dskico1, k01, k02, k04, k10, k11, and k12 to the SDCard
-Then a right-click on the macropad tray icon should hide the desktop icons
+Then a right-click on the macropad tray icon should hide the desktop icons, and a second
+right-click should bring them back.
 
 There is a lot required to get the desktop in focus - notice the content of the file executed 
 by the file trayR which is dskico1 (NULL = 0x00)
@@ -28,8 +29,8 @@ be needed.
 
 Also note that this specific macro only works on Windows 10, Windows 11 brings many 
 additional restrictions to its tray area. This does not mean you cannot run macro-sequences 
-this way in Windows 11, it only applies to this specific macro.
-
+this way in Windows 11, it only applies to this specific macro. A specific Windows 11 solution
+will be added to an expanded *ti* command to hide/unhide the desktop icons.
 ``` 
 [**trayRfiles.zip**](https://github.com/user-attachments/files/36661301/trayRfiles.zip) [**Pico2A4LCD-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36659562/Pico2A4LCD-TrayIconRightClick.zip) [**Serial2Pico81-NET10.zip**](https://github.com/user-attachments/files/36660183/Serial2Pico81-NET10.zip)  [**VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36663520/VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip)<br>
 
