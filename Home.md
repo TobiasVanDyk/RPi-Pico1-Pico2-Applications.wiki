@@ -6,26 +6,29 @@ Example of how to use the macropad App tray-icon right-click to run a macro sequ
 Copy the files trayR, dskico1, k01, k02, k04, k10, k11, and k12 to the SDCard
 Then a right-click on the macropad tray icon should hide the desktop icons
 
-There is a lot required to get the desktop in focus - notice the content of the file executed by the 
-file trayR which is dskico1 - NULL = 0x00
+There is a lot required to get the desktop in focus - notice the content of the file executed 
+by the file trayR which is dskico1 (NULL = 0x00)
 trayR contains dskico1NULL
 dskico1 contains k10dd1k11dd1k12dd5k02dd5k04NULL
 k10 moves the cursor up 10 pixels from the macropad tray-icon *mm*u10
 k11 clicks the mouse left button on what is now the desktop area and not the toolbar *mb*l
-k12 is a mouse right-click. It is used instead of the Shift+F10 which works to hide the desktop icons but 
-does not bring them back when the icon is right-clicked for a second time *mb*r
+k12 is a mouse right-click. It is used instead of the Shift+F10 which works to hide the desktop 
+icons but does not bring them back when the icon is right-clicked for a second time *mb*r
 k02 is key V
 k04 is key D 
-So effectively what should have  been a simple click on an open desktop area and then Shift + F10 then 
-press "V" then press "D" required the extra mouse macros mainly because the pause after the icon
-right-click showed the toolbar menu instead of the desktop menu.
+So effectively what should have  been a simple click on an open desktop area and then 
+Shift + F10 then press "V" then press "D" required the extra mouse macros mainly because
+ the pause after the icon right-click showed the toolbar menu instead of the desktop menu.
 
-When the macro is being run directly from the physical macropad or its open mimic, then the extra mouse keys 
-are not required, and a sequence such as k01dd5k02dd1k04NULL in the file pointed to by trayR will be sufficient,
-i.e. it will execute Shift+F10 (which is the macro inside file k01), then key V then key D, provided the desktop has focus, else a GUI+D will be needed.
+When the macro is being run directly from the physical macropad or its open mimic, then the 
+extra mouse keys are not required, and a sequence such as k01dd5k02dd1k04NULL in the file 
+pointed to by trayR will be sufficient, i.e. it will execute Shift+F10 (which is the macro 
+inside file k01), then key V then key D, provided the desktop has focus, else a GUI+D will
+be needed.
 
-Also note that this specific macro only works on Windows 10, Windows 11 brings many additional restrictions to its 
-tray area. This does not mean you cannot run macro-sequences this way in Windows 11, it only appplies to this specific macro.
+Also note that this specific macro only works on Windows 10, Windows 11 brings many 
+additional restrictions to its tray area. This does not mean you cannot run macro-sequences 
+this way in Windows 11, it only applies to this specific macro.
 
 ``` 
 [**trayRfiles.zip**](https://github.com/user-attachments/files/36661301/trayRfiles.zip) [**Pico2A4LCD-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36659562/Pico2A4LCD-TrayIconRightClick.zip) [**Serial2Pico81-NET10.zip**](https://github.com/user-attachments/files/36660183/Serial2Pico81-NET10.zip)  [**VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36663520/VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip)<br>
