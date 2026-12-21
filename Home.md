@@ -2,7 +2,7 @@
 ```
 Example of how to use the tray-con right-click to run a macro sequence.
 
-Copy the files trayR, dskico1, ko1, k02,k04,k10,k11,k12 to the SDCard
+Copy the files trayR, dskico1, k01, k02,k04,k10,k11,k12 to the SDCard
 Then a right-click on the macropad tray icon should hide the desktop icons
 
 There is a lot required to get the desktop in focus - notice the content of the file executed by the 
@@ -13,7 +13,8 @@ k10 moves the cursor up 10 pixels from the macropad tray-icon *mm*u10
 k11 clicks the mouse left button on what is now the desktop area and not the toolbar *mb*l
 k12 is a mouse right-click. It is used instead of the Shift+F10 which works to hide the desktop icons but 
 does not bring them back when the icon is right-clicked for a second time *mb*r
-k04 is key d 
+k02 is key V
+k04 is key D 
 So effectively what should have  been a simple click on an open desktop area and then Shift + F10 then 
 press "V" then press "D" required the extra mouse macros mainly because the pause after the icon
 right-click showed the toolbar menu instead of the desktop menu.
