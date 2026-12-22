@@ -1,6 +1,6 @@
-- **Macropad Tray-icon right-click:** When the macropad is minimized a right-click on the iocn now either runs a macro-sequence specified in the filename inside a file named trayR, on either the SDCard or Flash memory, or it hides/unhides the desktop icons. trayRfiles.zip has an example on how to use the Tray-icon right-click to run a macro. Toggle between the two options in the Config tab checkbox Tray Icon Right Click<br>
-<img height="220" alt="TrayIcon" src="https://github.com/user-attachments/assets/ec1cf1a2-7383-4097-8fec-4602de854970" />
-<img height="220" alt="TrayR2" src="https://github.com/user-attachments/assets/f45d63d9-e722-420c-922d-a25bddc7cedc" /><br>
+- **Macropad Tray-icon right-click:** When the macropad is minimized a right-click on the icon now either runs a macro-sequence specified in the filename inside a file named trayR, from either the SDCard or Flash memory (based on A-D brown/white), or it hides/unhides the desktop icons using direct winsys calls. trayRfiles.zip has an example on how to use the tray-icon right-click to run a macro. Toggle between the two options with the Config tab checkbox Tray Icon Right Click<br>
+<img height="210" alt="TrayIcon" src="https://github.com/user-attachments/assets/ec1cf1a2-7383-4097-8fec-4602de854970" />
+<img height="210" alt="TrayR2" src="https://github.com/user-attachments/assets/f45d63d9-e722-420c-922d-a25bddc7cedc" /><br>
 
 [**trayRfiles.zip**](https://github.com/user-attachments/files/36661301/trayRfiles.zip) [**Pico2A4LCD-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36659562/Pico2A4LCD-TrayIconRightClick.zip) [**VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36663520/VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip) [**Serial2Pico81-NET10.zip**](https://github.com/user-attachments/files/36699712/Serial2Pico81-NET10.zip)<br>
 
