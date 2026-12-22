@@ -1,38 +1,7 @@
-- **Macropad Tray-icon right-click:** When the macropad is minimized a right-click on the iocn now runs a macro-sequence specified in the filename inside a file named trayR, on either the SDCard or Flash memory.<br>
-<img height="250" alt="TrayIcon" src="https://github.com/user-attachments/assets/ec1cf1a2-7383-4097-8fec-4602de854970" /><br>
-```
-Example of how to use the macropad App tray-icon right-click to run a macro sequence.
-
-Copy the files trayR, dskico1, k01, k02, k04, k10, k11, and k12 that are in the file trayRfiles.zip,
-to the SDCard. Then a right-click on the macropad tray icon should hide the desktop icons, and a second
-right-click should bring them back.
-
-There is extra effort required to get the desktop in focus - notice the content of the file executed 
-by the file trayR which is dskico1 (NULL = 0x00)
-trayR contains dskico1NULL
-dskico1 contains k10dd1k11dd1k12dd5k02dd5k04NULL
-k10 *mm*u10 moves the cursor up 10 pixels from the macropad tray-icon 
-k11 *mb*l clicks the mouse left button on what is now the desktop area and not the toolbar 
-k12 *mb*r is a mouse right-click. It is used instead of the Shift+F10 which works to hide the desktop 
-icons but does not bring them back when the icon is right-clicked for a second time 
-k02 is key V
-k04 is key D 
-So effectively what should have  been a simple click on an open desktop area and then 
-Shift + F10 then press "V" then press "D" required the extra mouse macros mainly because
-the pause after the icon right-click showed the toolbar menu instead of the desktop menu.
-
-When the macro is being run directly from the physical macropad or its open mimic, then the 
-extra mouse keys are not required, and a sequence such as k01dd5k02dd1k04NULL in the file 
-pointed to by trayR will be sufficient, i.e. it will execute Shift+F10 (which is the macro 
-inside the file k01 = E1 43 0), then key V then key D, provided the desktop has focus, else a 
-GUI+D will be needed.
-
-Also note that this specific macro only works on Windows 10, Windows 11 brings many 
-additional restrictions to its tray area. This does not mean you cannot run macro-sequences 
-this way in Windows 11, it only applies to this specific macro. A specific Windows 11 solution
-will be added to an expanded *ti* command to hide/unhide the desktop icons.
-``` 
-[**trayRfiles.zip**](https://github.com/user-attachments/files/36661301/trayRfiles.zip) [**Pico2A4LCD-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36659562/Pico2A4LCD-TrayIconRightClick.zip) [**Serial2Pico81-NET10.zip**](https://github.com/user-attachments/files/36660183/Serial2Pico81-NET10.zip)  [**VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36663520/VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip)<br>
+- **Macropad Tray-icon right-click:** When the macropad is minimized a right-click on the iocn now either runs a macro-sequence specified in the filename inside a file named trayR, on either the SDCard or Flash memory, or it hides/unhides the desktop icons. trayRfiles.zip has an example on how to use the Tray-icon right-click to run a macro. Toggle between the two options in the Config tab checkbox Tray Icon Right Click<br>
+<img height="220" alt="TrayIcon" src="https://github.com/user-attachments/assets/ec1cf1a2-7383-4097-8fec-4602de854970" />
+<img height="220" alt="TrayR2" src="https://github.com/user-attachments/assets/f45d63d9-e722-420c-922d-a25bddc7cedc" /><br>
+[**Serial2Pico.zip**](https://github.com/user-attachments/files/36699634/Serial2Pico.zip) [**trayRfiles.zip**](https://github.com/user-attachments/files/36661301/trayRfiles.zip) [**Pico2A4LCD-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36659562/Pico2A4LCD-TrayIconRightClick.zip) [**VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36663520/VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip)<br>
 
 - **Pico Macropad with PT2313 support is completed:** The new version of the C# App - see the three screendumps below (Win10 and Win11) - and the Waveshare capacitive touch LCD1 macropad code and firmware are attached below. The three Fritzing diagrams below show three of the possible connection options between the LCDMacropad and the PT2313 via the Qwiic connector. It either use the [**Adafruit QT 3V to 5V Level Booster Breakout**](https://www.adafruit.com/product/5649) to interface and supply 5v power, or the PT2313's own 9 volt PSU and interface the I2C SDA and SCL control lines, or you can connect the macropad directly to the PT2313 provided the I2C pull-up resistors are only to the 3v3 line on the macropad side. If the \*pt\*v1 option is used then the macropad's media-keys will control the PT2313 Volume Bass Treble and Mute settings. [**Pico2A4LCDLarge-PT2313.zip**](https://github.com/user-attachments/files/36586372/Pico2A4LCDLarge-PT2313.zip) [**VolumeMacroPad-Pico2-35IPS-339-Large.zip**](https://github.com/user-attachments/files/36591115/VolumeMacroPad-Pico2-35IPS-339-Large.zip) [**Serial2Pico80-NET10.zip**](https://github.com/user-attachments/files/36606113/Serial2Pico80-NET10.zip)<br>
 <img height="180" alt="preamp1" src="https://github.com/user-attachments/assets/022b5b9e-716e-42b4-bc7a-d3f9a8451340" />
