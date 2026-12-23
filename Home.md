@@ -1,8 +1,8 @@
 - **Macropad Tray-icon right-click:** When the macropad is minimized a right-click on the icon now either runs a macro-sequence specified in the filename inside a file named trayR, from either the SDCard or Flash memory (based on A-D brown/white), or it hides/unhides the desktop icons using direct winsys calls. trayRfiles.zip has an example on how to use the tray-icon right-click to run a macro. Toggle between the two options with the Config tab checkbox Tray Icon Right Click. The Media options in the Select tab has been activated. *The macropad will now open the current comport automatically if the Autostart checkbox in the Comms tab is checked. If the Minimize checkbox is checked it will start minimised.*<br>
-<img height="110" alt="TrayIcon" src="https://github.com/user-attachments/assets/ec1cf1a2-7383-4097-8fec-4602de854970" /> 
-<img height="110" alt="ConfigTab1" src="https://github.com/user-attachments/assets/f6122a17-044b-47d3-8dcb-5c769608d915" />
-<img height="110" alt="minimize-autostart" src="https://github.com/user-attachments/assets/e4a35a7a-8b1b-483c-a5be-4a241193abb6" />
-<img height="110" alt="Select1" src="https://github.com/user-attachments/assets/328fcf7a-5a06-463a-9da2-aecdd8120583" /><br>
+<img height="140" alt="TrayIcon" src="https://github.com/user-attachments/assets/ec1cf1a2-7383-4097-8fec-4602de854970" /> 
+<img height="140" alt="ConfigTab1" src="https://github.com/user-attachments/assets/f6122a17-044b-47d3-8dcb-5c769608d915" />
+<img height="140" alt="minimize-autostart" src="https://github.com/user-attachments/assets/e4a35a7a-8b1b-483c-a5be-4a241193abb6" />
+<img height="140" alt="Select1" src="https://github.com/user-attachments/assets/328fcf7a-5a06-463a-9da2-aecdd8120583" /><br>
 
 [**trayRfiles.zip**](https://github.com/user-attachments/files/36661301/trayRfiles.zip) [**Serial2Pico81-NET10.zip**](https://github.com/user-attachments/files/36763585/Serial2Pico81-NET10.zip) [**Pico2A4LCD-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36760867/Pico2A4LCD-TrayIconRightClick.zip) [**VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip**](https://github.com/user-attachments/files/36760869/VolumeMacroPad-Pico2-35IPS-339-TrayIconRightClick.zip) <br>
 
