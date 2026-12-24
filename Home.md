@@ -1,11 +1,11 @@
-- **Release 2.1.0:** Note: This release still uses the state in the macroeditor to determine the Source [Src] and Destination [Dst] as Flash/SDCard. If the C# App file operations such as Rename. Copy, Delete do not behave as expected open the Macro Editor on the macropad: [Cfg] [Opt] Pad [o] then in the Editor [Nxt] and press either [Src] or [Dst]. Pressing the Pad [o] will now set the C# file operations behaviour. For example if it is Src-Dst Brown-Brown Copy will be from SDCard to SDCard, Brown-White SDCard to Flash. This overrides the A-D state in the C# App and the macropad as the file operation functions were originally written to use the Macro Editor Src and Dst states. It will be changed in a later release. Section L in the manual is as shown below:
+- **Release 2.1.0:** Note: This release still uses the state in the macroeditor to determine the Source [Src] and Destination [Dst] as Flash/SDCard. If the C# App file operations such as Rename. Copy, Delete do not behave as expected open the Macro Editor on the macropad: [Cfg] [Opt] Pad [o] then in the Editor [Nxt] and press either [Src] or [Dst]. Pressing the Pad [o] will now set the C# file operations behaviour. For example if it is Src-Dst Brown-Brown Copy will be from SDCard to SDCard, Brown-White SDCard to Flash. This overrides the A-D state in the C# App and the macropad as the file operation functions were originally written to use the Macro Editor Src and Dst states. It will be changed in a later release. Section L in the manual is as shown below - note that the Src-Dst SDCard-Flash is selected on the two binary digits ab - 00 both flash 11 both sdcard, 01 flash > sdcard 10 sdcard > flash
 ```
 (L) Layout, Layer, and storage changes (1) starcodes *ad*, *ae*, and *lx* (2) serial <*ad* > <*ae* > <*lx* >
     *ad*xs with x = a,b,c,d (change layers A-D) s = s,f (change SDCard or Flash)
     *ad* toggle SDCard <-> Flash
     *ad*d switch to layer D
     *ae* Macroeditor Source-Destination: 00 both flash 01 Src=flash Dst=sdcard 10 Src=sdcard Dst=flash 11 both sdcard
-    *ae* with no number = increment Macroeditor Source-Destination by one 0-3 = 00-11
+    *ae* with no number = increment Macroeditor Source-Destination by one 0-3 decimal = 00-11 binary
     *ae*n n = 0-3 = 00-11 - set Macroeditor Source-Destination to Flash or SDCard for macro/file copy, rename, remove etc
     *sd*bs switch to layer B on Flash
     *lx*lxs l = 1-4 (change Layout 1-4) x = a,b,c,d (change layers A-D) s = s,f (change SDCard or Flash)
